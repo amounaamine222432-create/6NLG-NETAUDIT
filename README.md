@@ -77,35 +77,31 @@ et des contrôles collectifs CIS/NDTS.
 
 ```text
 6NLG_FINAL/
-|
-|-- main.py                 # Point d'entrée principal
-|-- README.md               # Documentation générale
-|-- requirements.txt        # Dépendances Python
-|
-|-- engines/                # Moteurs d'audit natifs
-|   |-- netaudit.py         # Orchestrateur multivendor
-|   |-- cisco/              # Intégration Cisco CIS/NDTS
-|   |-- cisco_final/        # Moteur CIS Cisco IOS
-|   |-- multi/              # FortiOS et Juniper
-|   |-- native_archives/    # Archives natives
-|
-|-- topology/               # Module topologique de référence
-|-- topology_replay_v1/     # Rejeu historique qualifié
-|
-|-- web/                    # Application Flask
-|   |-- webapp_cis90_v2/    # Backend et interface
-|   |-- proxy_engine/       # Moteurs d'audit proxy
-|   |-- netaudit_proxy/     # Intégration des proxies
-|   |-- tests/              # Tests d'intégration
-|
-|-- configs_test/           # Configurations de validation
-|-- docs/                   # Documentation technique
-|-- outputs/                # Résultats générés
-|-- .venv/                  # Environnement Python local
+├── main.py
+├── engines/
+│   ├── cisco/          # Pipeline, NDTS, audit conjoint
+│   ├── fortios/        # Parsing, normalisation, audit, complémentarité
+│   ├── juniper/        # Parsing, normalisation, audit, complémentarité
+│   ├── squid/          # Parsing, normalisation, audit, complémentarité
+│   ├── nginx/          # Parsing, normalisation, audit, complémentarité
+│   ├── multivendor/    # Services communs FortiOS / Juniper
+│   ├── proxy/          # Services communs Squid / NGINX
+│   ├── cisco_final/
+│   ├── multi/
+│   ├── native_archives/
+│   └── netaudit.py
+├── topology/
+├── topology_replay_v1/
+├── web/
+├── tests/
+├── configs_test/
+├── docs/
+├── outputs/
+├── requirements.txt
+└── requirements-lock.txt
 ```
 
-Les moteurs natifs et leurs dépendances historiques sont conservés
-afin de préserver leur intégrité et leur reproductibilité.
+Les adaptateurs réutilisent les moteurs natifs conservés pour la reproductibilité. Le moteur Cisco est partagé avec Flask par des liens symboliques relatifs. Linux et WSL sont recommandés.
 
 ## 5. Couverture des moteurs
 
@@ -139,7 +135,7 @@ Depuis la racine du projet :
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirements-lock.txt
 ```
 
 Principales dépendances :
@@ -154,20 +150,35 @@ Principales dépendances :
 
 ## 7. Point d'entrée principal
 
-Toutes les fonctionnalités principales sont accessibles depuis main.py.
-
-```bash
-python main.py --help
-```
-
-Commandes disponibles :
-
 | Commande | Fonction |
 |---|---|
-| audit | Audit individuel |
-| topology | Audit topologique Cisco CIS/NDTS |
-| bundle | Audit collectif à partir d'un dossier de preuves |
-| web | Lancement de l'application Flask |
+| `parse` | Parsing des cinq technologies |
+| `normalize` | Construction de l'IR |
+| `audit` | Audit individuel |
+| `audit-ir` | Audit Cisco depuis une IR |
+| `complementarity` | Revue statique et LAB des proxies |
+| `bundle` | Audit conjoint CIS/NDTS |
+| `topology` | Qualification topologique |
+| `web` | Lancement Flask |
+
+### Pipeline Cisco
+
+```bash
+python main.py parse configs_test/cisco/R1.cfg --vendor cisco --out outputs/cisco_parsing.json
+python main.py normalize outputs/cisco_parsing.json --vendor cisco --out outputs/cisco_ir.json
+python main.py audit-ir outputs/cisco_ir.json --vendor cisco --out outputs/cisco_ir_audit
+```
+
+### Pipeline proxy
+
+```bash
+python main.py parse configs_test/squid/SQ-C04/squid.conf --vendor squid --out outputs/squid_parsing.json
+python main.py normalize outputs/squid_parsing.json --vendor squid --out outputs/squid_ir.json
+python main.py audit configs_test/squid/SQ-C04/squid.conf --vendor squid --scope complete --profile actual --out outputs/squid_audit
+python main.py complementarity configs_test/squid/SQ-C04/squid.conf --vendor squid --confirm-lab --out outputs/squid_complementarity
+```
+
+FortiOS, Juniper et NGINX disposent également de commandes parse et normalize. Pour FortiOS et Juniper, la normalisation exporte un dossier. Seul Cisco accepte un audit direct depuis une IR indépendante. Les audits proxy avec le profil LAB exigent --confirm-lab. Les candidats LAB ne remplacent pas les verdicts Actual et ne constituent pas des preuves opérationnelles. Utiliser une destination nouvelle à chaque exécution.
 
 ## 8. Audit individuel sans complémentarité
 
@@ -548,3 +559,33 @@ Selon le moteur et le mode d'exécution, les résultats peuvent inclure :
 - Métadonnées de rejeu
 
 Les formats disponibles dépendent du moteur natif utilisé.
+
+
+## Qualification de la restructuration V2
+
+| Validation | Résultat |
+|---|---:|
+| Commandes principales | 8/8 |
+| Technologies exécutées | 5/5 |
+| Intégration CLI proxy | 28/28 |
+| Tests négatifs CLI | 8/8 |
+| Parsing proxy | 80/80 |
+| Sécurité parsing | 10/10 |
+| Normalisation proxy | 130/130 |
+| Comparaisons de verdicts proxy | 990/990 |
+| Comparaisons de rapports proxy | 210/210 |
+| Complémentarité proxy | 150/150 |
+| Tests Flask | 20/20 |
+| Oracles proxy | 53/53 |
+| Empreintes SHA256 | 1493/1493 |
+| Qualification topologique | PASS |
+
+398 contrôles individuels automatiques et manuels, hors NDTS. Qualification sur le corpus testé sous WSL, sans certification universelle ni validation opérationnelle réelle.
+
+```bash
+for script in validate_proxy_p2.py validate_proxy_p2_safety.py validate_proxy_p3.py validate_proxy_p4.py validate_proxy_p5.py; do
+    PYTHONPATH=. python "tests/$script" || break
+done
+export NETAUDIT_MV08_CLI="$PWD/engines/netaudit.py"
+(cd web && PYTHONPATH=. python -m unittest tests.test_integration_offline tests.test_web_integration tests.test_complementarity_http -v)
+```

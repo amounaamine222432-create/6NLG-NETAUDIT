@@ -47,12 +47,38 @@ def main():
         stage.add_argument("source", type=Path)
         stage.add_argument(
             "--vendor",
-            choices=["cisco", "fortios", "fortinet", "juniper"],
+            choices=["cisco", "fortios", "fortinet", "juniper", "squid", "nginx"],
             required=True
         )
         stage.add_argument(
             "--out", type=Path, required=True
         )
+
+        if name == "parse":
+            stage.add_argument("--root", type=Path)
+        else:
+            stage.add_argument(
+                "--proxy-version",
+                choices=["v4", "v5"],
+                default=None
+            )
+
+    a.add_argument("--root", type=Path)
+    a.add_argument("--confirm-lab", action="store_true")
+
+    comp = s.add_parser(
+        "complementarity",
+        help="Revue statique et LAB des proxies"
+    )
+    comp.add_argument("config", type=Path)
+    comp.add_argument(
+        "--vendor",
+        choices=["squid", "nginx"],
+        required=True
+    )
+    comp.add_argument("--out", type=Path, required=True)
+    comp.add_argument("--root", type=Path)
+    comp.add_argument("--confirm-lab", action="store_true")
 
     ir_audit = s.add_parser("audit-ir")
     ir_audit.add_argument("source", type=Path)
@@ -78,6 +104,30 @@ def main():
 
     x = p.parse_args()
 
+
+    # Complementarite proxy sans remplacement automatique
+    if x.command == "complementarity":
+
+        from engines.proxy.complementarity import review
+
+        os.umask(0o077)
+
+        try:
+            review(
+                x.config,
+                x.out,
+                x.vendor,
+                root=x.root,
+                confirm_lab=x.confirm_lab
+            )
+
+            return 0
+
+        except (
+            ValueError, OSError, RuntimeError,
+            TypeError, KeyError, subprocess.TimeoutExpired
+        ) as exc:
+            p.error(str(exc))
 
     # Delegation NDTS centralisee
     if x.command in ("bundle", "topology"):
@@ -126,6 +176,50 @@ def main():
         }
 
         if x.command in ("parse", "normalize"):
+
+            if x.vendor in ("squid", "nginx"):
+
+                os.umask(0o077)
+
+                try:
+                    if x.command == "parse":
+                        from engines.proxy.parsing import export_parsing
+
+                        export_parsing(
+                            source,
+                            x.vendor,
+                            out,
+                            root=x.root
+                        )
+
+                    else:
+                        from engines.proxy.normalization import normalize_file
+
+                        normalize_file(
+                            source,
+                            out,
+                            x.vendor,
+                            version=x.proxy_version or "v5"
+                        )
+
+                    return 0
+
+                except (
+                    ValueError, OSError, TypeError, KeyError
+                ) as exc:
+                    p.error(str(exc))
+
+            if (
+                x.command == "parse"
+                and x.root is not None
+            ):
+                p.error("--root reserve au parsing proxy")
+
+            if (
+                x.command == "normalize"
+                and x.proxy_version is not None
+            ):
+                p.error("--proxy-version reserve au proxy")
 
             if x.vendor != "cisco":
                 import os as stage_os
@@ -205,6 +299,43 @@ def main():
             x.assume_ios15_defaults,
             x.cis_mode != "partial"
         ])
+
+        if x.vendor not in ("squid", "nginx"):
+            if x.root is not None or x.confirm_lab:
+                p.error("Options root/confirm-lab reservees au proxy")
+
+        if x.vendor in ("squid", "nginx"):
+
+            if multi or cisco:
+                p.error("Options Cisco/FortiOS/Juniper incompatibles")
+
+            if x.profile == "lab" and not x.confirm_lab:
+                p.error("Le profil LAB exige --confirm-lab")
+
+            if x.confirm_lab and x.profile != "lab":
+                p.error("--confirm-lab exige --profile lab")
+
+            from engines.proxy.audit import audit_config
+
+            os.umask(0o077)
+
+            try:
+                audit_config(
+                    x.config,
+                    x.out,
+                    x.vendor,
+                    scope=x.scope,
+                    profile=x.profile,
+                    root=x.root
+                )
+
+                return 0
+
+            except (
+                ValueError, OSError, RuntimeError,
+                TypeError, KeyError, subprocess.TimeoutExpired
+            ) as exc:
+                p.error(str(exc))
 
         if x.vendor in ("fortios", "fortinet", "juniper"):
 
@@ -297,11 +428,6 @@ def main():
 
     if x.command == "web":
         cmd = [str(ROOT/"web/launch_netaudit.py"), "--port", str(x.port)]
-    elif x.vendor in ("squid","nginx"):
-        src=x.config.resolve()
-        if not src.is_file(): p.error("Configuration introuvable")
-        out=x.out.resolve(); out.mkdir(parents=True, exist_ok=False)
-        cmd=[str(ROOT/"web/netaudit_proxy/worker.py"),"--root",str(src.parent),"--entry",str(src),"--vendor",x.vendor,"--scope",x.scope,"--profile",x.profile,"--out",str(out/"audit.json")]
     else:
         if x.scope!="partial" or x.profile!="actual": p.error("Options scope/profile réservées au proxy; utiliser le CLI natif pour les autres modes.")
         cmd=[str(ROOT/"engines/netaudit.py"),"config",str(x.config.resolve()),"--vendor","fortinet" if x.vendor=="fortios" else x.vendor,"--out",str(x.out.resolve())]
