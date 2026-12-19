@@ -241,43 +241,26 @@ def main():
                 except (ValueError, OSError, TypeError, KeyError) as exc:
                     p.error(str(exc))
 
-            cmd = [
-                sys.executable,
-                "-m",
-                "engines.cisco.pipeline.runner",
-                x.command,
-                str(source),
-                "--out", str(out)
-            ]
-
-            return subprocess.call(
-                cmd, cwd=ROOT, env=stage_env
-            )
-
-        native = ROOT / "engines/cisco_final/engine"
+            os.umask(0o077)
+            try:
+                if x.command == "parse":
+                    from engines.cisco.parsing import parse_config
+                    parse_config(source, out)
+                else:
+                    from engines.cisco.normalization import normalize_parsing
+                    normalize_parsing(source, out)
+                return 0
+            except (ValueError, OSError, TypeError, KeyError) as exc:
+                p.error(str(exc))
 
         if x.assume_ios15_defaults and not x.declare_complete:
             p.error("Les defaults exigent --declare-complete")
 
-        cmd = [
-            sys.executable,
-            str(native / "audit_cli.py"),
-            "--ir", str(source),
-            "--mode", x.cis_mode,
-            "--out", str(out)
-        ]
-
-        if x.declare_complete:
-            cmd.append("--declare-complete")
-
-        if x.assume_ios15_defaults:
-            cmd.append("--assume-ios15-defaults")
-
-        stage_env["PYTHONPATH"] = str(native)
-
-        return subprocess.call(
-            cmd, cwd=native, env=stage_env
-        )
+        from engines.cisco.audit import audit
+        return audit(source, out, ir=True, mode=x.cis_mode,
+                     declare_complete=x.declare_complete,
+                     assume_ios15_defaults=x.assume_ios15_defaults,
+                     env=stage_env)
 
 
     env = dict(os.environ, NETAUDIT_MV08_CLI=str(ROOT/"engines/netaudit.py"), PYTHONDONTWRITEBYTECODE="1")
@@ -301,7 +284,7 @@ def main():
         ])
 
         if x.vendor not in ("squid", "nginx"):
-            if x.root is not None or x.confirm_lab:
+            if x.root is not None or (x.confirm_lab and x.vendor != "cisco"):
                 p.error("Options root/confirm-lab reservees au proxy")
 
         if x.vendor in ("squid", "nginx"):
@@ -377,6 +360,12 @@ def main():
         if multi:
             p.error("Preciser FortiOS ou Juniper")
 
+        if x.vendor == "cisco":
+            if x.lab_profile is not None and not x.confirm_lab:
+                p.error("--lab-profile exige --confirm-lab")
+            if x.confirm_lab and x.lab_profile is None:
+                p.error("--confirm-lab exige --lab-profile")
+
         if cisco:
 
             if x.scope != "partial" or x.profile != "actual":
@@ -393,38 +382,32 @@ def main():
                 if x.vendor != "cisco":
                     p.error("Options reservees a Cisco")
 
-                engine = ROOT / "engines/cisco_final/engine"
+                from engines.cisco.audit import audit
+                from engines.cisco.complementarity import review
 
-                cmd = [
-                    str(engine / "audit_cli.py"),
-                    "--config", str(x.config.resolve()),
-                    "--mode", x.cis_mode,
-                    "--out", str(x.out.resolve())
-                ]
-
-                for flag, value in (
-                    ("--operational", x.operational),
-                    ("--attestation", x.attestation),
-                    ("--defaults", x.defaults),
-                    ("--lab-profile", x.lab_profile)
-                ):
-                    if value:
-                        if not value.is_file():
-                            p.error("Fichier introuvable : " + str(value))
-                        cmd += [flag, str(value.resolve())]
-
-                if x.declare_complete:
-                    cmd.append("--declare-complete")
-
-                if x.assume_ios15_defaults:
-                    cmd.append("--assume-ios15-defaults")
-
-                return subprocess.call(
-                    [sys.executable, *cmd],
-                    cwd=engine,
+                options = dict(
+                    mode=x.cis_mode,
+                    declare_complete=x.declare_complete,
+                    assume_ios15_defaults=x.assume_ios15_defaults,
+                    operational=x.operational,
+                    attestation=x.attestation,
+                    defaults=x.defaults,
+                    lab_profile=x.lab_profile,
                     env=env
                 )
+                for value in (x.operational, x.attestation, x.defaults, x.lab_profile):
+                    if value is not None and not value.is_file():
+                        p.error("Fichier introuvable : " + str(value))
+                if any((x.operational, x.attestation, x.defaults, x.lab_profile)):
+                    return review(x.config, x.out, confirm_lab=x.confirm_lab, **options)
+                return audit(x.config, x.out, **options)
 
+
+    if x.command == "audit" and x.vendor == "cisco":
+        if x.scope != "partial" or x.profile != "actual":
+            p.error("Options scope/profile reservees au proxy")
+        from engines.cisco.audit import audit_default
+        return audit_default(x.config, x.out, env=env)
 
     if x.command == "web":
         cmd = [str(ROOT/"web/launch_netaudit.py"), "--port", str(x.port)]
