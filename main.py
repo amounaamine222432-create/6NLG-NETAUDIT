@@ -40,7 +40,132 @@ def main():
 
     t.add_argument("--out", type=Path)
 
+
+    # Pipeline Cisco independant
+    for name in ("parse", "normalize"):
+        stage = s.add_parser(name)
+        stage.add_argument("source", type=Path)
+        stage.add_argument(
+            "--vendor",
+            choices=["cisco"],
+            required=True
+        )
+        stage.add_argument(
+            "--out", type=Path, required=True
+        )
+
+    ir_audit = s.add_parser("audit-ir")
+    ir_audit.add_argument("source", type=Path)
+    ir_audit.add_argument(
+        "--vendor",
+        choices=["cisco"],
+        required=True
+    )
+    ir_audit.add_argument(
+        "--out", type=Path, required=True
+    )
+    ir_audit.add_argument(
+        "--cis-mode",
+        choices=["partial", "complete", "both"],
+        default="partial"
+    )
+    ir_audit.add_argument(
+        "--declare-complete", action="store_true"
+    )
+    ir_audit.add_argument(
+        "--assume-ios15-defaults", action="store_true"
+    )
+
     x = p.parse_args()
+
+
+    # Delegation NDTS centralisee
+    if x.command in ("bundle", "topology"):
+
+        from engines.cisco.ndts.runner import (
+            run_bundle,
+            run_topology
+        )
+
+        if x.command == "bundle":
+            return run_bundle(
+                x.root,
+                x.case,
+                x.as_of,
+                x.out
+            )
+
+        out = (
+            x.out.resolve()
+            if x.out
+            else ROOT / "outputs/topology"
+        )
+
+        return run_topology(
+            out,
+            reference_ir=x.reference_ir
+        )
+
+
+
+    # Execution des etapes Cisco independantes
+    if x.command in ("parse", "normalize", "audit-ir"):
+
+        source = x.source.resolve()
+        out = x.out.resolve()
+
+        if not source.is_file():
+            p.error("Fichier source introuvable : " + str(source))
+
+        if out.exists():
+            p.error("Destination deja existante : " + str(out))
+
+        stage_env = {
+            **os.environ,
+            "PYTHONDONTWRITEBYTECODE": "1"
+        }
+
+        if x.command in ("parse", "normalize"):
+
+            cmd = [
+                sys.executable,
+                "-m",
+                "engines.cisco.pipeline.runner",
+                x.command,
+                str(source),
+                "--out", str(out)
+            ]
+
+            return subprocess.call(
+                cmd, cwd=ROOT, env=stage_env
+            )
+
+        native = ROOT / "engines/cisco_final/engine"
+
+        if x.assume_ios15_defaults and not x.declare_complete:
+            p.error("Les defaults exigent --declare-complete")
+
+        cmd = [
+            sys.executable,
+            str(native / "audit_cli.py"),
+            "--ir", str(source),
+            "--mode", x.cis_mode,
+            "--out", str(out)
+        ]
+
+        if x.declare_complete:
+            cmd.append("--declare-complete")
+
+        if x.assume_ios15_defaults:
+            cmd.append("--assume-ios15-defaults")
+
+        stage_env["PYTHONPATH"] = str(native)
+
+        return subprocess.call(
+            cmd, cwd=native, env=stage_env
+        )
+
+
     env = dict(os.environ, NETAUDIT_MV08_CLI=str(ROOT/"engines/netaudit.py"), PYTHONDONTWRITEBYTECODE="1")
 
     if x.command == "audit":
@@ -154,49 +279,9 @@ def main():
                     env=env
                 )
 
-    if x.command == "topology":
-
-        launcher = ROOT / "topology_replay_v1/run_final.sh"
-
-        if not launcher.is_file():
-            p.error("Module topologique introuvable")
-
-        results = (
-            x.out.resolve()
-            if x.out
-            else ROOT / "outputs/topology"
-        )
-
-        results.mkdir(parents=True, exist_ok=True)
-
-        env["NETAUDIT_PYTHON"] = sys.executable
-        env["NETAUDIT_RESULTS_DIR"] = str(results)
-        env["NETAUDIT_EXPORT_DIR"] = str(results)
-
-        mode = (
-            "--reference-ir"
-            if x.reference_ir
-            else "--full"
-        )
-
-        return subprocess.call(
-            [
-                "bash",
-                str(launcher),
-                str(ROOT / "engines"),
-                mode
-            ],
-            cwd=ROOT,
-            env=env
-        )
 
     if x.command == "web":
         cmd = [str(ROOT/"web/launch_netaudit.py"), "--port", str(x.port)]
-    elif x.command == "bundle":
-        joint = ROOT/"engines/cisco/joint/engines"
-        missing = [n for n in ("cis_qualification.zip","ndts_qualification.zip") if not (joint/n).is_file()]
-        if missing: p.error("Archives NDTS manquantes : "+", ".join(missing))
-        cmd = [str(ROOT/"engines/netaudit.py"), "bundle", "--root", str(x.root.resolve()), "--case", x.case, "--as-of", x.as_of, "--out", str(x.out.resolve())]
     elif x.vendor in ("squid","nginx"):
         src=x.config.resolve()
         if not src.is_file(): p.error("Configuration introuvable")
