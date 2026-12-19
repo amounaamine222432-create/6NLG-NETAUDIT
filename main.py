@@ -41,13 +41,13 @@ def main():
     t.add_argument("--out", type=Path)
 
 
-    # Pipeline Cisco independant
+    # Pipeline multivendor independant
     for name in ("parse", "normalize"):
         stage = s.add_parser(name)
         stage.add_argument("source", type=Path)
         stage.add_argument(
             "--vendor",
-            choices=["cisco"],
+            choices=["cisco", "fortios", "fortinet", "juniper"],
             required=True
         )
         stage.add_argument(
@@ -108,7 +108,7 @@ def main():
 
 
 
-    # Execution des etapes Cisco independantes
+    # Execution des etapes independantes
     if x.command in ("parse", "normalize", "audit-ir"):
 
         source = x.source.resolve()
@@ -126,6 +126,26 @@ def main():
         }
 
         if x.command in ("parse", "normalize"):
+
+            if x.vendor != "cisco":
+                import os as stage_os
+                stage_os.umask(0o077)
+
+                try:
+                    if x.command == "parse":
+                        from engines.multivendor.parsing import export_parsing
+
+                        export_parsing(source, out, x.vendor)
+
+                    else:
+                        from engines.multivendor.normalization import normalize_file
+
+                        normalize_file(source, out, x.vendor)
+
+                    return 0
+
+                except (ValueError, OSError, TypeError, KeyError) as exc:
+                    p.error(str(exc))
 
             cmd = [
                 sys.executable,
@@ -186,7 +206,47 @@ def main():
             x.cis_mode != "partial"
         ])
 
-        if multi or cisco:
+        if x.vendor in ("fortios", "fortinet", "juniper"):
+
+            if cisco:
+                p.error("Options reservees a Cisco")
+
+            if x.scope != "partial" or x.profile != "actual":
+                p.error("Options scope/profile reservees au proxy")
+
+            if bool(x.evidence) != bool(x.device_id):
+                p.error("--evidence et --device-id requis ensemble")
+
+            if x.vendor == "juniper":
+                from engines.juniper.audit import audit
+                from engines.juniper.complementarity import review
+            else:
+                from engines.fortios.audit import audit
+                from engines.fortios.complementarity import review
+
+            try:
+                if x.evidence:
+                    return review(
+                        x.config,
+                        x.out,
+                        x.evidence,
+                        x.device_id,
+                        lab_fixture=x.lab_fixture
+                    )
+
+                return audit(
+                    x.config,
+                    x.out,
+                    lab_fixture=x.lab_fixture
+                )
+
+            except (ValueError, OSError) as exc:
+                p.error(str(exc))
+
+        if multi:
+            p.error("Preciser FortiOS ou Juniper")
+
+        if cisco:
 
             if x.scope != "partial" or x.profile != "actual":
                 p.error("Options scope/profile reservees au proxy")
@@ -196,51 +256,6 @@ def main():
 
             if x.out.exists():
                 p.error("Le dossier de sortie existe deja")
-
-            if multi and cisco:
-                p.error("Options Cisco et MV06D incompatibles")
-
-            if multi:
-
-                if x.vendor not in (
-                    "fortios", "fortinet", "juniper"
-                ):
-                    p.error("Preciser FortiOS ou Juniper")
-
-                if bool(x.evidence) != bool(x.device_id):
-                    p.error("--evidence et --device-id requis ensemble")
-
-                if x.evidence and not x.evidence.is_dir():
-                    p.error("Dossier de preuves introuvable")
-
-                vendor = (
-                    "fortinet"
-                    if x.vendor == "fortios"
-                    else x.vendor
-                )
-
-                cmd = [
-                    str(ROOT / "engines/netaudit.py"),
-                    "config",
-                    str(x.config.resolve()),
-                    "--vendor", vendor,
-                    "--out", str(x.out.resolve())
-                ]
-
-                if x.evidence:
-                    cmd += [
-                        "--evidence", str(x.evidence.resolve()),
-                        "--device-id", x.device_id
-                    ]
-
-                if x.lab_fixture:
-                    cmd += ["--lab-fixture", x.lab_fixture]
-
-                return subprocess.call(
-                    [sys.executable, *cmd],
-                    cwd=ROOT,
-                    env=env
-                )
 
             if cisco:
 
