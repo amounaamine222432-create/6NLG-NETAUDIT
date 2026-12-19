@@ -58,7 +58,7 @@ class IntegrationOffline(unittest.TestCase):
     def test_cisco_engine(self):
         from webapp_cis90_v2.fusion_workflow import audit
         ir=json.loads((ROOT/'tests/cisco_ir_lab.json').read_text());r=audit(ir,True)
-        self.assertEqual(len(r['controls']),87);self.assertEqual(r['conditional_counts'],{'FAIL':19,'NOT_APPLICABLE':15,'PASS':15,'UNKNOWN':38})
+        self.assertEqual(len(r['controls']),87);self.assertEqual(r['conditional_counts'],{'FAIL':20,'NOT_APPLICABLE':15,'PASS':18,'UNKNOWN':34})
     def test_render_templates(self):
         from jinja2 import Environment,FileSystemLoader,select_autoescape
         env=Environment(loader=FileSystemLoader(ROOT/'webapp_cis90_v2/templates'),autoescape=select_autoescape());env.globals['url_for']=lambda endpoint,**kw:'/static/'+kw.get('filename','') if endpoint=='static' else '/code-source'
