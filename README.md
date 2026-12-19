@@ -589,3 +589,27 @@ done
 export NETAUDIT_MV08_CLI="$PWD/engines/netaudit.py"
 (cd web && PYTHONPATH=. python -m unittest tests.test_integration_offline tests.test_web_integration tests.test_complementarity_http -v)
 ```
+
+## Architecture modulaire V2.0.1
+
+Les cinq technologies Cisco, FortiOS, Juniper,
+Squid et NGINX disposent de quatre modules :
+
+- parsing.py : extraction des configurations.
+- normalization.py : construction de l'IR.
+- audit.py : evaluation des regles de securite.
+- complementarity.py : traitement complementaire.
+
+Ces modules deleguent aux moteurs natifs qualifies.
+
+Le fichier main.py centralise les points d'entree.
+
+Pour Cisco, toute utilisation de --lab-profile
+exige desormais --confirm-lab.
+
+Qualification Cisco :
+- 6/6 rapports JSON identiques.
+- 3/3 scenarios de complementarite valides.
+- 20/20 tests Flask valides.
+- Integrite native SHA256 preservee.
+
