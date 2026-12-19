@@ -1,0 +1,57 @@
+{
+  "ssh_aligned_secure": {
+    "cis_control": "CIS-2.1.1.2",
+    "cis_expected": "PASS",
+    "ndts_control": "NDTS-8.1",
+    "ndts_instance_expected": "PASS",
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "expected_cis_targets": 1,
+    "expected_complete_execution": true,
+    "rationale": "Static SSH version configured in CFG and operational version in independent synthetic SHOW. Missing data must not imply compliance."
+  },
+  "ssh_aligned_insecure": {
+    "cis_control": "CIS-2.1.1.2",
+    "cis_expected": "FAIL",
+    "ndts_control": "NDTS-8.1",
+    "ndts_instance_expected": "FAIL",
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "expected_cis_targets": 1,
+    "expected_complete_execution": true,
+    "rationale": "Static SSH version configured in CFG and operational version in independent synthetic SHOW. Missing data must not imply compliance."
+  },
+  "ssh_runtime_drift": {
+    "cis_control": "CIS-2.1.1.2",
+    "cis_expected": "PASS",
+    "ndts_control": "NDTS-8.1",
+    "ndts_instance_expected": "FAIL",
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "expected_cis_targets": 1,
+    "expected_complete_execution": true,
+    "rationale": "Static SSH version configured in CFG and operational version in independent synthetic SHOW. Missing data must not imply compliance."
+  },
+  "ssh_missing_runtime": {
+    "cis_control": "CIS-2.1.1.2",
+    "cis_expected": "PASS",
+    "ndts_control": "NDTS-8.1",
+    "ndts_instance_expected": "UNKNOWN",
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "expected_cis_targets": 1,
+    "expected_complete_execution": true,
+    "rationale": "Static SSH version configured in CFG and operational version in independent synthetic SHOW. Missing data must not imply compliance."
+  },
+  "ssh_missing_config": {
+    "cis_control": "CIS-2.1.1.2",
+    "cis_expected": "UNKNOWN",
+    "ndts_control": "NDTS-8.1",
+    "ndts_instance_expected": "PASS",
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "expected_cis_targets": 0,
+    "expected_complete_execution": false,
+    "rationale": "Static SSH version configured in CFG and operational version in independent synthetic SHOW. Missing data must not imply compliance."
+  }
+}

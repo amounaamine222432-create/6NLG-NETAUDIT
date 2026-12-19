@@ -1,0 +1,96 @@
+{
+  "schema_version": "netcapture/1",
+  "origin": "SYNTHETIC_FIXTURE",
+  "inventory_profile": "single_chassis_record_per_device",
+  "complete_device_rosters": {
+    "T00": [
+      "R01-SECURE"
+    ]
+  },
+  "captures": [
+    {
+      "path": "snapshots/T00/R01-SECURE/capture0.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show running-config",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "77e924620847d08a6e74949bc728953dec625cacb256618d07d6ff9cb442586d",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture1.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show inventory",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "5e79ee5817eee59eaa2955ef247e163b5e5a9fd6600a89c5b8272f5a57be456a",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture2.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show ip interface brief",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "3f2278b3d667b8502650a24cf0d08eea5b6af3877d34d93c4c9eebd14bcaa5b9",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture3.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show logging",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "11e3447c80c225d103424e9e6a1255ed2d8424776487f40f8738a8065449c6c8",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture4.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show ip ssh",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "8b5796a6a31c233227a929d675b0980067597dd372e428e0149ed8df92c75808",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture5.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show ntp status",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "005634d262e6e9abb214d7b5552cceb22d4657f068879359f7d2e22e20dc2f21",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R01-SECURE/capture6.txt",
+      "device": "R01-SECURE",
+      "snapshot": "T00",
+      "command": "show ip access-lists",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "82582ca0f87bf4ef8117d01a44892a134f7f800abdb671bb38022e3b1388b6a0",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    }
+  ]
+}

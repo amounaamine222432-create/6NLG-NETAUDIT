@@ -1,0 +1,2540 @@
+{
+  "source_sha256": "7a54074e91143d1ad6ecea3964d1ed4948775d01a863cfb53ab54d1facd4ed34",
+  "scope": "IOS 15.0M; tested IOS 15.5(2)S X86_64_LINUX_IOSD-UNIVERSALK9-M",
+  "policy": "PROPOSAL_ONLY",
+  "controls": [
+    {
+      "cis_id": "1.1.1",
+      "pages": [
+        12,
+        13
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "condition_proposed": "PASS si enabled=true, dernière définition applicable aaa new-model",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si enabled=true, dernière définition applicable aaa new-model ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si enabled=false, notamment no aaa new-model ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a2.html#GUID-\nE05C2E00-C01E-4053-9D12-EC37C7E8EEC5",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.2",
+      "pages": [
+        14,
+        15
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "condition_proposed": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si toutes les listes login sont removed, vides ou AAA désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA authentication at login is disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n3DB1CC8A-4A98-400B-A906-C42F265C7EA2",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.3",
+      "pages": [
+        16,
+        17
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "condition_proposed": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si enable default supprimé, sans méthodes utilisables, ou AAA désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "By default, fallback to the local database is disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n4171D649-2973-4707-95F3-9D96971893D0",
+      "review_note": "Le défaut décrit le fallback local, pas une méthode enable effective. Ne pas activer le candidat enable.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.4",
+      "pages": [
+        18,
+        19
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "condition_proposed": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé)",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé) ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si console présente avec méthode locale/line_password, liste absente ou supprimée ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Login authentication is not enabled. \nUses the default set with aaa authentication login.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-\nk1.html#GUID-297BDF33-4841-441C-83F3-4DA51C3C7284",
+      "review_note": "Le texte demande une configuration par ligne et décrit également un héritage. Séparer exigence explicite et état effectif.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.5",
+      "pages": [
+        20,
+        21
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "condition_proposed": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée",
+      "scope": "inventaire TTY",
+      "pass_condition": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si TTY applicable utilise une autre méthode ou une référence login non déclarée ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de inventaire TTY démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Login authentication is not enabled. \nUses the default set with aaa authentication login.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-\nk1.html#GUID-297BDF33-4841-441C-83F3-4DA51C3C7284",
+      "review_note": "Même ambiguïté héritage/commande explicite ; inventaire TTY nécessaire.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.6",
+      "pages": [
+        22,
+        23
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "condition_proposed": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si une VTY effective omet la sélection AAA, référence une liste supprimée/manquante ou utilise une autre méthode ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Login authentication is not enabled. \nUses the default set with aaa authentication login.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-\nk1.html#GUID-297BDF33-4841-441C-83F3-4DA51C3C7284",
+      "review_note": "Même ambiguïté héritage/commande explicite ; résoudre toutes les plages VTY.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.7",
+      "pages": [
+        24,
+        25
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "condition_proposed": "AAA actif; accounting commands niveau 15, start-stop ou stop-only avec méthode de comptabilisation valide; none ne satisfait pas le contrôle.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "AAA actif; accounting commands niveau 15, start-stop ou stop-only avec méthode de comptabilisation valide; none ne satisfait pas le contrôle. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si seulement niveau différent de 15, mode none, liste removed ou groupe manifestement manquant ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA accounting is disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": null,
+      "review_note": "Vérifier niveau 15 et accounting effectif ; le mode none cité en syntaxe ne démontre pas une journalisation.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.8",
+      "pages": [
+        26,
+        27
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "condition_proposed": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si service=connection supprimé, mode none ou destination explicitement invalide ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA accounting is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n0520BCEF-89FB-4505-A5DF-D7F1389F1BBA",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.9",
+      "pages": [
+        28,
+        29
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "condition_proposed": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si toutes les listes exec sont removed, none ou ont des références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA accounting is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n0520BCEF-89FB-4505-A5DF-D7F1389F1BBA",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.10",
+      "pages": [
+        30,
+        31
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "condition_proposed": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si listes network removed, none ou seulement références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA accounting is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n0520BCEF-89FB-4505-A5DF-D7F1389F1BBA",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.1.11",
+      "pages": [
+        32,
+        33
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "condition_proposed": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si listes system removed, none ou seulement références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "AAA accounting is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a1.html#GUID-\n0520BCEF-89FB-4505-A5DF-D7F1389F1BBA",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.1",
+      "pages": [
+        34,
+        35
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "condition_proposed": "Tous les utilisateurs locaux concernés ont privilege_level=1 explicite",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Tous les utilisateurs locaux concernés ont privilege_level=1 explicite ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/s1/sec-cr-t2-\nz.html#GUID-34B3E43E-0F79-40E8-82B6-A4B5F1AFF1AD",
+      "review_note": "Le défaut privilege 1 ne figure pas dans la rubrique Default Value ; vérifier Cisco et distinction explicite/effective.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.2",
+      "pages": [
+        36,
+        37
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Chaque VTY effective accepte uniquement transport input ssh",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Chaque VTY effective accepte uniquement transport input ssh ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/termserv/command/reference/tsv_s1.htm\nl#wp1069219",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.3",
+      "pages": [
+        38,
+        39
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "La ligne aux 0 effective a exec_enabled=false",
+      "scope": "inventaire AUX",
+      "pass_condition": "La ligne aux 0 effective a exec_enabled=false ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de inventaire AUX démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-429A2B8C-FC26-49C4-\n94C4-0FD99C32EC34",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.4",
+      "pages": [
+        40,
+        41
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "security.acls"
+      ],
+      "condition_proposed": "ACL de gestion existante et restrictive; contenu et sources autorisées à vérifier, simple référence insuffisante.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "ACL de gestion existante et restrictive; contenu et sources autorisées à vérifier, simple référence insuffisante. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a2.html#GUID-\n9EA733A3-1788-4882-B8C3-AB0A2949120C",
+      "review_note": "La seule présence ou référence ACL ne démontre pas que ses définitions sont appropriées ; vérifier contenu et politique de gestion.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.5",
+      "pages": [
+        42,
+        43
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Toutes les VTY couvertes ont une access-class entrante résolue; une référence sortante ne suffit pas.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Toutes les VTY couvertes ont une access-class entrante résolue; une référence sortante ne suffit pas. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a2.html#GUID-\nFB9BC58A-F00A-442A-8028-1E9E260E54D3",
+      "review_note": "Vérifier direction entrante, références et couverture de toutes les VTY.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.6",
+      "pages": [
+        44,
+        45
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Chaque AUX effective a idle_timeout_seconds entre 1 et 600",
+      "scope": "inventaire AUX",
+      "pass_condition": "Chaque AUX effective a idle_timeout_seconds entre 1 et 600 ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de inventaire AUX démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref.pdf",
+      "vendor_value_candidate": 600,
+      "vendor_note": "Délai EXEC documenté; couverture des lignes et absence vérifiée requises.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-76805E6F-9E89-4457-\nA9DC-5944C8FE5419",
+      "review_note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.7",
+      "pages": [
+        46,
+        47
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Chaque console effective a idle_timeout_seconds entre 1 et 600",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Chaque console effective a idle_timeout_seconds entre 1 et 600 ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref.pdf",
+      "vendor_value_candidate": 600,
+      "vendor_note": "Délai EXEC documenté; couverture des lignes et absence vérifiée requises.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-76805E6F-9E89-4457-\nA9DC-5944C8FE5419",
+      "review_note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.8",
+      "pages": [
+        48,
+        49
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Chaque TTY effective a idle_timeout_seconds entre 1 et 600",
+      "scope": "inventaire TTY",
+      "pass_condition": "Chaque TTY effective a idle_timeout_seconds entre 1 et 600 ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de inventaire TTY démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref.pdf",
+      "vendor_value_candidate": 600,
+      "vendor_note": "Délai EXEC documenté; couverture des lignes et absence vérifiée requises.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-76805E6F-9E89-4457-\nA9DC-5944C8FE5419",
+      "review_note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.9",
+      "pages": [
+        50,
+        51
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Chaque VTY effective a idle_timeout_seconds entre 1 et 600",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Chaque VTY effective a idle_timeout_seconds entre 1 et 600 ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref.pdf",
+      "vendor_value_candidate": 600,
+      "vendor_note": "Délai EXEC documenté; couverture des lignes et absence vérifiée requises.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-76805E6F-9E89-4457-\nA9DC-5944C8FE5419",
+      "review_note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.10",
+      "pages": [
+        52,
+        53
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "Même prédicat que 1.2.9: timeout effectif de toutes les VTY entre 1 et 600 s; preuve show line ou équivalente suffisante.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Même prédicat que 1.2.9: timeout effectif de toutes les VTY entre 1 et 600 s; preuve show line ou équivalente suffisante. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": null,
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref.pdf",
+      "vendor_value_candidate": 600,
+      "vendor_note": "Délai EXEC documenté; couverture des lignes et absence vérifiée requises.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/D_through_E.html#GUID-76805E6F-9E89-4457-\nA9DC-5944C8FE5419",
+      "review_note": "Même procédure, seuil et remédiation que 1.2.9. Ne pas inventer de différence normative ; conserver les deux IDs. Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.2.11",
+      "pages": [
+        54,
+        55
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "condition_proposed": "AUX effective a allowed_transports=[none]",
+      "scope": "inventaire AUX",
+      "pass_condition": "AUX effective a allowed_transports=[none] ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de inventaire AUX démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/termserv/command/reference/tsv_s1.htm\nl#wp1069219",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.3.1",
+      "pages": [
+        56,
+        58
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "condition_proposed": "banner exec présent avec text_present=true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "banner exec présent avec text_present=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No banner is set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/A_through_B.html#GUID-0DEF5B57-A7D9-4912-\n861F-E837C82A3881",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.3.2",
+      "pages": [
+        59,
+        60
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "condition_proposed": "banner login présent avec text_present=true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "banner login présent avec text_present=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No banner is set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/A_through_B.html#GUID-FF0B6890-85B8-4B6A-\n90DD-1B7140C5D22F",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.3.3",
+      "pages": [
+        61,
+        62
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "condition_proposed": "banner motd présent avec text_present=true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "banner motd présent avec text_present=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No banner is set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/A_through_B.html#GUID-7416C789-9561-44FC-\nBB2A-D8D8AFFB77DD",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.4.1",
+      "pages": [
+        63,
+        64
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "condition_proposed": "Secret enable explicitement configuré",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Secret enable explicitement configuré ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No enable secret password setup by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-\ne1.html#GUID-944C261C-7D4A-49E1-AA8F-C754750BDE47",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.4.2",
+      "pages": [
+        65,
+        66
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "condition_proposed": "service password-encryption effectif à true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "service password-encryption effectif à true ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Service password encryption is not set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/s1/sec-cr-s1.html#GUID-\nCC0E305A-604E-4A74-8A1A-975556CE5871",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.4.3",
+      "pages": [
+        67,
+        68
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "condition_proposed": "Chaque compte local concerné utilise username secret et non password",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Chaque compte local concerné utilise username secret et non password ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No passwords are set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/s1/sec-cr-t2-\nz.html#GUID-5071E577-5249-4EA1-9226-BD426BEAD5B9",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.1",
+      "pages": [
+        69,
+        70
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "condition_proposed": "Si SNMP non requis, agent désactivé; preuve explicite fiable ou show snmp community; usage métier attesté.",
+      "scope": "SNMP non requis",
+      "pass_condition": "Si SNMP non requis, agent désactivé; preuve explicite fiable ou show snmp community; usage métier attesté. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de SNMP non requis démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\nbook.html",
+      "review_note": "Usage métier et état agent distincts ; audit show snmp community.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.2",
+      "pages": [
+        71,
+        72
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "condition_proposed": "Aucune communauté ne porte le nom par défaut private",
+      "scope": "usage SNMP et objets concernés",
+      "pass_condition": "Aucune communauté ne porte le nom par défaut private ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et objets concernés démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns2.html#GUID-2F3F13E4-EE81-4590-871D-6AE1043473DE",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.3",
+      "pages": [
+        73,
+        74
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "condition_proposed": "Aucune communauté ne porte le nom par défaut public",
+      "scope": "usage SNMP et objets concernés",
+      "pass_condition": "Aucune communauté ne porte le nom par défaut public ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et objets concernés démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns2.html#GUID-2F3F13E4-EE81-4590-871D-6AE1043473DE",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.4",
+      "pages": [
+        75,
+        76
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "condition_proposed": "Aucune communauté RW dans inventaire complet; ne pas exiger RO explicite si valeur effective prouvée.",
+      "scope": "usage SNMP et objets concernés",
+      "pass_condition": "Aucune communauté RW dans inventaire complet; ne pas exiger RO explicite si valeur effective prouvée. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et objets concernés démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns2.html#GUID-2F3F13E4-EE81-4590-871D-6AE1043473DE",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.5",
+      "pages": [
+        77,
+        78
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "condition_proposed": "Chaque communauté possède une référence access_list valide",
+      "scope": "usage SNMP et objets concernés",
+      "pass_condition": "Chaque communauté possède une référence access_list valide ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et objets concernés démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "No ACL is set for SNMP",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns2.html#GUID-2F3F13E4-EE81-4590-871D-6AE1043473DE",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.6",
+      "pages": [
+        79,
+        80
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "security.acls"
+      ],
+      "condition_proposed": "ACL utilisée par SNMP déclarée avec règles adaptées",
+      "scope": "usage SNMP et objets concernés",
+      "pass_condition": "ACL utilisée par SNMP déclarée avec règles adaptées ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et objets concernés démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "SNMP does not use an access list.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-a2.html#GUID-\n9EA733A3-1788-4882-B8C3-AB0A2949120C",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.7",
+      "pages": [
+        81,
+        82
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.hosts"
+      ],
+      "condition_proposed": "Si SNMP utilisé, au moins un hôte de notification est configuré",
+      "scope": "usage SNMP et besoin de notifications",
+      "pass_condition": "Si SNMP utilisé, au moins un hôte de notification est configuré ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et besoin de notifications démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "A recipient is not specified to receive notifications.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns5.html#GUID-D84B2AB5-6485-4A23-8C26-73E50F73EE61",
+      "review_note": "Le texte de justification conditionne les notifications au besoin d’alertes ; ne pas supposer ce besoin.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.8",
+      "pages": [
+        83,
+        84
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.snmp.snmp_traps_enabled"
+      ],
+      "condition_proposed": "SNMP traps snmp activé explicitement",
+      "scope": "usage SNMP et besoin de notifications",
+      "pass_condition": "SNMP traps snmp activé explicitement ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMP et besoin de notifications démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "SNMP notifications are disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns3.html#GUID-EB3EB677-A355-42C6-A139-85BA30810C54",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.9",
+      "pages": [
+        85,
+        86
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.snmp.groups"
+      ],
+      "condition_proposed": "Chaque groupe SNMPv3 a security_level=priv",
+      "scope": "usage SNMPv3 et inventaire des objets",
+      "pass_condition": "Chaque groupe SNMPv3 a security_level=priv ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMPv3 et inventaire des objets démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "No SNMP server groups are configured.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns5.html#GUID-56E87D02-C56F-4E2D-A5C8-617E31740C3F",
+      "review_note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "1.5.10",
+      "pages": [
+        87,
+        89
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.snmp.users"
+      ],
+      "condition_proposed": "Chaque utilisateur SNMPv3 a privacy_algorithm AES >=128",
+      "scope": "usage SNMPv3 et inventaire des objets",
+      "pass_condition": "Chaque utilisateur SNMPv3 a privacy_algorithm AES >=128 ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage SNMPv3 et inventaire des objets démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "SNMP username as not set by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/snmp/command/nm-snmp-cr-\ns5.html#GUID-4EED4031-E723-4B84-9BBF-610C3CF60E31",
+      "review_note": "L’inventaire show snmp user est nécessaire si les utilisateurs ne figurent pas dans le fichier. Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "pages": [
+        90,
+        91
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "condition_proposed": "hostname non vide et non par défaut",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "hostname non vide et non par défaut ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "The default hostname is Router.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/F_through_K.html#GUID-F3349988-EC16-484A-\nBE81-4C40110E6625",
+      "review_note": "Le texte Audit parle à tort de fuseau horaire ; commande et titre concernent hostname.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "pages": [
+        92,
+        93
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "condition_proposed": "ip domain-name configuré non vide",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "ip domain-name configuré non vide ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No domain is set.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/ipaddr/command/ipaddr-\ni3.html#GUID-A706D62B-9170-45CE-A2C2-7B2052BE2CAB",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "pages": [
+        94,
+        95
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "condition_proposed": "Taille RSA connue et >=2048 bits",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Taille RSA connue et >=2048 bits ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "RSA key pairs do not exist.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/a1/sec-cr-c4.html#GUID-\n2AECF701-D54A-404E-9614-D3AAB049BC13",
+      "review_note": "Le benchmark avertit que la procédure ne montre pas le modulus ; ne pas inventer la taille RSA.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "pages": [
+        96,
+        97
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "condition_proposed": "Timeout effectif entre 1 et 60 s selon politique projet proposée; 60 est la remédiation CIS, pas un seuil explicitement formulé.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Timeout effectif entre 1 et 60 s selon politique projet proposée; 60 est la remédiation CIS, pas un seuil explicitement formulé. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "SSH in not enabled by default.",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html",
+      "vendor_value_candidate": 120,
+      "vendor_note": "Timeout SSH documenté; service actif et version applicable requis.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i3.html#GUID-\n5BAC7A2B-0A25-400F-AEE9-C22AE08513C6",
+      "review_note": "60 s est la valeur proposée en remédiation ; 120 s est la limite citée en information additionnelle, pas le défaut numérique dans CIS. Seuil <=60 est une formalisation projet à valider.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "pages": [
+        98,
+        99
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "condition_proposed": "Maximum 3 selon politique projet proposée; SSH actif et nombre effectif attesté.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Maximum 3 selon politique projet proposée; SSH actif et nombre effectif attesté. ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "SSH is not enabled by default. When set, the default value is 3.",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_ssh/configuration/15-e/sec-usr-ssh-15-e-book/sec-secure-shell-v2.html",
+      "vendor_value_candidate": 3,
+      "vendor_note": "Exemple Cisco à 3; défaut conditionnel confirmé par CIS, exemple seul non probant.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i3.html#GUID-\n5BAC7A2B-0A25-400F-AEE9-C22AE08513C6",
+      "review_note": "Le défaut 3 est explicitement indiqué lorsque SSH est activé. Maximum <=3 est une formalisation de la remédiation.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "pages": [
+        100,
+        101
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "condition_proposed": "version=2 avec version_setting=configured ou preuve IOS équivalente",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "version=2 avec version_setting=configured ou preuve IOS équivalente ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "SSH is not enabled by default. When enabled, SSH operates in compatibility mode (versions \n1 and 2 supported).",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i3.html#GUID-\n170AECF1-4B5B-462A-8CC8-999DEDC45C21",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.2",
+      "pages": [
+        102,
+        103
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "condition_proposed": "CDP global explicitement désactivé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "CDP global explicitement désactivé ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Enabled on all platforms except the Cisco 10000 Series Edge Services Router",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/cdp/command/cdp-cr-\na1.html#GUID-E006FAC8-417E-4C3F-B732-4D47B0447750",
+      "review_note": "Exception Cisco 10000 Series Edge Services Router explicitement documentée.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.3",
+      "pages": [
+        104,
+        105
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "condition_proposed": "BOOTP serveur explicitement désactivé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "BOOTP serveur explicitement désactivé ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Enabled",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/F_through_K.html",
+      "vendor_value_candidate": null,
+      "vendor_note": "La commande ignore BOOTP est documentée à partir de 12.2(8)T; vérifier le train et le service DHCP.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. Cisco IOS software receives Cisco Discovery Protocol information",
+      "review_note": "Titre/audit et remédiation emploient des commandes différentes ; confirmer équivalence par version.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.4",
+      "pages": [
+        106,
+        107
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "condition_proposed": "service dhcp explicitement désactivé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "service dhcp explicitement désactivé ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Enabled by default, but also requires a DHCP pool to be set to activate the DHCP server.",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dhcp/configuration/15-mt/dhcp-15-mt-book/config-dhcp-server.html",
+      "vendor_value_candidate": true,
+      "vendor_note": "Service global activé; écoute effective distincte.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/ipaddr/command/ipaddr-\nr1.html#GUID-1516B259-AA28-4839-B968-8DDBF0B382F6",
+      "review_note": "Audit absence de résultat en tension avec défaut activé ; distinguer service global et pool actif.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.5",
+      "pages": [
+        108,
+        109
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "condition_proposed": "identd explicitement désactivé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "identd explicitement désactivé ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Disabled by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/solutions/Enterprise/Security/Baseline_Securi\nty/sec_chap4.html#wp1056539",
+      "review_note": "Défaut désactivé selon CIS ; distinguer absence et preuve de couverture.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.6",
+      "pages": [
+        110,
+        111
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "condition_proposed": "TCP keepalives entrants activés",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "TCP keepalives entrants activés ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Disabled by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/R_through_setup.html#GUID-1489ABA3-2428-\n4A64-B252-296A035DB85E",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.7",
+      "pages": [
+        112,
+        113
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "condition_proposed": "TCP keepalives sortants activés",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "TCP keepalives sortants activés ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Disabled by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/R_through_setup.html#GUID-9321ECDC-6284-\n4BF6-BA4A-9CEEF5F993E5",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.1.8",
+      "pages": [
+        114,
+        115
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "condition_proposed": "service pad explicitement désactivé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "service pad explicitement désactivé ; preuve suffisante et portée couverte.",
+      "fail_condition": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Enabled by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/wan/command/wan-\ns1.html#GUID-C5497B77-3FD4-4D2F-AB08-1317D5F5473B",
+      "review_note": "Audit absence de résultat en tension avec défaut activé ; vérifier état effectif.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.1",
+      "pages": [
+        116,
+        117
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "condition_proposed": "logging on effectif à true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "logging on effectif à true ; preuve suffisante et portée couverte.",
+      "fail_condition": "logging off effectif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Logging is not enabled/",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html",
+      "vendor_value_candidate": true,
+      "vendor_note": "Contradiction avec le texte CIS; arbitrage requis.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/netmgmt/command/reference/nm_09.htm\nl#wp1014324",
+      "review_note": "CIS indique logging non activé alors que registre candidat propose true ; arbitrage Cisco nécessaire.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.2",
+      "pages": [
+        118,
+        119
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.buffered_enabled"
+      ],
+      "condition_proposed": "Logging buffered activé avec buffer_size_bytes renseigné",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Logging buffered activé avec buffer_size_bytes renseigné ; preuve suffisante et portée couverte.",
+      "fail_condition": "tampon désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No logging buffer is set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/netmgmt/command/reference/nm_09.htm\nl#wp1060051",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.3",
+      "pages": [
+        120,
+        121
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "condition_proposed": "Seuil console critical (2), journalisation console active; accepter un seuil plus restrictif seulement après arbitrage projet.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Seuil console critical (2), journalisation console active; accepter un seuil plus restrictif seulement après arbitrage projet. ; preuve suffisante et portée couverte.",
+      "fail_condition": "niveau 3 à 7 ou console désactivée selon exigence à confirmer ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Tthe default is to log all messages",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-1s/bsm-troubleshooting.html",
+      "vendor_value_candidate": 7,
+      "vendor_note": "Seuil console par défaut dans 15.1S.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": null,
+      "review_note": "CIS demande critical ; le choix critical ou plus restrictif est une interprétation projet, pas un seuil explicite CIS.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.4",
+      "pages": [
+        122,
+        123
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "condition_proposed": "Au moins une adresse de destination syslog valide",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Au moins une adresse de destination syslog valide ; preuve suffisante et portée couverte.",
+      "fail_condition": "aucune destination IP requise ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "System logging messages are not sent to any remote host.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/netmgmt/command/reference/nm_09.htm\nl#wp1082864",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.5",
+      "pages": [
+        124,
+        125
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "condition_proposed": "Seuil trap informational (6); distinguer le seuil de la transmission et du destinataire, pas de généralisation à debugging.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Seuil trap informational (6); distinguer le seuil de la transmission et du destinataire, pas de généralisation à debugging. ; preuve suffisante et portée couverte.",
+      "fail_condition": "niveau 0 à 5 ou envoi désactivé si exigé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Disabled",
+      "vendor_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-1s/bsm-troubleshooting.html",
+      "vendor_value_candidate": 6,
+      "vendor_note": "Seuil trap, distinct de la présence de destinataire.",
+      "vendor_status": "SOURCE_CONSULTED_SCOPE_PENDING",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/netmgmt/command/reference/nm_09.htm\nl#wp1015177",
+      "review_note": "CIS indique Disabled, registre informational ; distinguer destination absente et seuil configuré. Audit demande informational, pas toute sévérité plus verbeuse.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.6",
+      "pages": [
+        126,
+        127
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "condition_proposed": "Timestamp debug datetime présent et actif",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Timestamp debug datetime présent et actif ; preuve suffisante et portée couverte.",
+      "fail_condition": "format incompatible ou absence établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Time stamps are applied to debug and logging messages.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/R_through_setup.html#GUID-DC110E59-D294-\n4E3D-B67F-CCB06E607FC6",
+      "review_note": "Défaut timestamps ne démontre pas format debug datetime.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.2.7",
+      "pages": [
+        128,
+        130
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "condition_proposed": "Interface source logging déclarée et résolue",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Interface source logging déclarée et résolue ; preuve suffisante et portée couverte.",
+      "fail_condition": "absence de liaison explicite ou référence invalide établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "The wildcard interface address is used.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios/netmgmt/command/reference/nm_09.htm\nl#wp1095099",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "pages": [
+        131,
+        132
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "condition_proposed": "NTP authenticate activé",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "NTP authenticate activé ; preuve suffisante et portée couverte.",
+      "fail_condition": "Authentication disabled ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "NTP authentication is not enabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/bsm/command/bsm-cr-\nn1.html#GUID-8BEBDAF4-6D03-4C3E-B8D6-6BCBC7D0F324",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "pages": [
+        133,
+        134
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "condition_proposed": "Au moins une clé NTP déclarée avec secret_configured=true",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Au moins une clé NTP déclarée avec secret_configured=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "Required key absent or invalid ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No authentication key is defined for NTP.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/bsm/command/bsm-cr-\nn1.html#GUID-0435BFD1-D7D7-41D4-97AC-7731C11226BC",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "pages": [
+        135,
+        136
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "condition_proposed": "Au moins un trusted-key déclaré et correspondant à une clé existante",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Au moins un trusted-key déclaré et correspondant à une clé existante ; preuve suffisante et portée couverte.",
+      "fail_condition": "Required trust reference absent or invalid ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Authentication of the identity of the system is disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/bsm/command/bsm-cr-\nn1.html#GUID-89CA798D-0F12-4AE8-B382-DE10CBD261DB",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "pages": [
+        137,
+        138
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "condition_proposed": "Chaque serveur NTP concerné possède authentication_key_id résolu",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Chaque serveur NTP concerné possède authentication_key_id résolu ; preuve suffisante et portée couverte.",
+      "fail_condition": "Observed server has no key or invalid reference, with sufficient evidence ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No NTP key is set by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": null,
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.3.2",
+      "pages": [
+        139,
+        140
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "condition_proposed": "Au moins un serveur NTP a une adresse IP utilisable",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Au moins un serveur NTP a une adresse IP utilisable ; preuve suffisante et portée couverte.",
+      "fail_condition": "Required server absent with sufficient evidence ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No servers are configured by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/bsm/command/bsm-cr-\nn1.html#GUID-255145EB-D656-43F0-B361-D9CBCC794112",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.4.1",
+      "pages": [
+        141,
+        142
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "condition_proposed": "Vérifier une loopback IPv4 adressée; cardinalité exactement une proposée selon titre, divergence avec audit à arbitrer.",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Vérifier une loopback IPv4 adressée; cardinalité exactement une proposée selon titre, divergence avec audit à arbitrer. ; preuve suffisante et portée couverte.",
+      "fail_condition": "Absence de Loopback adressée établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "There are no loopback interfaces defined by default.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF",
+      "review_note": "Titre demande une seule loopback ; audit demande une adresse sur une loopback. Arbitrer cardinalité au lieu de supposer au moins une.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.4.2",
+      "pages": [
+        143,
+        144
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.aaa.radius_source_interface"
+      ],
+      "condition_proposed": "Chaque protocole AAA distant utilisé dispose de la source exigée; référence vers interface résolue.",
+      "scope": "AAA distant",
+      "pass_condition": "Chaque protocole AAA distant utilisé dispose de la source exigée; référence vers interface résolue. ; preuve suffisante et portée couverte.",
+      "fail_condition": "Source requise absente ou non conforme, preuve suffisante ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de AAA distant démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i2.html#GUID-\n22E8B211-751F-48E0-9C76-58F0FE0AABA8 \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i3.html#GUID-\n54A00318-CF69-46FC-9ADC-313BFC436713",
+      "review_note": "Audit porte sur sources TACACS/RADIUS ; vérifier chaque protocole utilisé et politique loopback.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.4.3",
+      "pages": [
+        145,
+        146
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "condition_proposed": "NTP source_interface pointe vers interface kind=loopback",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "NTP source_interface pointe vers interface kind=loopback ; preuve suffisante et portée couverte.",
+      "fail_condition": "Source requise absente ou incorrecte établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Source address is determined by the outgoing interface.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/bsm/command/bsm-cr-\nn1.html#GUID-DF29FBFB-E1C0-4E5C-9013-D4CE59CA0B88",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "2.4.4",
+      "pages": [
+        147,
+        149
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "system.file_transfer"
+      ],
+      "condition_proposed": "TFTP source-interface pointe vers loopback effective",
+      "scope": "usage TFTP",
+      "pass_condition": "TFTP source-interface pointe vers loopback effective ; preuve suffisante et portée couverte.",
+      "fail_condition": "TFTP applicable et source non conforme établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de usage TFTP démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "The address of the closest interface to the destination is selected as the source address.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-\nxml/ios/fundamentals/command/F_through_K.html#GUID-9AA27050-A578-47CD-\n9F1D-5A8E2B449209",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.1.1",
+      "pages": [
+        150,
+        151
+      ],
+      "profile": [
+        "Level 1"
+      ],
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "condition_proposed": "ip source-route désactivé explicitement",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "ip source-route désactivé explicitement ; preuve suffisante et portée couverte.",
+      "fail_condition": "Activation explicite ou défaut applicable en configuration complète ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "Enabled by default",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/ipaddr/command/ipaddr-\ni4.html#GUID-C7F971DD-358F-4B43-9F3E-244F5D4A3A93",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.1.3",
+      "pages": [
+        154,
+        155
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "condition_proposed": "Aucune interface kind=tunnel effective n'est définie",
+      "scope": "global; profil CIS sélectionné et fonction supportée",
+      "pass_condition": "Aucune interface kind=tunnel effective n'est définie ; preuve suffisante et portée couverte.",
+      "fail_condition": "Au moins une interface Tunnel définie, même shutdown ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Non autorisé par défaut; exception CIS démontrée requise.",
+      "cis_default": "No tunnel interfaces are defined",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.1.4",
+      "pages": [
+        156,
+        157
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "condition_proposed": "Chaque interface concernée active urpf_enabled=true avec mode conforme",
+      "scope": "interfaces soumises à uRPF",
+      "pass_condition": "Chaque interface concernée active urpf_enabled=true avec mode conforme ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation établie sur interface applicable ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de interfaces soumises à uRPF démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Unicast RPF is disabled.",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/security/d1/sec-cr-i3.html#GUID-\n2ED313DB-3D3F-49D7-880A-047463632757",
+      "review_note": "Le périmètre des interfaces appropriées exige une politique réseau.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "pages": [
+        163,
+        164
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Une chaîne de clés EIGRP nécessaire est déclarée",
+      "scope": "EIGRP",
+      "pass_condition": "Une chaîne de clés EIGRP nécessaire est déclarée ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-A62E89F5-0B8B-4CF0-B4EB-08F2762D88BB",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "pages": [
+        165,
+        166
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Chaque chaîne EIGRP concernée contient au moins une entrée key",
+      "scope": "EIGRP",
+      "pass_condition": "Chaque chaîne EIGRP concernée contient au moins une entrée key ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-3F31B2E0-0E4B-4F49-A4A8-8ADA1CA0D73F",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "pages": [
+        167,
+        168
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Chaque key EIGRP concernée a secret_configured=true",
+      "scope": "EIGRP",
+      "pass_condition": "Chaque key EIGRP concernée a secret_configured=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-D7A8DC18-2E16-4EA5-8762-8B68B94CC43E",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "pages": [
+        169,
+        170
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "condition_proposed": "Une famille address-family ipv4 autonome est configurée pour EIGRP nommé",
+      "scope": "EIGRP nommé",
+      "pass_condition": "Une famille address-family ipv4 autonome est configurée pour EIGRP nommé ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP nommé démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-67388D6C-AE9C-47CA-8C35-2A2CF9FA668E \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-C03CFC8A-3CE3-4CF9-9D65-52990DBD3377",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "pages": [
+        171,
+        172
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "condition_proposed": "Un bloc af-interface default applicable est présent",
+      "scope": "EIGRP nommé",
+      "pass_condition": "Un bloc af-interface default applicable est présent ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP nommé démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-67388D6C-AE9C-47CA-8C35-2A2CF9FA668E \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-C03CFC8A-3CE3-4CF9-9D65-52990DBD3377 \n3. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-DC0EF1D3-DFD4-45DF-A553-FA432A3E7233",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "pages": [
+        173,
+        174
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "condition_proposed": "Chaque interface EIGRP nommée concernée a authentication.key_chain_reference résolue",
+      "scope": "EIGRP nommé",
+      "pass_condition": "Chaque interface EIGRP nommée concernée a authentication.key_chain_reference résolue ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP nommé démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "No key chains are specified for EIGRP",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-67388D6C-AE9C-47CA-8C35-2A2CF9FA668E \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-C03CFC8A-3CE3-4CF9-9D65-52990DBD3377 \n3. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-6B6ED6A3-1AAA-4EFA-B6B8-9BF11EEC37A0",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "pages": [
+        175,
+        176
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "condition_proposed": "Chaque interface EIGRP nommée concernée a authentication.method=md5",
+      "scope": "EIGRP nommé",
+      "pass_condition": "Chaque interface EIGRP nommée concernée a authentication.method=md5 ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP nommé démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not defined",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-67388D6C-AE9C-47CA-8C35-2A2CF9FA668E \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-C03CFC8A-3CE3-4CF9-9D65-52990DBD3377 \n3. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\na1.html#GUID-A29E0EF6-4CEF-40A7-9824-367939001B73",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "pages": [
+        177,
+        178
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "condition_proposed": "Chaque interface EIGRP classique concernée référence une key-chain valide",
+      "scope": "EIGRP classique",
+      "pass_condition": "Chaque interface EIGRP classique concernée référence une key-chain valide ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP classique démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-0B344B46-5E8E-4FE2-A3E0-D92410CE5E91",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "pages": [
+        179,
+        180
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "condition_proposed": "Chaque interface EIGRP classique concernée configure authentication.method=md5",
+      "scope": "EIGRP classique",
+      "pass_condition": "Chaque interface EIGRP classique concernée configure authentication.method=md5 ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de EIGRP classique démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_eigrp/command/ire-\ni1.html#GUID-8D1B0697-8E96-4D8A-BD20-536956D68506",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "pages": [
+        181,
+        182
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "condition_proposed": "Les zones OSPF applicables ont authentication.method=message_digest",
+      "scope": "OSPF",
+      "pass_condition": "Les zones OSPF applicables ont authentication.method=message_digest ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de OSPF démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_ospf/command/ospf-\ni1.html#GUID-3D5781A3-F8DF-4760-A551-6A3AB80A42ED \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_ospf/command/ospf-\na1.html#GUID-81D0F753-D8D5-494E-9A10-B15433CFD445",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "pages": [
+        183,
+        184
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "condition_proposed": "Chaque interface OSPF concernée configure une clé MD5 message-digest",
+      "scope": "OSPF",
+      "pass_condition": "Chaque interface OSPF concernée configure une clé MD5 message-digest ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de OSPF démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_ospf/command/ospf-\ni1.html#GUID-939C79FF-8C09-4D5A-AEB5-DAF25038CA18",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "pages": [
+        185,
+        186
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Chaîne de clés RIP requise déclarée",
+      "scope": "RIPv2",
+      "pass_condition": "Chaîne de clés RIP requise déclarée ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de RIPv2 démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-A62E89F5-0B8B-4CF0-B4EB-08F2762D88BB",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "pages": [
+        187,
+        188
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Chaîne RIP concernée contient au moins une entrée key",
+      "scope": "RIPv2",
+      "pass_condition": "Chaîne RIP concernée contient au moins une entrée key ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de RIPv2 démontrée et exception conforme au CIS approuvée.",
+      "cis_default": null,
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-3F31B2E0-0E4B-4F49-A4A8-8ADA1CA0D73F",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "pages": [
+        189,
+        190
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "condition_proposed": "Clés RIP concernées ont secret_configured=true",
+      "scope": "RIPv2",
+      "pass_condition": "Clés RIP concernées ont secret_configured=true ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de RIPv2 démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_pi/command/iri-cr-\na1.html#GUID-D7A8DC18-2E16-4EA5-8762-8B68B94CC43E",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "pages": [
+        191,
+        192
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "condition_proposed": "Chaque interface RIP concernée référence une key-chain définie",
+      "scope": "RIPv2",
+      "pass_condition": "Chaque interface RIP concernée référence une key-chain définie ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de RIPv2 démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_rip/command/irr-cr-\nrip.html#GUID-C1C84D0D-4BD0-4910-911A-ADAB458D0A84",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "pages": [
+        193,
+        194
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "condition_proposed": "Chaque interface RIP concernée a authentication mode MD5",
+      "scope": "RIPv2",
+      "pass_condition": "Chaque interface RIP concernée a authentication mode MD5 ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de RIPv2 démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/interface/command/ir-\ni1.html#GUID-0D6BDFCD-3FBB-4D26-A274-C1221F8592DF \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_rip/command/irr-cr-\nrip.html#GUID-47536344-60DC-4D30-9E03-94FF336332C7",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "pages": [
+        195,
+        196
+      ],
+      "profile": [
+        "Level 2"
+      ],
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "condition_proposed": "Chaque voisin BGP concerné possède une authentification par mot de passe configurée",
+      "scope": "BGP",
+      "pass_condition": "Chaque voisin BGP concerné possède une authentification par mot de passe configurée ; preuve suffisante et portée couverte.",
+      "fail_condition": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert. ; vérifier le prédicat révisé et la couverture avant conclusion.",
+      "unknown_condition": "Preuve insuffisante, contradiction, couverture ou applicabilité indéterminée, défaut non validé, ou arbitrage documentaire ouvert.",
+      "na_condition": "Absence ou inapplicabilité de BGP démontrée et exception conforme au CIS approuvée.",
+      "cis_default": "Not set",
+      "vendor_url": null,
+      "vendor_value_candidate": null,
+      "vendor_note": "Référence CIS disponible; contrôle externe non effectué dans ce lot.",
+      "vendor_status": "NOT_INDEPENDENTLY_CHECKED",
+      "cis_references": "1. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_bgp/command/bgp-\nn1.html#GUID-A8900842-ECF3-42D3-B188-921BE0EC060B \n2. http://www.cisco.com/en/US/docs/ios-xml/ios/iproute_bgp/command/bgp-\nm1.html#GUID-159A8006-F0DF-4B82-BB71-C39D2C134205",
+      "review_note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés.",
+      "semantic_status": "PROPOSED_REVIEW_REQUIRED",
+      "automatic_application": false,
+      "approved_profiles": []
+    }
+  ],
+  "manual_ids": [
+    "3.1.2",
+    "3.2.1",
+    "3.2.2"
+  ]
+}

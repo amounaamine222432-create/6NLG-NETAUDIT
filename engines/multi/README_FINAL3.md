@@ -1,0 +1,5 @@
+# MV-04-FINAL-3
+Run `bash run_mv04final3.sh`. Python dependencies unchanged from FINAL2.
+193/197 source-candidate evaluators, 4 diagnostic-only, 45 manual. Not official CIS certification. The 11 added candidate checks are partial; some only establish static observations or attested non-applicability, not effective compliance. No changes to previous modules. No mixed topology planned.
+Four diagnostics: Juniper 2.1 (filter semantics and manual classification), 4.1.3 (effective peer TTL), 6.9.1 (password complexity cannot be inferred from hash), Fortinet 3.3 (ISDB objects, policy order and scope).
+Attestation is a caller assertion bound to the exact capture hash, not proof of truth. Never use synthetic attestations on production captures. Active keys, hardware applicability, license/database state and external AAA behavior require further evidence. The four source examples retain their global verdicts. See results_final3/summary.json and tests.log. Tests are targeted, not exhaustive per-rule qualification.

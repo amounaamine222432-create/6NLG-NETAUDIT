@@ -1,0 +1,36 @@
+{
+  "status": "P6A_PLUS_330_SYNTHETIC_PASS",
+  "total": 330,
+  "matches": 330,
+  "previous_cases": 162,
+  "previous_matches": 162,
+  "new_template_variant_cases": 168,
+  "new_matches": 168,
+  "triplet_rules": 110,
+  "previous_holdout_rules": 54,
+  "independent_blind_oracle_extension": false,
+  "remaining_rules": [],
+  "expected_counts": {
+    "PASS": 110,
+    "FAIL": 110,
+    "UNKNOWN": 110
+  },
+  "matched_by_expected": {
+    "PASS": 110,
+    "FAIL": 110,
+    "UNKNOWN": 110
+  },
+  "verified_candidate_files": 104,
+  "oracle_sha256": "632e5df06e1ff1647d1871f14691fb67360bab51055af89db5280f61f08081eb",
+  "candidate_sha256": "06a80b34ae0e088685545d96f4ce9415f72b82253b55c137cf123b7edd30fa23",
+  "extension_inputs_sha256": "66135e68ab801536ef91d24a2b43af62070a7dcad14ba84929744b6d9a677ac6",
+  "extension_oracles_sha256": "c8b49873fa94a270dbb346c234a8bb56a19bde2a71bb0555a869257e69ded58a",
+  "duration_seconds": 64.658,
+  "failures": [],
+  "limitations": [
+    "168 additional cases adapt existing raw test scaffolding, not a blind independent oracle suite.",
+    "Synthetic CLI and external JSONL evidence only; no live IOS or active collectors.",
+    "No new CIS90 replay.",
+    "Passing triplets establish targeted coverage only."
+  ]
+}

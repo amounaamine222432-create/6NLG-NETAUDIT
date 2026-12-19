@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "snapshot_sha256": "cbf4a5eebe4728b804753161d3d1542ec6f986158727a9527d41b997dc101a6c",
+  "attestation": {
+    "snapshot_sha256": "cbf4a5eebe4728b804753161d3d1542ec6f986158727a9527d41b997dc101a6c",
+    "reviewer": "SYNTHETIC_LAB_PROFILE_NOT_INDEPENDENTLY_VERIFIED",
+    "evidence_reference": "R-TEST-02 synthetic scenario",
+    "verified_inventory": [],
+    "verified_scope": {
+      "tty": false,
+      "snmp_disabled": false,
+      "aaa_remote": false,
+      "tftp": false,
+      "urpf": true
+    },
+    "approved_exceptions": [
+      "1.1.5",
+      "1.2.8",
+      "2.4.2",
+      "2.4.4"
+    ]
+  },
+  "operational": {
+    "snapshot_sha256": "cbf4a5eebe4728b804753161d3d1542ec6f986158727a9527d41b997dc101a6c",
+    "collected_at": "2026-12-16T12:09:42.136040+00:00",
+    "outputs": {
+      "show version": "Cisco IOS Software, Version 15.4\nR-TEST-02 uptime is 1 day\n",
+      "show crypto key mypubkey rsa": "Key name: R-TEST-02.netaudit.lab\nKey size: 1024 bits\n",
+      "show line": "Tty Typ\n0 CTY\n1 AUX\n2 VTY\n3 VTY\n4 VTY\n5 VTY\n6 VTY\n7 VTY\n8 VTY\n9 VTY\n10 VTY\n11 VTY\n12 VTY\n13 VTY\n14 VTY\n15 VTY\n16 VTY\n17 VTY\n",
+      "show ip ssh": "SSH Enabled - version 1.0\nAuthentication timeout: 60 secs; Authentication retries: 2\n"
+    }
+  },
+  "policy": {
+    "synthetic": true,
+    "tty_present": false,
+    "snmp_disabled": false,
+    "aaa_remote": false,
+    "tftp": false,
+    "management_subnet": "192.168.100.0/24",
+    "urpf_interfaces": [
+      "GigabitEthernet0/1"
+    ],
+    "rsa_bits": 1024,
+    "snmp_scope": {
+      "synthetic": true,
+      "configuration_complete": true,
+      "required": true,
+      "v3_present": false,
+      "v3_inventory_complete": true,
+      "allowed_sources": [
+        "192.168.100.0/24"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+104
+{
+  "schema_version": "netaudit-joint/1",
+  "catalog_count": 200,
+  "counts": {
+    "UNKNOWN": 194,
+    "MANUAL": 3,
+    "FAIL": 3
+  },
+  "cis_targets_expected": 1,
+  "cis_targets_executed": 1,
+  "limitations": [
+    "No global compliance percentage: heterogeneous scopes and unknown enumeration.",
+    "CIS strict verdict is authoritative for the joint rollup; conditional verdict retained separately.",
+    "NDTS native scope verdicts retained; temporal instance PASS does not imply global PASS.",
+    "Manual controls not evaluated."
+  ],
+  "execution_status": "LOCAL_IR_SMOKE_ONLY",
+  "origin": "SYNTHETIC_FIXTURE",
+  "case": "temporal",
+  "as_of": "2026-12-15T10:05:00+01:00",
+  "failures": [],
+  "shared_capture_execution": false
+}

@@ -1,0 +1,151 @@
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "PASS": 23,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 27
+    },
+    "mv06a_same": {
+      "PASS": 25,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 24,
+      "FAIL": 1
+    },
+    "enriched_cd": {
+      "PASS": 34,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 16
+    },
+    "mv06a_enriched": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "mv06a_same": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "enriched_cd": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06a_enriched": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 97,
+      "PASS": 47,
+      "FAIL": 2
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    },
+    "mv06b_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 19,
+      "PASS": 76,
+      "NA": 40,
+      "FAIL": 11
+    },
+    "enriched_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 37,
+      "PASS": 77,
+      "NA": 30,
+      "FAIL": 2
+    },
+    "mv06b_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 14,
+      "PASS": 90,
+      "NA": 39,
+      "FAIL": 3
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 122,
+      "PASS": 3,
+      "FAIL": 21
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    },
+    "mv06b_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 70,
+      "NA": 30,
+      "PASS": 15,
+      "FAIL": 31
+    },
+    "enriched_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 87,
+      "PASS": 12,
+      "FAIL": 28,
+      "NA": 19
+    },
+    "mv06b_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    }
+  }
+}

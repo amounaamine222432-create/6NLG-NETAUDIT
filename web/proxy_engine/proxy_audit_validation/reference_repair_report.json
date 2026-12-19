@@ -1,0 +1,125 @@
+{
+  "synthetic_sources_hashed": 200,
+  "synthetic_unique_sources": 192,
+  "duplicate_groups": [
+    [
+      "SQ-T04-07",
+      "SQ-T08-07"
+    ],
+    [
+      "SQ-T04-02",
+      "SQ-T08-02"
+    ],
+    [
+      "SQ-T04-05",
+      "SQ-T08-05"
+    ],
+    [
+      "SQ-T04-03",
+      "SQ-T08-03"
+    ],
+    [
+      "SQ-T04-06",
+      "SQ-T08-06"
+    ],
+    [
+      "SQ-T04-01",
+      "SQ-T08-01"
+    ],
+    [
+      "SQ-T04-04",
+      "SQ-T08-04"
+    ],
+    [
+      "SQ-T04-08",
+      "SQ-T08-08"
+    ]
+  ],
+  "input_irs": 254,
+  "output_irs": 254,
+  "repaired": 10,
+  "originals_unchanged": true,
+  "native_validation": "NOT_RUN",
+  "repairs": [
+    {
+      "id": "SQ-T08-01",
+      "original_source": "corpus/synthetic/squid/SQ-T08-01/squid.conf",
+      "original_sha256": "f6170fb6a6b36304b8eb6664c6e8bfdcdadcd4f0bbb5eebf4ac09978d7c05bcd",
+      "repaired_sha256": "6e74c51e9a49219e14909d515a4c0f58ad8af805e6baeddad383d5a792536e27",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-01/squid.conf"
+    },
+    {
+      "id": "SQ-T08-02",
+      "original_source": "corpus/synthetic/squid/SQ-T08-02/squid.conf",
+      "original_sha256": "1b0781db0663b304abdc809354ad01ed51f3b2b39a1c3e8e501a5bba827cdfd1",
+      "repaired_sha256": "669846eb767d6ce55e1eef899f264fd56a74669e5201329f5f2aff4b99f9f3cf",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-02/squid.conf"
+    },
+    {
+      "id": "SQ-T08-03",
+      "original_source": "corpus/synthetic/squid/SQ-T08-03/squid.conf",
+      "original_sha256": "624275dfeb2c294d1b2b23342d6a252ba1c0b09a100814bc052a49b94a00a6bb",
+      "repaired_sha256": "f284f7ffb3863ee950c820a33948480ed98c5bdf3c0872459ad521ca74961ca3",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-03/squid.conf"
+    },
+    {
+      "id": "SQ-T08-04",
+      "original_source": "corpus/synthetic/squid/SQ-T08-04/squid.conf",
+      "original_sha256": "933b80c872bc5464bc48f37365c94e995a87358b63e65e862a855d6abaf3accf",
+      "repaired_sha256": "4c3a7608629f719f70427acbd1b3472580a86175d4017800f845390e67628191",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-04/squid.conf"
+    },
+    {
+      "id": "SQ-T08-05",
+      "original_source": "corpus/synthetic/squid/SQ-T08-05/squid.conf",
+      "original_sha256": "bca4815f01533ddcc4d4358cad1ab0eeff0f1b719871d6c6d17d134a2687358f",
+      "repaired_sha256": "2a10673e97e305a9f3967ea84e557cc2b6c726af4fccb25c027bb84a3b29e7ca",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-05/squid.conf"
+    },
+    {
+      "id": "SQ-T08-06",
+      "original_source": "corpus/synthetic/squid/SQ-T08-06/squid.conf",
+      "original_sha256": "eb5f39b94c9b1161bde5c335f47d735186dcdab27338e1711e982ea81b0259a0",
+      "repaired_sha256": "2df7e58814cadd4409250907c474608be58929e4cdbda59615cc756ca69549de",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-06/squid.conf"
+    },
+    {
+      "id": "SQ-T08-07",
+      "original_source": "corpus/synthetic/squid/SQ-T08-07/squid.conf",
+      "original_sha256": "59ee8335eafd8ccd533075a9657705782b22dde78f1aea15807fdf26f55b050d",
+      "repaired_sha256": "6d00f4b17fc710f19bb1c8fe92864829440b5c98583890b1b3248910ad46f0b2",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-07/squid.conf"
+    },
+    {
+      "id": "SQ-T08-08",
+      "original_source": "corpus/synthetic/squid/SQ-T08-08/squid.conf",
+      "original_sha256": "dc2ef1ba718a16af64c4628b99017238cd77fca7f03bb8fac412d89d8b4a5e99",
+      "repaired_sha256": "b0fb6e54a886fafe38e3baa98a54bf77b90e38c54277a2f9cbc891298afe2a2a",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-08/squid.conf"
+    },
+    {
+      "id": "SQ-T08-09",
+      "original_source": "corpus/synthetic/squid/SQ-T08-09/squid.conf",
+      "original_sha256": "91a520a2c5dcf709b70c8115dcfe961d9503b271dea165dd8156adbdc2c52388",
+      "repaired_sha256": "3adc526a8bac9901f92a2c06b10fa96a4359a210b98b778f4a75a6f1cac3f232",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-09/squid.conf"
+    },
+    {
+      "id": "SQ-T08-10",
+      "original_source": "corpus/synthetic/squid/SQ-T08-10/squid.conf",
+      "original_sha256": "4e367777868172dadc966499774892c86f27a0b85908a9597b4c7f0af36800a7",
+      "repaired_sha256": "ff255b69181ce0c48aeea9d8d012afd99661510af02cb79decbfc4dd68ee1e9f",
+      "reason": "Jinja2 trim_blocks removed newline after conditional http_access",
+      "corrected_source": "output/repaired_sources/corpus/synthetic/squid/SQ-T08-10/squid.conf"
+    }
+  ]
+}

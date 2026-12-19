@@ -1,0 +1,1882 @@
+{
+  "cases": [
+    {
+      "id": "R01-SECURE",
+      "group": "new",
+      "input": "corpus/new/R01-SECURE.cfg",
+      "sha256": "4335b2bf09666aa542785302e45b0c0fbd6711c1663e427f330f146f73780945",
+      "mode": "complete",
+      "basis": "CIS sections 1.1–1.4, 2.1, 3.1; explicit commands; positive targeted, not globally secure.",
+      "expected": {
+        "1.1.1": "PASS",
+        "1.1.2": "PASS",
+        "1.1.4": "PASS",
+        "1.1.6": "PASS",
+        "1.2.1": "PASS",
+        "1.2.2": "PASS",
+        "1.2.7": "PASS",
+        "1.2.9": "PASS",
+        "1.2.10": "PASS",
+        "1.3.1": "PASS",
+        "1.3.2": "PASS",
+        "1.3.3": "PASS",
+        "1.4.1": "PASS",
+        "1.4.2": "PASS",
+        "1.4.3": "PASS",
+        "2.1.1.1.1": "PASS",
+        "2.1.1.1.2": "PASS",
+        "2.1.1.2": "PASS",
+        "2.1.2": "PASS",
+        "2.1.3": "PASS",
+        "2.1.4": "PASS",
+        "2.1.5": "PASS",
+        "2.1.6": "PASS",
+        "2.1.7": "PASS",
+        "2.1.8": "PASS",
+        "3.1.1": "PASS"
+      }
+    },
+    {
+      "id": "R02-INSECURE",
+      "group": "new",
+      "input": "corpus/new/R02-INSECURE.cfg",
+      "sha256": "4838d2177636a72910146e77ab9789063124138e96fc40d2d71f703d374c6d2e",
+      "mode": "complete",
+      "basis": "Explicit contrary settings, missing required banners and enable secret in synthetic complete input; timeout zero disables inactivity timeout.",
+      "expected": {
+        "1.1.1": "FAIL",
+        "1.2.1": "FAIL",
+        "1.2.2": "FAIL",
+        "1.2.9": "FAIL",
+        "1.2.10": "FAIL",
+        "1.3.1": "FAIL",
+        "1.3.2": "FAIL",
+        "1.3.3": "FAIL",
+        "1.4.1": "FAIL",
+        "1.4.2": "FAIL",
+        "1.4.3": "FAIL",
+        "2.1.1.2": "FAIL",
+        "2.1.2": "FAIL",
+        "2.1.3": "FAIL",
+        "2.1.4": "FAIL",
+        "2.1.5": "FAIL",
+        "2.1.6": "FAIL",
+        "2.1.7": "FAIL",
+        "2.1.8": "FAIL",
+        "3.1.1": "FAIL",
+        "3.1.3": "FAIL"
+      }
+    },
+    {
+      "id": "R03-DEFAULTS",
+      "group": "new",
+      "input": "corpus/new/R03-DEFAULTS.cfg",
+      "sha256": "974264be0133ae323507eb3fbd39aaf66f4f8bc4ed7d387aa8f31c06793be9de",
+      "mode": "defaults",
+      "basis": "Conditional IOS default hypotheses only: CIS pp.44–52,65,106–112. No platform approval; hardware and operational facts unknown.",
+      "expected": {
+        "1.2.7": "PASS",
+        "1.2.9": "PASS",
+        "1.2.10": "PASS",
+        "2.1.5": "PASS",
+        "1.4.2": "FAIL",
+        "2.1.4": "FAIL",
+        "2.1.6": "FAIL",
+        "2.1.7": "FAIL",
+        "2.1.1.1.3": "UNKNOWN",
+        "1.2.3": "UNKNOWN",
+        "1.1.5": "UNKNOWN",
+        "1.5.1": "UNKNOWN",
+        "3.1.4": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R04-PARTIAL",
+      "group": "new",
+      "input": "corpus/new/R04-PARTIAL.cfg",
+      "sha256": "e1f863f689fdd36a6d93c1723fd113debcbcfd4c3ade1b5c80869a5bcc195b79",
+      "mode": "partial",
+      "basis": "Explicit positive and negative evidence, missing lines and protocols not inferred from partial input.",
+      "expected": {
+        "2.1.1.2": "PASS",
+        "1.2.2": "FAIL",
+        "1.3.1": "UNKNOWN",
+        "1.4.1": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN",
+        "1.2.3": "UNKNOWN",
+        "3.3.4.1": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R05-AAA",
+      "group": "new",
+      "input": "corpus/new/R05-AAA.cfg",
+      "sha256": "2f59967cac59f9bca0a937add432e7cf49885d06a1ea69b009472a825c2ec2a1",
+      "mode": "complete",
+      "basis": "CIS pp.12–32; configuration-level AAA method lists, no claim of server reachability; missing TTY hardware.",
+      "expected": {
+        "1.1.1": "PASS",
+        "1.1.2": "PASS",
+        "1.1.3": "PASS",
+        "1.1.4": "PASS",
+        "1.1.6": "PASS",
+        "1.1.7": "PASS",
+        "1.1.8": "PASS",
+        "1.1.9": "PASS",
+        "1.1.10": "PASS",
+        "1.1.11": "PASS",
+        "1.1.5": "UNKNOWN",
+        "2.4.2": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R06-SNMP",
+      "group": "new",
+      "input": "corpus/new/R06-SNMP.cfg",
+      "sha256": "b3e062f35f3bb903dfd4cb2971b2ba3b5e4e13361fb2ed434c6d32f03fa91efe",
+      "mode": "complete",
+      "basis": "CIS pp.69–87; active configured communities establish usage, missing ACL on configured communities; noauth group violates priv; actual users and operational state not supplied.",
+      "expected": {
+        "1.5.2": "FAIL",
+        "1.5.3": "FAIL",
+        "1.5.4": "FAIL",
+        "1.5.5": "FAIL",
+        "1.5.9": "FAIL",
+        "1.5.1": "UNKNOWN",
+        "1.5.10": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R07-SSH",
+      "group": "new",
+      "input": "corpus/new/R07-SSH.cfg",
+      "sha256": "346f76e9d4ec95a7198a9e603867545caa5074995c608c4c2e1e7ad9e8de7a98",
+      "mode": "complete",
+      "basis": "CIS pp.36–54,90–100; ACL business authorization not supplied; RSA operational evidence missing; SSH threshold arbitration excluded.",
+      "expected": {
+        "1.2.2": "PASS",
+        "1.2.3": "PASS",
+        "1.2.6": "PASS",
+        "1.2.8": "PASS",
+        "1.2.9": "PASS",
+        "1.2.10": "PASS",
+        "1.2.11": "PASS",
+        "2.1.1.1.1": "PASS",
+        "2.1.1.1.2": "PASS",
+        "2.1.1.2": "PASS",
+        "1.2.4": "UNKNOWN",
+        "1.2.5": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R08-LOGGING-NTP",
+      "group": "new",
+      "input": "corpus/new/R08-LOGGING-NTP.cfg",
+      "sha256": "27866d524dea61c49173f68726a2e3492f438b9f92735e72e4f174c7e6c4c40b",
+      "mode": "complete",
+      "basis": "CIS pp.116–147; exact logging severity and explicit NTP key references; buffer sizing and TFTP business usage not established.",
+      "expected": {
+        "2.2.1": "PASS",
+        "2.2.3": "PASS",
+        "2.2.4": "PASS",
+        "2.2.5": "PASS",
+        "2.2.6": "PASS",
+        "2.2.7": "PASS",
+        "2.3.1.1": "PASS",
+        "2.3.1.2": "PASS",
+        "2.3.1.3": "PASS",
+        "2.3.1.4": "PASS",
+        "2.3.2": "PASS",
+        "2.4.1": "PASS",
+        "2.4.3": "PASS",
+        "2.4.4": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R09-ROUTING",
+      "group": "new",
+      "input": "corpus/new/R09-ROUTING.cfg",
+      "sha256": "0b63296ee4e456267cf1c0d06d9d370af3b9968616722103f8e30e330daec0b7",
+      "mode": "complete",
+      "basis": "CIS pp.163–195; synthetic complete scenario defines a non-passive OSPF interface without authentication; other routing protocols absent by construction; interface role for uRPF unknown.",
+      "expected": {
+        "3.3.2.1": "FAIL",
+        "3.3.2.2": "FAIL",
+        "3.1.4": "UNKNOWN",
+        "3.3.1.1": "NOT_APPLICABLE",
+        "3.3.1.2": "NOT_APPLICABLE",
+        "3.3.1.3": "NOT_APPLICABLE",
+        "3.3.1.4": "NOT_APPLICABLE",
+        "3.3.1.5": "NOT_APPLICABLE",
+        "3.3.1.6": "NOT_APPLICABLE",
+        "3.3.1.7": "NOT_APPLICABLE",
+        "3.3.1.8": "NOT_APPLICABLE",
+        "3.3.1.9": "NOT_APPLICABLE",
+        "3.3.3.1": "NOT_APPLICABLE",
+        "3.3.3.2": "NOT_APPLICABLE",
+        "3.3.3.3": "NOT_APPLICABLE",
+        "3.3.3.4": "NOT_APPLICABLE",
+        "3.3.3.5": "NOT_APPLICABLE",
+        "3.3.4.1": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "id": "R10-CONFLICTS",
+      "group": "new",
+      "input": "corpus/new/R10-CONFLICTS.cfg",
+      "sha256": "40f5354524777d759846b01eb4e839a3d565a2cd4b5e266a4ba35a5bcb9373a3",
+      "mode": "partial",
+      "basis": "Overlapping VTY fragments require ordering/coverage; unresolved AAA named list in partial input; configured weak SNMP community.",
+      "expected": {
+        "1.5.2": "FAIL",
+        "1.5.4": "FAIL",
+        "1.2.2": "UNKNOWN",
+        "1.1.4": "UNKNOWN",
+        "1.2.5": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R11-SUPPLEMENT",
+      "group": "new",
+      "input": "corpus/new/R11-SUPPLEMENT.cfg",
+      "sha256": "6a8d2fce53d3d66f06d720f4aa91fbde391a0edae96f624eb09e6f115db91960",
+      "mode": "complete",
+      "basis": "Project interpretation: SSH 60 seconds/3 retries and lab buffer minimum 16384; SNMP notifications explicitly enabled and recipient configured; ACL authorized policy not provided. SSH and buffer thresholds are project choices, not independently approved normative requirements.",
+      "expected": {
+        "2.1.1.1.4": "PASS",
+        "2.1.1.1.5": "PASS",
+        "2.2.2": "PASS",
+        "1.5.7": "PASS",
+        "1.5.8": "PASS",
+        "1.5.6": "UNKNOWN"
+      }
+    },
+    {
+      "id": "R12-ROUTING-AUTH",
+      "group": "new",
+      "input": "corpus/new/R12-ROUTING-AUTH.cfg",
+      "sha256": "cb4ab374bc8ba40ae9cde2118cbb3565d988bfefe83fceaeffac1e2e91fc6103",
+      "mode": "complete",
+      "basis": "CIS pp.163–195; named/classic EIGRP on distinct interfaces, authenticated OSPF/RIPv2/BGP; synthetic inventory exhaustive, all displayed neighbor auth applicable; config-only, no claim of adjacency state.",
+      "expected": {
+        "3.3.1.1": "PASS",
+        "3.3.1.2": "PASS",
+        "3.3.1.3": "PASS",
+        "3.3.1.4": "PASS",
+        "3.3.1.5": "PASS",
+        "3.3.1.6": "PASS",
+        "3.3.1.7": "PASS",
+        "3.3.1.8": "PASS",
+        "3.3.1.9": "PASS",
+        "3.3.2.1": "PASS",
+        "3.3.2.2": "PASS",
+        "3.3.3.1": "PASS",
+        "3.3.3.2": "PASS",
+        "3.3.3.3": "PASS",
+        "3.3.3.4": "PASS",
+        "3.3.3.5": "PASS",
+        "3.3.4.1": "PASS"
+      }
+    },
+    {
+      "id": "R13-SNMPV3",
+      "group": "new",
+      "input": "corpus/new/R13-SNMPV3.cfg",
+      "sha256": "ad0527eb8450867b191b2aef8761cd0d5f5fc6fc5cc0a5766c01f67b7b0794e2",
+      "mode": "complete",
+      "basis": "CIS pp.69–87; SNMPv3 configured group and notifications; complete user inventory cannot be proved by static running-config alone, show snmp user required.",
+      "expected": {
+        "1.5.7": "PASS",
+        "1.5.8": "PASS",
+        "1.5.9": "PASS",
+        "1.5.1": "UNKNOWN",
+        "1.5.10": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-aaa-01",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-01.cfg",
+      "sha256": "846c48e11abdaa65a617aef5ccf2fc999c72383fbc99d2b1307cbe4a89bf932e",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.1": "PASS",
+        "1.1.2": "PASS",
+        "1.1.3": "PASS",
+        "1.1.4": "PASS",
+        "1.1.5": "PASS",
+        "1.1.6": "PASS",
+        "1.1.7": "PASS",
+        "1.1.8": "PASS",
+        "1.1.9": "PASS",
+        "1.1.10": "PASS",
+        "1.1.11": "PASS"
+      }
+    },
+    {
+      "id": "H-aaa-02",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-02.cfg",
+      "sha256": "14886acb531a7bbb4efb9c0876218949cc8053d54cc66bbce60d542405eac642",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.1": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-03",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-03.cfg",
+      "sha256": "58d7a30b470403dca4918ea0218f34b78b57a6e2f514337e6d5c2023ede3fe2c",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-04",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-04.cfg",
+      "sha256": "54af674b3096b5ed708b3c5de26a1beb9f11c96ebf1b9a574ac27d6c48156d06",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.3": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-05",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-05.cfg",
+      "sha256": "6d0ffa9a4b1eeeb5943f3a6a151f5b77747bc24a8ba3160c48993234dfdbecf5",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.4": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-06",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-06.cfg",
+      "sha256": "9206d56b324ef562d3eca2c2c1cd81a6470a79076a91eaa32c2fbe0f0b7ef475",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.5": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-07",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-07.cfg",
+      "sha256": "a980e14bdb9f20b11619105c30b0494ecde8b1b7f3b17992622a4a2dd0e2aaba",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.6": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-08",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-08.cfg",
+      "sha256": "3db631fbacb8ef456783d3a40d9c97152344cd727e01549b818e1b3b4677240a",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.7": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-09",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-09.cfg",
+      "sha256": "5d3556e239be813925fd414dac17f05a30fb0aab0f1a9fbd55f99c1af53f2d34",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.8": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-10",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-10.cfg",
+      "sha256": "af401c7d7dc73da2b471b9dc3fb20d7426dd0bf1f484eaf5da11fbd842eb2637",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.9": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-11",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-11.cfg",
+      "sha256": "7fa8ca613da910c7372080a3758604e686bac87f1000fc7106f642754025fe9b",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.10": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-12",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-12.cfg",
+      "sha256": "f62032e16f6e95afb18474da253294883c8f7e3bd45c6b68f23c2b941c7810e4",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.11": "FAIL"
+      }
+    },
+    {
+      "id": "H-aaa-13",
+      "group": "historical",
+      "input": "corpus/historical/H-aaa-13.cfg",
+      "sha256": "6a0cf62efa17c6852caf6f457f7bb72f4d4485bb480cb266d4d9e3971f0d5f7f",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.1": "UNKNOWN",
+        "1.1.2": "UNKNOWN",
+        "1.1.3": "UNKNOWN",
+        "1.1.4": "UNKNOWN",
+        "1.1.5": "UNKNOWN",
+        "1.1.6": "UNKNOWN",
+        "1.1.7": "UNKNOWN",
+        "1.1.8": "UNKNOWN",
+        "1.1.9": "UNKNOWN",
+        "1.1.10": "UNKNOWN",
+        "1.1.11": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-chapitre3_ip-01",
+      "group": "historical",
+      "input": "corpus/historical/H-chapitre3_ip-01.cfg",
+      "sha256": "3e965d7904bdc075ac9ebed90d83b6b08d1d53247fe154d7e3891239c0b3edf2",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "3.1.1": "PASS",
+        "3.1.3": "UNKNOWN",
+        "3.1.4": "PASS"
+      }
+    },
+    {
+      "id": "H-chapitre3_ip-02",
+      "group": "historical",
+      "input": "corpus/historical/H-chapitre3_ip-02.cfg",
+      "sha256": "5e6d965af0631eff6951491dfffa2aa909d8a22e58e919f04f0875895170ee8c",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "3.1.1": "FAIL"
+      }
+    },
+    {
+      "id": "H-chapitre3_ip-03",
+      "group": "historical",
+      "input": "corpus/historical/H-chapitre3_ip-03.cfg",
+      "sha256": "3fef6dcd6e7ebe2759ffdcc43e5705277bd37bec125d13d29540363e749ab878",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "3.1.3": "FAIL"
+      }
+    },
+    {
+      "id": "H-chapitre3_ip-04",
+      "group": "historical",
+      "input": "corpus/historical/H-chapitre3_ip-04.cfg",
+      "sha256": "a85c0a0e5bee14c34c365b907f8b89b6b4a76c05423d6646509470719c677823",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "3.1.4": "FAIL"
+      }
+    },
+    {
+      "id": "H-chapitre3_ip-05",
+      "group": "historical",
+      "input": "corpus/historical/H-chapitre3_ip-05.cfg",
+      "sha256": "45ed74cec9d81766eed64f33eac793d6bda650cba9d5faf9fa21a0e7e1bead18",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "3.1.1": "UNKNOWN",
+        "3.1.3": "UNKNOWN",
+        "3.1.4": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ip_services-01",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-01.cfg",
+      "sha256": "0fcdb673190c1fcb2f22d22146cf6ad11a001a5f8b83b963e46b0de7ec1e537b",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.2": "PASS",
+        "2.1.3": "PASS",
+        "2.1.4": "PASS",
+        "2.1.5": "PASS",
+        "2.1.6": "PASS",
+        "2.1.7": "PASS",
+        "2.1.8": "PASS"
+      }
+    },
+    {
+      "id": "H-ip_services-02",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-02.cfg",
+      "sha256": "7d60c96707c7b71c6c126aa3c9cd0d636b205bf1ed5e8989ad5a9d0899f87d2a",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-03",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-03.cfg",
+      "sha256": "e364a4802b73db319d4db4c4080c8eb619559302e795f5799b7fa0d305dbcb29",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.3": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-04",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-04.cfg",
+      "sha256": "2acf4fd4edbcd04ebf3b3115fabd4853c41e311d55fc34351eb8c1238d217477",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.4": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-05",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-05.cfg",
+      "sha256": "62eb2a51021fc554d4b132a005557c56320680d7f75b01f3c281ebc9a952cea6",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.5": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-06",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-06.cfg",
+      "sha256": "707aef7d335197d277750994a729a1fa147f5dd3bdaf0c49e242bf0d133f06be",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.6": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-07",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-07.cfg",
+      "sha256": "db68a4937a571817da2d36d68db35812d4daa5e556574486efa4d132a7bedc8a",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.7": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-08",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-08.cfg",
+      "sha256": "6d3a548faca732231c1382dc95fb3bb33ccbdcf8ef302dbfbd560aa728fa0606",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.8": "FAIL"
+      }
+    },
+    {
+      "id": "H-ip_services-09",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-09.cfg",
+      "sha256": "45ed74cec9d81766eed64f33eac793d6bda650cba9d5faf9fa21a0e7e1bead18",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.2": "UNKNOWN",
+        "2.1.3": "UNKNOWN",
+        "2.1.4": "UNKNOWN",
+        "2.1.5": "UNKNOWN",
+        "2.1.6": "UNKNOWN",
+        "2.1.7": "UNKNOWN",
+        "2.1.8": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ip_services-10",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-10.cfg",
+      "sha256": "bb1b6d68db82b279eef100711aa8b24de128e496d8aa9b22e70ba6398db02e2c",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.2": "PASS"
+      }
+    },
+    {
+      "id": "H-ip_services-11",
+      "group": "historical",
+      "input": "corpus/historical/H-ip_services-11.cfg",
+      "sha256": "29130847febc976c0875e2915ba58ea29c0c0b2bf8800a1ef12028351c140aa6",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-01",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-01.cfg",
+      "sha256": "571fafea9f10e10cfb5f6748cd72e2d1433196d2eda345d15a8ac0e9af6aad12",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.1": "PASS",
+        "2.2.2": "PASS",
+        "2.2.3": "PASS",
+        "2.2.4": "PASS",
+        "2.2.5": "PASS",
+        "2.2.6": "PASS",
+        "2.2.7": "PASS"
+      }
+    },
+    {
+      "id": "H-logging-02",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-02.cfg",
+      "sha256": "02c1ad757e262aa42d6d0082e47b41360dd5faca2458aa63a5543fa2e27755d0",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.1": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-03",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-03.cfg",
+      "sha256": "685e49313eaf735a832277a3189d211e8fda6ad6ac3a3f936a9edcd61db5fb90",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-04",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-04.cfg",
+      "sha256": "fa0b7c9f85983385dc934a66f6e69b367c58d0a3f884c15d4fe58010b1167690",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.3": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-05",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-05.cfg",
+      "sha256": "bb69427b196e6be0ca7ee8eb489c3455bac1769f4e0e65022e751d8b22bed97a",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.4": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-06",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-06.cfg",
+      "sha256": "6c01f603a402335b30a6afbcdd4f6e3bcd7e3e3f3ac4eb2323ae91370ca215a1",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.5": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-07",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-07.cfg",
+      "sha256": "6b689458da8d077ba9510e5762f883af9c43d67b01a41de9905151de0fd4d7e9",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.6": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-08",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-08.cfg",
+      "sha256": "373e1107ad719efdc5535ed076e5c6fa17781e862043ed1a343fc1459003522e",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.7": "FAIL"
+      }
+    },
+    {
+      "id": "H-logging-09",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-09.cfg",
+      "sha256": "1d9b4891f3d8556faeae5a1899d87d23af76c93428d571ca6ffa44ad206d92a6",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.2": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-logging-10",
+      "group": "historical",
+      "input": "corpus/historical/H-logging-10.cfg",
+      "sha256": "45ed74cec9d81766eed64f33eac793d6bda650cba9d5faf9fa21a0e7e1bead18",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.2.1": "UNKNOWN",
+        "2.2.2": "UNKNOWN",
+        "2.2.3": "UNKNOWN",
+        "2.2.4": "UNKNOWN",
+        "2.2.5": "UNKNOWN",
+        "2.2.6": "UNKNOWN",
+        "2.2.7": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ssh-01",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-01.cfg",
+      "sha256": "f97b3f0e1171849caba6420b703bb3a66602c6c7315f1f4edb536aa574428c8f",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.1": "PASS",
+        "2.1.1.1.2": "PASS",
+        "2.1.1.1.3": "PASS",
+        "2.1.1.1.4": "UNKNOWN",
+        "2.1.1.1.5": "UNKNOWN",
+        "2.1.1.2": "PASS"
+      }
+    },
+    {
+      "id": "H-ssh-02",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-02.cfg",
+      "sha256": "6ac875e1e3c126cab6f93ce2528e6a01048dd00aae7178dbd2a2c239deb3afcb",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.1": "FAIL"
+      }
+    },
+    {
+      "id": "H-ssh-03",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-03.cfg",
+      "sha256": "81f25238ff00ca09f60cbc28ec69a08e58f19772557ba0237782edd7feb2af33",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-ssh-04",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-04.cfg",
+      "sha256": "4079ba9bfddea8b52cbfc45622e67158c29061e520ff9510d64c7ba17fd3c6ae",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.3": "FAIL"
+      }
+    },
+    {
+      "id": "H-ssh-05",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-05.cfg",
+      "sha256": "54c42fd89ae33d4e98c99a9fc966e411476f253a25c7c2fe9cee5360c8aeca80",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-ssh-06",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-06.cfg",
+      "sha256": "26cb26a550c054a603db33fc4ee0bd5fb5e295bf70aca728772c2567e46ae481",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.4": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ssh-07",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-07.cfg",
+      "sha256": "9c9669a046297bca193293f6791df19dabf7763b20dace24a7f90d45e1b55f45",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.5": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ssh-08",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-08.cfg",
+      "sha256": "55c45bc6be0e62997d82e55763e2b22c01a8759aaffb52df0ca8003dbb964a2f",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.2": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-ssh-09",
+      "group": "historical",
+      "input": "corpus/historical/H-ssh-09.cfg",
+      "sha256": "6a0cf62efa17c6852caf6f457f7bb72f4d4485bb480cb266d4d9e3971f0d5f7f",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "2.1.1.1.2": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN",
+        "2.1.1.1.4": "UNKNOWN",
+        "2.1.1.1.5": "UNKNOWN",
+        "2.1.1.2": "UNKNOWN"
+      }
+    },
+    {
+      "id": "H-vty-01",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-01.cfg",
+      "sha256": "4c62bf8f8ef94ee9f053556b78a6efff0c44caba0eb21eeffce4aab0d00660b9",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.6": "PASS",
+        "1.2.2": "PASS",
+        "1.2.5": "PASS",
+        "1.2.9": "PASS",
+        "1.2.10": "PASS"
+      }
+    },
+    {
+      "id": "H-vty-02",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-02.cfg",
+      "sha256": "ab263ec04339ae658ed768b2f68b5df48b511bef614b3c0dd4e65b104bbef05c",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.2.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-03",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-03.cfg",
+      "sha256": "fb2b7bce8c6f307fe92de43d23d0c9120eecc240b22a343bc019badbebba2d7f",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.6": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-04",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-04.cfg",
+      "sha256": "0a2ad71b25e694a0c22d67f5eef0f17529f560c41088eb1205a86e32a0ce6dfe",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.2.5": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-05",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-05.cfg",
+      "sha256": "f9dd18b9df6c5593c27059c2a2e60016b4626d60fcf1bd4b9060704bc6fe1443",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.2.9": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-06",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-06.cfg",
+      "sha256": "cc530a400f6753b8139b6d3017d05f133fa97870999f2123976617583b43a876",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.2.9": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-07",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-07.cfg",
+      "sha256": "5d635bf4b5420bdf8c0a5072534d3bcc547003f63add720aec57ecaec77e61ce",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.2.2": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-08",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-08.cfg",
+      "sha256": "afc1b93082c5fe7eda6dc62ccf3f70ada6250728ce00e1eeedebf4bdde809df8",
+      "mode": "complete",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.6": "FAIL"
+      }
+    },
+    {
+      "id": "H-vty-09",
+      "group": "historical",
+      "input": "corpus/historical/H-vty-09.cfg",
+      "sha256": "45ed74cec9d81766eed64f33eac793d6bda650cba9d5faf9fa21a0e7e1bead18",
+      "mode": "partial",
+      "basis": "Historical project oracle, not independently approved",
+      "expected": {
+        "1.1.6": "UNKNOWN",
+        "1.2.2": "UNKNOWN",
+        "1.2.5": "UNKNOWN",
+        "1.2.9": "UNKNOWN",
+        "1.2.10": "UNKNOWN"
+      }
+    },
+    {
+      "id": "IR01-EXPLICIT",
+      "group": "ir",
+      "input": "corpus/ir/IR01-EXPLICIT.json",
+      "sha256": "f47869deb390afdee37f4caaea656c7a06b440ffc356a0287d05227d5de57252",
+      "mode": "partial",
+      "basis": "Explicit values and incomplete inventory.",
+      "expected": {
+        "1.1.1": "PASS",
+        "2.1.1.2": "PASS",
+        "2.1.4": "PASS",
+        "1.3.1": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN",
+        "3.3.4.1": "UNKNOWN"
+      }
+    },
+    {
+      "id": "IR02-VIOLATIONS",
+      "group": "ir",
+      "input": "corpus/ir/IR02-VIOLATIONS.json",
+      "sha256": "47fe2a993a9a23dcd4654257603376844e73eb1ebbfb4d36dd448b80effa9162",
+      "mode": "partial",
+      "basis": "Explicit contrary facts.",
+      "expected": {
+        "1.1.1": "FAIL",
+        "1.2.2": "FAIL",
+        "1.2.9": "FAIL",
+        "1.2.10": "FAIL",
+        "1.4.2": "FAIL"
+      }
+    },
+    {
+      "id": "IR03-DEFAULTS",
+      "group": "ir",
+      "input": "corpus/ir/IR03-DEFAULTS.json",
+      "sha256": "64dfbdde0447a76548aaa7b71538aa966d6fb75b05cf951412acb9e4bf88dd01",
+      "mode": "defaults",
+      "basis": "Synthetic complete declared, IOS candidate defaults not approved.",
+      "expected": {
+        "1.2.7": "PASS",
+        "1.2.9": "PASS",
+        "1.2.10": "PASS",
+        "2.1.5": "PASS",
+        "1.4.2": "FAIL",
+        "2.1.4": "FAIL",
+        "2.1.6": "FAIL",
+        "2.1.7": "FAIL",
+        "1.2.3": "UNKNOWN",
+        "2.1.1.1.3": "UNKNOWN",
+        "3.3.4.1": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "id": "IR04-DIAGNOSTIC",
+      "group": "ir",
+      "input": "corpus/ir/IR04-DIAGNOSTIC.json",
+      "sha256": "b4a884ec439f876636da46bd95699bff4cdd1ad3c56d120db7118284bd048fcd",
+      "mode": "defaults",
+      "basis": "Reconstructed diagnostic IR (not original parser execution); OSPF active on WAN without configured authentication under complete hypothesis.",
+      "expected": {
+        "1.1.1": "PASS",
+        "1.1.2": "PASS",
+        "1.1.4": "PASS",
+        "1.1.6": "PASS",
+        "1.2.2": "PASS",
+        "2.1.1.1.1": "PASS",
+        "2.1.1.1.2": "PASS",
+        "2.1.1.2": "PASS",
+        "2.2.4": "PASS",
+        "2.2.6": "PASS",
+        "2.3.2": "PASS",
+        "1.1.3": "FAIL",
+        "1.1.7": "FAIL",
+        "1.1.8": "FAIL",
+        "1.1.9": "FAIL",
+        "1.1.10": "FAIL",
+        "1.1.11": "FAIL",
+        "1.2.1": "FAIL",
+        "1.3.1": "FAIL",
+        "1.3.2": "FAIL",
+        "1.3.3": "FAIL",
+        "1.4.1": "FAIL",
+        "2.3.1.4": "FAIL",
+        "3.3.2.1": "FAIL",
+        "3.3.2.2": "FAIL",
+        "2.1.1.1.3": "UNKNOWN",
+        "3.1.4": "UNKNOWN",
+        "3.3.4.1": "NOT_APPLICABLE"
+      }
+    }
+  ],
+  "historical_missing": [
+    {
+      "id": "H-restantes_18-01",
+      "scenario": "positive_complete",
+      "expected": {
+        "1.2.1": "PASS",
+        "1.2.3": "PASS",
+        "1.2.4": "PASS",
+        "1.2.6": "PASS",
+        "1.2.7": "PASS",
+        "1.2.8": "PASS",
+        "1.2.11": "PASS",
+        "1.3.1": "PASS",
+        "1.3.2": "PASS",
+        "1.3.3": "PASS",
+        "1.4.1": "PASS",
+        "1.4.2": "PASS",
+        "1.4.3": "PASS",
+        "2.4.1": "PASS",
+        "2.4.2": "PASS",
+        "2.4.3": "PASS",
+        "2.4.4": "PASS",
+        "3.3.4.1": "PASS"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-02",
+      "scenario": "user_privilege_15",
+      "expected": {
+        "1.2.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-03",
+      "scenario": "aux_exec_enabled",
+      "expected": {
+        "1.2.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-04",
+      "scenario": "acl_missing",
+      "expected": {
+        "1.2.4": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-05",
+      "scenario": "aux_timeout_excessive",
+      "expected": {
+        "1.2.6": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-06",
+      "scenario": "console_timeout_excessive",
+      "expected": {
+        "1.2.7": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-07",
+      "scenario": "tty_timeout_excessive",
+      "expected": {
+        "1.2.8": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-08",
+      "scenario": "aux_telnet",
+      "expected": {
+        "1.2.11": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-09",
+      "scenario": "banner_exec_absent",
+      "expected": {
+        "1.3.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-10",
+      "scenario": "banner_login_absent",
+      "expected": {
+        "1.3.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-11",
+      "scenario": "banner_motd_absent",
+      "expected": {
+        "1.3.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-12",
+      "scenario": "enable_secret_absent",
+      "expected": {
+        "1.4.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-13",
+      "scenario": "password_encryption_disabled",
+      "expected": {
+        "1.4.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-14",
+      "scenario": "user_no_secret",
+      "expected": {
+        "1.4.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-15",
+      "scenario": "loopback_missing",
+      "expected": {
+        "2.4.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-16",
+      "scenario": "radius_source_nonexistent",
+      "expected": {
+        "2.4.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-17",
+      "scenario": "ntp_source_nonloopback",
+      "expected": {
+        "2.4.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-18",
+      "scenario": "tftp_source_nonloopback",
+      "expected": {
+        "2.4.4": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-19",
+      "scenario": "bgp_password_missing",
+      "expected": {
+        "3.3.4.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-restantes_18-20",
+      "scenario": "partial_missing",
+      "expected": {
+        "1.2.1": "UNKNOWN",
+        "1.2.3": "UNKNOWN",
+        "1.2.4": "UNKNOWN",
+        "1.2.6": "UNKNOWN",
+        "1.2.7": "UNKNOWN",
+        "1.2.8": "UNKNOWN",
+        "1.2.11": "UNKNOWN",
+        "1.3.1": "UNKNOWN",
+        "1.3.2": "UNKNOWN",
+        "1.3.3": "UNKNOWN",
+        "1.4.1": "UNKNOWN",
+        "1.4.2": "UNKNOWN",
+        "1.4.3": "UNKNOWN",
+        "2.4.1": "UNKNOWN",
+        "2.4.2": "UNKNOWN",
+        "2.4.3": "UNKNOWN",
+        "2.4.4": "UNKNOWN",
+        "3.3.4.1": "UNKNOWN"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-01",
+      "scenario": "positive_all",
+      "expected": {
+        "3.3.1.1": "PASS",
+        "3.3.1.2": "PASS",
+        "3.3.1.3": "PASS",
+        "3.3.1.4": "PASS",
+        "3.3.1.5": "PASS",
+        "3.3.1.6": "PASS",
+        "3.3.1.7": "PASS",
+        "3.3.1.8": "PASS",
+        "3.3.1.9": "PASS",
+        "3.3.2.1": "PASS",
+        "3.3.2.2": "PASS",
+        "3.3.3.1": "PASS",
+        "3.3.3.2": "PASS",
+        "3.3.3.3": "PASS",
+        "3.3.3.4": "PASS",
+        "3.3.3.5": "PASS"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-02",
+      "scenario": "eigrp_md5_removed",
+      "expected": {
+        "3.3.1.7": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-03",
+      "scenario": "eigrp_classic_mode_removed",
+      "expected": {
+        "3.3.1.9": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-04",
+      "scenario": "ospf_area_plaintext",
+      "expected": {
+        "3.3.2.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-05",
+      "scenario": "ospf_key_removed",
+      "expected": {
+        "3.3.2.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-06",
+      "scenario": "rip_mode_removed",
+      "expected": {
+        "3.3.3.5": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-07",
+      "scenario": "rip_chain_removed",
+      "expected": {
+        "3.3.3.4": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-routage-08",
+      "scenario": "partial_missing",
+      "expected": {
+        "3.3.1.1": "UNKNOWN",
+        "3.3.1.2": "UNKNOWN",
+        "3.3.1.3": "UNKNOWN",
+        "3.3.1.4": "UNKNOWN",
+        "3.3.1.5": "UNKNOWN",
+        "3.3.1.6": "UNKNOWN",
+        "3.3.1.7": "UNKNOWN",
+        "3.3.1.8": "UNKNOWN",
+        "3.3.1.9": "UNKNOWN",
+        "3.3.2.1": "UNKNOWN",
+        "3.3.2.2": "UNKNOWN",
+        "3.3.3.1": "UNKNOWN",
+        "3.3.3.2": "UNKNOWN",
+        "3.3.3.3": "UNKNOWN",
+        "3.3.3.4": "UNKNOWN",
+        "3.3.3.5": "UNKNOWN"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-01",
+      "scenario": "secure_baseline",
+      "expected": {
+        "1.5.1": "UNKNOWN",
+        "1.5.2": "PASS",
+        "1.5.3": "PASS",
+        "1.5.4": "PASS",
+        "1.5.5": "PASS",
+        "1.5.6": "PASS",
+        "1.5.7": "PASS",
+        "1.5.8": "PASS",
+        "1.5.9": "PASS",
+        "1.5.10": "PASS",
+        "2.3.1.1": "PASS",
+        "2.3.1.2": "PASS",
+        "2.3.1.3": "PASS",
+        "2.3.1.4": "PASS",
+        "2.3.2": "PASS"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-02",
+      "scenario": "community_private",
+      "expected": {
+        "1.5.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-03",
+      "scenario": "community_public",
+      "expected": {
+        "1.5.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-04",
+      "scenario": "community_rw",
+      "expected": {
+        "1.5.4": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-05",
+      "scenario": "community_acl_missing",
+      "expected": {
+        "1.5.5": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-06",
+      "scenario": "community_no_acl",
+      "expected": {
+        "1.5.6": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-07",
+      "scenario": "host_missing",
+      "expected": {
+        "1.5.7": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-08",
+      "scenario": "traps_missing",
+      "expected": {
+        "1.5.8": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-09",
+      "scenario": "group_no_priv",
+      "expected": {
+        "1.5.9": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-10",
+      "scenario": "user_no_aes",
+      "expected": {
+        "1.5.10": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-11",
+      "scenario": "ntp_auth_disabled",
+      "expected": {
+        "2.3.1.1": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-12",
+      "scenario": "ntp_key_missing",
+      "expected": {
+        "2.3.1.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-13",
+      "scenario": "ntp_trusted_key_missing",
+      "expected": {
+        "2.3.1.3": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-14",
+      "scenario": "ntp_server_key_missing",
+      "expected": {
+        "2.3.1.4": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-15",
+      "scenario": "ntp_server_missing",
+      "expected": {
+        "2.3.2": "FAIL"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    },
+    {
+      "id": "H-snmp_ntp-16",
+      "scenario": "partial_missing",
+      "expected": {
+        "1.5.1": "UNKNOWN",
+        "1.5.2": "UNKNOWN",
+        "1.5.3": "UNKNOWN",
+        "1.5.4": "UNKNOWN",
+        "1.5.5": "UNKNOWN",
+        "1.5.6": "UNKNOWN",
+        "1.5.7": "UNKNOWN",
+        "1.5.8": "UNKNOWN",
+        "1.5.9": "UNKNOWN",
+        "1.5.10": "UNKNOWN",
+        "2.3.1.1": "UNKNOWN",
+        "2.3.1.2": "UNKNOWN",
+        "2.3.1.3": "UNKNOWN",
+        "2.3.1.4": "UNKNOWN",
+        "2.3.2": "UNKNOWN"
+      },
+      "reason": "Exact configuration source absent from historical JSON"
+    }
+  ],
+  "note": "New targeted expectations authored from CIS and synthetic inputs; no external reviewer approval. Historical expectations separate. Unspecified controls never scored.",
+  "benchmark": {
+    "name": "CIS Cisco IOS 15 Benchmark v4.1.1",
+    "pdf_sha256": "7a54074e91143d1ad6ecea3964d1ed4948775d01a863cfb53ab54d1facd4ed34",
+    "printed_pages_by_control": {
+      "1.1.1": [
+        12,
+        13
+      ],
+      "1.1.2": [
+        14,
+        15
+      ],
+      "1.1.3": [
+        16,
+        17
+      ],
+      "1.1.4": [
+        18,
+        19
+      ],
+      "1.1.5": [
+        20,
+        21
+      ],
+      "1.1.6": [
+        22,
+        23
+      ],
+      "1.1.7": [
+        24,
+        25
+      ],
+      "1.1.8": [
+        26,
+        27
+      ],
+      "1.1.9": [
+        28,
+        29
+      ],
+      "1.1.10": [
+        30,
+        31
+      ],
+      "1.1.11": [
+        32,
+        33
+      ],
+      "1.2.1": [
+        34,
+        35
+      ],
+      "1.2.2": [
+        36,
+        37
+      ],
+      "1.2.3": [
+        38,
+        39
+      ],
+      "1.2.4": [
+        40,
+        41
+      ],
+      "1.2.5": [
+        42,
+        43
+      ],
+      "1.2.6": [
+        44,
+        45
+      ],
+      "1.2.7": [
+        46,
+        47
+      ],
+      "1.2.8": [
+        48,
+        49
+      ],
+      "1.2.9": [
+        50,
+        51
+      ],
+      "1.2.10": [
+        52,
+        53
+      ],
+      "1.2.11": [
+        54,
+        55
+      ],
+      "1.3.1": [
+        56,
+        58
+      ],
+      "1.3.2": [
+        59,
+        60
+      ],
+      "1.3.3": [
+        61,
+        62
+      ],
+      "1.4.1": [
+        63,
+        64
+      ],
+      "1.4.2": [
+        65,
+        66
+      ],
+      "1.4.3": [
+        67,
+        68
+      ],
+      "1.5.1": [
+        69,
+        70
+      ],
+      "1.5.2": [
+        71,
+        72
+      ],
+      "1.5.3": [
+        73,
+        74
+      ],
+      "1.5.4": [
+        75,
+        76
+      ],
+      "1.5.5": [
+        77,
+        78
+      ],
+      "1.5.6": [
+        79,
+        80
+      ],
+      "1.5.7": [
+        81,
+        82
+      ],
+      "1.5.8": [
+        83,
+        84
+      ],
+      "1.5.9": [
+        85,
+        86
+      ],
+      "1.5.10": [
+        87,
+        89
+      ],
+      "2.1.1.1.1": [
+        90,
+        91
+      ],
+      "2.1.1.1.2": [
+        92,
+        93
+      ],
+      "2.1.1.1.3": [
+        94,
+        95
+      ],
+      "2.1.1.1.4": [
+        96,
+        97
+      ],
+      "2.1.1.1.5": [
+        98,
+        99
+      ],
+      "2.1.1.2": [
+        100,
+        101
+      ],
+      "2.1.2": [
+        102,
+        103
+      ],
+      "2.1.3": [
+        104,
+        105
+      ],
+      "2.1.4": [
+        106,
+        107
+      ],
+      "2.1.5": [
+        108,
+        109
+      ],
+      "2.1.6": [
+        110,
+        111
+      ],
+      "2.1.7": [
+        112,
+        113
+      ],
+      "2.1.8": [
+        114,
+        115
+      ],
+      "2.2.1": [
+        116,
+        117
+      ],
+      "2.2.2": [
+        118,
+        119
+      ],
+      "2.2.3": [
+        120,
+        121
+      ],
+      "2.2.4": [
+        122,
+        123
+      ],
+      "2.2.5": [
+        124,
+        125
+      ],
+      "2.2.6": [
+        126,
+        127
+      ],
+      "2.2.7": [
+        128,
+        130
+      ],
+      "2.3.1.1": [
+        131,
+        132
+      ],
+      "2.3.1.2": [
+        133,
+        134
+      ],
+      "2.3.1.3": [
+        135,
+        136
+      ],
+      "2.3.1.4": [
+        137,
+        138
+      ],
+      "2.3.2": [
+        139,
+        140
+      ],
+      "2.4.1": [
+        141,
+        142
+      ],
+      "2.4.2": [
+        143,
+        144
+      ],
+      "2.4.3": [
+        145,
+        146
+      ],
+      "2.4.4": [
+        147,
+        149
+      ],
+      "3.1.1": [
+        150,
+        151
+      ],
+      "3.1.3": [
+        154,
+        155
+      ],
+      "3.1.4": [
+        156,
+        157
+      ],
+      "3.3.1.1": [
+        163,
+        164
+      ],
+      "3.3.1.2": [
+        165,
+        166
+      ],
+      "3.3.1.3": [
+        167,
+        168
+      ],
+      "3.3.1.4": [
+        169,
+        170
+      ],
+      "3.3.1.5": [
+        171,
+        172
+      ],
+      "3.3.1.6": [
+        173,
+        174
+      ],
+      "3.3.1.7": [
+        175,
+        176
+      ],
+      "3.3.1.8": [
+        177,
+        178
+      ],
+      "3.3.1.9": [
+        179,
+        180
+      ],
+      "3.3.2.1": [
+        181,
+        182
+      ],
+      "3.3.2.2": [
+        183,
+        184
+      ],
+      "3.3.3.1": [
+        185,
+        186
+      ],
+      "3.3.3.2": [
+        187,
+        188
+      ],
+      "3.3.3.3": [
+        189,
+        190
+      ],
+      "3.3.3.4": [
+        191,
+        192
+      ],
+      "3.3.3.5": [
+        193,
+        194
+      ],
+      "3.3.4.1": [
+        195,
+        196
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# CIS90 SNMP final
+Extension opt-in de lab_scope.py : snmp_lab.py. Aucune modification du verdict strict. Profil synthétique lié à l'IR, avec déclaration de complétude, nécessité SNMP, inventaire SNMPv3 et sources autorisées. Les ACL non prises en charge ou les preuves manquantes restent UNKNOWN. Les assertions de périmètre ne sont pas des preuves indépendantes. Tests unitaires sur variantes d'IR, pas des captures matérielles. R-TEST-01 et R-TEST-02 sont rejoués depuis leurs IR WSL exportées, sans refaire le parsing. Les rapports results et results02 sont des résultats locaux. Les historiques antérieurs ne constituent pas une qualification exhaustive de cette version. NDTS et Flask non modifiés.
+Exécution : bash run_snmp_final.sh

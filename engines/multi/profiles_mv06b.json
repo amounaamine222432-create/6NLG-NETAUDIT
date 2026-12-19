@@ -1,0 +1,146 @@
+{
+  "juniper-junos-compliant": {
+    "original": {
+      "mode": "LAB_MV06B",
+      "basis": "synthetic_fixture_inventory",
+      "sha256": "af6bb19d657ca678ff72ea4cad91fe1c103bea48727c8b5bf4c4ac578988382d",
+      "scopes": [
+        "aaa",
+        "archive",
+        "interfaces",
+        "login",
+        "ntp",
+        "oob",
+        "routing",
+        "services",
+        "snmp",
+        "syslog",
+        "system"
+      ],
+      "oob_interfaces": [
+        "fxp0.0"
+      ]
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "mv06b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      }
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "original": {
+      "mode": "LAB_MV06B",
+      "basis": "synthetic_fixture_inventory",
+      "sha256": "2c85f1a2133ed779430b229bf1b1e1bd51fa101a17818cb112809b55d52c17ee",
+      "scopes": [
+        "aaa",
+        "archive",
+        "interfaces",
+        "login",
+        "ntp",
+        "oob",
+        "routing",
+        "services",
+        "snmp",
+        "syslog",
+        "system"
+      ],
+      "oob_interfaces": [
+        "fxp0.0"
+      ]
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "mv06b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      }
+    }
+  }
+}

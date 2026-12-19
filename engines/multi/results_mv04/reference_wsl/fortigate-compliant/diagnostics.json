@@ -1,0 +1,265 @@
+{
+  "vendor": "fortinet",
+  "source_sha256": "617ac0c63581783bd61c446e54e3077834f251bd67a7a69dea94523b0936e850",
+  "parsed_statements": 61,
+  "mapped_field_paths": 10,
+  "mapped_line_numbers": [
+    1,
+    4,
+    18,
+    21,
+    26,
+    30,
+    31,
+    36,
+    42
+  ],
+  "field_sources": {
+    "device.software_version": [
+      1
+    ],
+    "system.identity.hostname": [
+      4
+    ],
+    "system.dns.servers": [
+      18
+    ],
+    "system.ntp.enabled": [
+      21
+    ],
+    "system.aaa.password_policy.minimum_length": [
+      26
+    ],
+    "interfaces.lan.ipv4.addresses": [
+      30
+    ],
+    "system.management.ssh.enabled": [
+      31
+    ],
+    "system.management.https.enabled": [
+      31
+    ],
+    "system.aaa.local_users": [
+      36
+    ],
+    "system.snmp.enabled": [
+      42
+    ]
+  },
+  "parse_issues": [],
+  "unmapped_statements": [
+    [
+      5,
+      "NO_MAPPING"
+    ],
+    [
+      6,
+      "NO_MAPPING"
+    ],
+    [
+      7,
+      "NO_MAPPING"
+    ],
+    [
+      8,
+      "NO_MAPPING"
+    ],
+    [
+      9,
+      "NO_MAPPING"
+    ],
+    [
+      10,
+      "NO_MAPPING"
+    ],
+    [
+      11,
+      "NO_MAPPING"
+    ],
+    [
+      12,
+      "NO_MAPPING"
+    ],
+    [
+      13,
+      "NO_MAPPING"
+    ],
+    [
+      14,
+      "NO_MAPPING"
+    ],
+    [
+      15,
+      "NO_MAPPING"
+    ],
+    [
+      25,
+      "NO_MAPPING"
+    ],
+    [
+      36,
+      "NO_MAPPING"
+    ],
+    [
+      37,
+      "NO_MAPPING"
+    ],
+    [
+      43,
+      "NO_MAPPING"
+    ],
+    [
+      44,
+      "NO_MAPPING"
+    ],
+    [
+      50,
+      "NO_MAPPING"
+    ],
+    [
+      54,
+      "NO_MAPPING"
+    ],
+    [
+      55,
+      "NO_MAPPING"
+    ],
+    [
+      58,
+      "NO_MAPPING"
+    ],
+    [
+      63,
+      "NO_MAPPING"
+    ],
+    [
+      67,
+      "NO_MAPPING"
+    ],
+    [
+      68,
+      "NO_MAPPING"
+    ],
+    [
+      69,
+      "NO_MAPPING"
+    ],
+    [
+      70,
+      "NO_MAPPING"
+    ],
+    [
+      71,
+      "NO_MAPPING"
+    ],
+    [
+      76,
+      "NO_MAPPING"
+    ],
+    [
+      81,
+      "NO_MAPPING"
+    ],
+    [
+      82,
+      "NO_MAPPING"
+    ],
+    [
+      83,
+      "NO_MAPPING"
+    ],
+    [
+      84,
+      "NO_MAPPING"
+    ],
+    [
+      85,
+      "NO_MAPPING"
+    ],
+    [
+      88,
+      "NO_MAPPING"
+    ],
+    [
+      89,
+      "NO_MAPPING"
+    ],
+    [
+      90,
+      "NO_MAPPING"
+    ],
+    [
+      91,
+      "NO_MAPPING"
+    ],
+    [
+      94,
+      "NO_MAPPING"
+    ],
+    [
+      95,
+      "NO_MAPPING"
+    ],
+    [
+      96,
+      "NO_MAPPING"
+    ],
+    [
+      97,
+      "NO_MAPPING"
+    ],
+    [
+      98,
+      "NO_MAPPING"
+    ],
+    [
+      99,
+      "NO_MAPPING"
+    ],
+    [
+      100,
+      "NO_MAPPING"
+    ],
+    [
+      104,
+      "NO_MAPPING"
+    ],
+    [
+      105,
+      "NO_MAPPING"
+    ],
+    [
+      106,
+      "NO_MAPPING"
+    ],
+    [
+      107,
+      "NO_MAPPING"
+    ],
+    [
+      110,
+      "NO_MAPPING"
+    ],
+    [
+      111,
+      "NO_MAPPING"
+    ],
+    [
+      112,
+      "NO_MAPPING"
+    ],
+    [
+      113,
+      "NO_MAPPING"
+    ],
+    [
+      117,
+      "NO_MAPPING"
+    ]
+  ],
+  "completeness": "NOT_ATTESTED",
+  "audit_ready": false,
+  "operational_evidence": false,
+  "absence_inference": false,
+  "status": "PARTIAL_MAPPING"
+}

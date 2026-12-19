@@ -1,0 +1,137 @@
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 29,
+      "UNKNOWN": 22,
+      "MANUAL": 13
+    },
+    "baseline": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "mv06c_same": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "enriched_baseline": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "mv06c_enriched": {
+      "PASS": 46,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 2
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "PASS": 1,
+      "FAIL": 39,
+      "MANUAL": 13,
+      "UNKNOWN": 11
+    },
+    "baseline": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06c_same": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "enriched_baseline": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06c_enriched": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 88,
+      "PASS": 56,
+      "FAIL": 2
+    },
+    "baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 14,
+      "PASS": 90,
+      "NA": 39,
+      "FAIL": 3
+    },
+    "mv06c_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 10,
+      "PASS": 91,
+      "NA": 39,
+      "FAIL": 6
+    },
+    "enriched_baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 12,
+      "PASS": 92,
+      "NA": 39,
+      "FAIL": 3
+    },
+    "mv06c_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 8,
+      "PASS": 96,
+      "NA": 39,
+      "FAIL": 3
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 115,
+      "PASS": 4,
+      "FAIL": 27
+    },
+    "baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "mv06c_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "enriched_baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "mv06c_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    }
+  }
+}

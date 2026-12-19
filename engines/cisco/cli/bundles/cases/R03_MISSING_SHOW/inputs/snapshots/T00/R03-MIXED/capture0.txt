@@ -1,0 +1,28 @@
+version 15.4
+hostname R03-MIXED
+!
+aaa new-model
+aaa authentication login default local
+!
+service password-encryption
+ip ssh version 2
+ip http server
+no ip source-route
+!
+logging buffered 8192 warnings
+!
+interface GigabitEthernet0/0
+ ip address 203.0.113.1 255.255.255.0
+ no ip redirects
+ ip proxy-arp
+ no shutdown
+!
+interface GigabitEthernet0/1
+ shutdown
+!
+line vty 0 4
+ login authentication default
+ transport input ssh telnet
+ exec-timeout 10 0
+!
+end

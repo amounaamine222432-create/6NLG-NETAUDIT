@@ -1,0 +1,58 @@
+{
+  "name": "6NLG laboratory policy, not universal CIS thresholds",
+  "squid": {
+    "allowed_ports": [
+      80,
+      443
+    ],
+    "connect_ports": [
+      443
+    ],
+    "sensitive_domains": [
+      ".blocked.example"
+    ],
+    "local_destinations": [
+      "127.0.0.0/8",
+      "169.254.0.0/16",
+      "::1/128"
+    ],
+    "connect_timeout_max_s": 60
+  },
+  "nginx": {
+    "ports": [
+      80,
+      443,
+      8080,
+      8443,
+      8081
+    ],
+    "client_timeout_max_s": 20,
+    "body_max_bytes": 10485760,
+    "allowed_dynamic_modules": [],
+    "hidden_location_patterns": [
+      "~ /\\."
+    ],
+    "sensitive_location_patterns": [
+      "/private/"
+    ],
+    "admin_locations": [
+      "/admin/",
+      "/admin"
+    ],
+    "allowed_methods": [
+      "GET",
+      "HEAD",
+      "POST"
+    ],
+    "log_fields": [
+      "remote_addr",
+      "remote_user",
+      "time_iso8601",
+      "request",
+      "status",
+      "http_user_agent"
+    ],
+    "implicit_listener_port": 80,
+    "implicit_listener_assumption": "standard privileged master in laboratory, not unprivileged deployment"
+  }
+}

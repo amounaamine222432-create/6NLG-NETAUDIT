@@ -1,0 +1,35 @@
+{
+  "schema": "netaudit.evidence.v1",
+  "observations": [
+    {
+      "rule_id": "TMA-FORTIGATE-2.4.8",
+      "evidence_id": "lab-2.4.8",
+      "artifact_sha256": null,
+      "facts": {
+        "local_in_inventory_complete": true,
+        "management_interface_scope_complete": true,
+        "license_database_review_complete": true,
+        "firmware_license_valid": true,
+        "fmwp_database_available": true,
+        "all_management_accept_policies_patched": true,
+        "coverage_verified": true
+      }
+    },
+    {
+      "rule_id": "TMA-FORTIGATE-3.3",
+      "evidence_id": "lab-3.3",
+      "artifact_sha256": null,
+      "facts": {
+        "isdb_inventory_complete": true,
+        "policy_order_review_complete": true,
+        "traffic_test_scope_complete": true,
+        "all_required_isdb_objects_resolved": true,
+        "all_required_ingress_denies": true,
+        "all_required_egress_denies": true,
+        "deny_logging_enabled": true,
+        "denies_precede_accepts": true,
+        "required_flows_blocked": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "id": "SQ-N01",
+    "vendor": "squid",
+    "description": "Deux réseaux authentifiés, politique restrictive",
+    "expected": {
+      "SQ-02": "PASS",
+      "SQ-06": "PASS",
+      "SQ-07": "PASS",
+      "SQ-09": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "SQ-N02",
+    "vendor": "squid",
+    "description": "Invités sans authentification",
+    "expected": {
+      "SQ-02": "PASS",
+      "SQ-06": "PASS",
+      "SQ-07": "PASS",
+      "SQ-09": "FAIL"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "SQ-N03",
+    "vendor": "squid",
+    "description": "Port 8080 ajouté et écoute globale",
+    "expected": {
+      "SQ-06": "FAIL",
+      "SQ-13": "FAIL",
+      "SQ-09": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "SQ-N04",
+    "vendor": "squid",
+    "description": "Exception CONNECT avant restriction TLS",
+    "expected": {
+      "SQ-06": "FAIL",
+      "SQ-07": "FAIL",
+      "SQ-09": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "SQ-N05",
+    "vendor": "squid",
+    "description": "Configuration répartie avec include absent",
+    "expected": {
+      "SQ-01": "UNKNOWN",
+      "SQ-09": "UNKNOWN"
+    },
+    "complete": false,
+    "unresolved": 1
+  },
+  {
+    "id": "NG-N01",
+    "vendor": "nginx",
+    "description": "Redirection HTTPS implicite 443 et nouvelles directives V5.1",
+    "expected": {
+      "2.5.1": "PASS",
+      "4.1.8": "PASS",
+      "2.5.3": "PASS",
+      "EXT-04": "PASS",
+      "5.1.1": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "NG-N02",
+    "vendor": "nginx",
+    "description": "Surcharge HSTS locale et autoindex",
+    "expected": {
+      "4.1.8": "FAIL",
+      "EXT-02": "FAIL",
+      "2.5.1": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "NG-N03",
+    "vendor": "nginx",
+    "description": "Backend HTTPS sans vérification",
+    "expected": {
+      "4.1.10": "FAIL",
+      "4.1.4": "FAIL",
+      "4.1.8": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "NG-N04",
+    "vendor": "nginx",
+    "description": "Limites excessives et méthodes non restreintes",
+    "expected": {
+      "5.2.4": "FAIL",
+      "5.2.5": "FAIL",
+      "5.1.2": "FAIL"
+    },
+    "complete": true,
+    "unresolved": 0
+  },
+  {
+    "id": "NG-N05",
+    "vendor": "nginx",
+    "description": "Redirection vers un hôte extérieur non démontré",
+    "expected": {
+      "2.5.3": "UNKNOWN",
+      "EXT-04": "UNKNOWN",
+      "2.5.1": "PASS"
+    },
+    "complete": true,
+    "unresolved": 0
+  }
+]

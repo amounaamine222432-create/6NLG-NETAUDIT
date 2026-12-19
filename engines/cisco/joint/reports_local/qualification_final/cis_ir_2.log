@@ -1,0 +1,16 @@
+{
+  "partial": {
+    "strict": {
+      "FAIL": 0,
+      "NOT_APPLICABLE": 0,
+      "PASS": 1,
+      "UNKNOWN": 86
+    },
+    "conditional": {
+      "FAIL": 0,
+      "NOT_APPLICABLE": 0,
+      "PASS": 1,
+      "UNKNOWN": 86
+    }
+  }
+}

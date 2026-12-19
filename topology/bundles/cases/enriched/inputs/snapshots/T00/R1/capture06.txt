@@ -1,0 +1,6 @@
+GigabitEthernet0/0 is up, line protocol is up
+ Inbound access list is EDGE
+ Outgoing access list is not set
+GigabitEthernet0/1 is up, line protocol is up
+ Inbound access list is EDGE
+ Outgoing access list is not set

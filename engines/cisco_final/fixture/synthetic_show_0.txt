@@ -1,0 +1,3 @@
+show version
+Cisco IOS Software, Version 15.4
+R-TEST-01 uptime is 1 day

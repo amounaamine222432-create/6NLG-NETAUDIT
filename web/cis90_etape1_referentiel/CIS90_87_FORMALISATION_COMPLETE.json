@@ -1,0 +1,1728 @@
+{
+  "schema": "6nlg.cis90.semantic_formalization.v1",
+  "benchmark": "CIS Cisco IOS 15 Benchmark v4.1.1",
+  "status": "COMPLETE_DRAFT_87_REQUIRES_REVIEW_NO_AUDIT_ENGINE",
+  "counts": {
+    "automated_specified": 87,
+    "manual_excluded": 3
+  },
+  "decision_semantics": {
+    "PASS": "Uniquement si le prédicat applicable et les dépendances sont prouvés",
+    "FAIL": "Contradiction démontrée sur une configuration complète",
+    "UNKNOWN": "Source partielle, champ non connu, preuve d’exécution absente ou dépendance inconnue",
+    "NOT_APPLICABLE": "Seulement si une exception d’applicabilité est justifiée et traçable"
+  },
+  "warning": "Les phrases sont des spécifications proposées; validation experte, seuils source et tests d’exécution restent nécessaires.",
+  "schema_compatibility_warning": {
+    "local_snapshot_missing_fields": [],
+    "action": "Comparer au RouterContractV1 de votre WSL avant toute implémentation."
+  },
+  "automated_controls": [
+    {
+      "cis_id": "1.1.1",
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "positive_expected": "PASS si enabled=true, dernière définition applicable aaa new-model",
+      "contrary_expected": "FAIL si enabled=false, notamment no aaa new-model",
+      "absent_complete_expected": "FAIL si AAA explicitement absent et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [],
+      "interpretation_note": "Respecter la dernière commande effective et le contexte global.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Enable 'aaa new-model' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA services are enabled:\n\n hostname#show running-config | incl aaa new-model\n\nIf the result includes a \"no\", the feature is not enabled.",
+      "remediation_source": "Globally enable authentication, authorization and accounting (AAA) using the new-model\ncommand.\n\nhostname(config)#aaa new-model",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.2",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif",
+      "contrary_expected": "FAIL si toutes les listes login sont removed, vides ou AAA désactivé",
+      "absent_complete_expected": "FAIL si aucune liste login et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Si method=group avec référence nommée: vérifier groupe AAA et serveurs déclarés; protocole group radius/tacacs distinct d'un nom."
+      ],
+      "interpretation_note": "La simple présence de la commande répond au test textuel CIS; la résolution des serveurs constitue une vérification 6NLG distincte.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA authentication for login is enabled:\n\nhostname#show run | incl aaa authentication login\n\nIf a result does not return, the feature is not enabled.",
+      "remediation_source": "Configure AAA authentication method(s) for login authentication.\n\nhostname(config)#aaa authentication login {default | aaa_list_name} [passwd-\nexpiry]\n[method1] [method2]",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.3",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif",
+      "contrary_expected": "FAIL si enable default supprimé, sans méthodes utilisables, ou AAA désactivé",
+      "absent_complete_expected": "FAIL si aucune liste enable default avec configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Vérifier séparément tout groupe AAA référencé; ne pas confondre authentication enable avec authentication login."
+      ],
+      "interpretation_note": "La vérification de dépendance est une exigence de cohérence 6NLG supplémentaire.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA authentication enable mode is enabled:\n\nhostname#show running-config | incl aaa authentication enable\n\nIf a result does not return, the feature is not enabled",
+      "remediation_source": "Configure AAA authentication method(s) for enable authentication.\n\nhostname(config)#aaa authentication enable default {method1} enable",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.4",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé)",
+      "contrary_expected": "FAIL si console présente avec méthode locale/line_password, liste absente ou supprimée",
+      "absent_complete_expected": "FAIL si console présente sans login authentication en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Résoudre method_list dans les listes service=login; résolution absente du helper VTY existant pour console."
+      ],
+      "interpretation_note": "Le nom IOS 'con 0' peut être normalisé en 'console'; examiner tous les blocs console effectifs.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA authentication for line login is enabled:\nIf the command does not return a result for each management access method, the feature is\nnot enabled\n\nhostname#sh run | sec line | incl login authentication",
+      "remediation_source": "Configure management lines to require login using the default or a named AAA\nauthentication list. This configuration must be set individually for all line types.\n\nhostname(config)#line console 0\n\nhostname(config-line)#login authentication {default | _aaa\\_list\\_name_}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.5",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée",
+      "contrary_expected": "FAIL si TTY applicable utilise une autre méthode ou une référence login non déclarée",
+      "absent_complete_expected": "UNKNOWN si aucune ligne TTY n'est observée sans preuve d'applicabilité; N/A seulement si absence matérielle établie",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Résoudre les listes login pour chaque TTY; ne pas utiliser effective_vty pour TTY."
+      ],
+      "interpretation_note": "Le périmètre des lignes TTY doit être explicitement déterminé; l'absence de TTY n'implique pas automatiquement PASS.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA authentication for line login is enabled:\nIf the command does not return a result for each management access method, the feature is\nnot enabled\n\nhostname#sh run | sec line | incl login authentication",
+      "remediation_source": "Configure management lines to require login using the default or a named AAA\nauthentication list. This configuration must be set individually for all line types.\n\nhostname(config)#line tty {line-number} [ending-line-number]\nhostname(config-line)#login authentication {default | aaa_list_name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.6",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue",
+      "contrary_expected": "FAIL si une VTY effective omet la sélection AAA, référence une liste supprimée/manquante ou utilise une autre méthode",
+      "absent_complete_expected": "FAIL si VTY déclarées sans login authentication et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Utiliser dependencies.management.effective_vty; gérer plages VTY superposées, la dernière redéfinition et statut RESOLVED/MISSING/UNKNOWN."
+      ],
+      "interpretation_note": "Le contrôle doit couvrir les VTY effectives, pas seulement la présence d'une seule ligne login authentication.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA authentication for line login is enabled:\nIf the command does not return a result for each management access method, the feature is\nnot enabled\n\nhostname#sh run | sec line | incl login authentication",
+      "remediation_source": "Configure management lines to require login using the default or a named AAA\nauthentication list. This configuration must be set individually for all line types.\n\nhostname(config)#line vty {line-number} [<em>ending-line-number]\nhostname(config-line)#login authentication {default | aaa_list_name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.7",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si existe service=commands, privilege_level=15, local_setting=configured, accounting_mode=start-stop|stop-only|wait-start et méthodes valides",
+      "contrary_expected": "FAIL si seulement niveau différent de 15, mode none, liste removed ou groupe manifestement manquant",
+      "absent_complete_expected": "FAIL si aucune liste accounting commands 15 en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Pour method=group, résoudre le nom du groupe AAA et ses serveurs; distinguer sélecteur radius/tacacs."
+      ],
+      "interpretation_note": "Les modes exacts admis doivent être rapprochés des commandes Audit et de la politique projet.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if aaa accounting for commands is required:\nVerify a command string result returns\n\nhostname#sh run | incl aaa accounting commands",
+      "remediation_source": "Configure AAA accounting for commands.\n\nhostname(config)#aaa accounting commands 15 {default | list-name | guarantee-\nfirst}\n{start-stop | stop-only | none} {radius | group group-name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.8",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie",
+      "contrary_expected": "FAIL si service=connection supprimé, mode none ou destination explicitement invalide",
+      "absent_complete_expected": "FAIL si aucune liste accounting connection dans configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler les références de groupes et de serveurs AAA pour la méthode utilisée."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if aaa accounting for connection is required:\nVerify a command string result returns\n\nhostname#sh run | incl aaa accounting connection",
+      "remediation_source": "Configure AAA accounting for connections.\n\nhostname(config)#aaa accounting connection {default | list-name | guarantee-\nfirst}\n{start-stop | stop-only | none} {radius | group group-name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.9",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si toutes les listes exec sont removed, none ou ont des références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting exec en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if aaa accounting for EXEC shell session is required:\nVerify a command string result returns\n\nhostname#sh run | incl aaa accounting exec",
+      "remediation_source": "Configure AAA accounting for EXEC shell session.\n\nhostname(config)#aaa accounting exec {default | list-name | guarantee-first}\n{start-stop | stop-only | none} {radius | group group-name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.10",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si listes network removed, none ou seulement références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting network en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'aaa accounting network' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if aaa accounting for connection is required:\nVerify a command string result returns\n\nhostname#sh run | incl aaa accounting network",
+      "remediation_source": "Configure AAA accounting for connections.\n\nhostname(config)#aaa accounting network {default | list-name | guarantee-\nfirst}\n{start-stop | stop-only | none} {radius | group group-name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.1.11",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si listes system removed, none ou seulement références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting system en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG",
+      "title": "Set 'aaa accounting system' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if aaa accounting system is required:\nVerify a command string result returns\n\nhostname#sh run | incl aaa accounting system",
+      "remediation_source": "Configure AAA accounting system.\n\nhostname(config)#aaa accounting system {default | list-name | guarantee-\nfirst}\n{start-stop | stop-only | none} {radius | group group-name}",
+      "cis_type": "Automated",
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "cis_id": "1.2.1",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "positive_expected": "Tous les utilisateurs locaux concernés ont privilege_level=1 explicite",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas confondre privilege_level absent avec niveau 1 implicite"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a user with an encrypted password is enabled:\nVerify all username results return \"privilege 1\"\n\nhostname#show run | incl privilege",
+      "remediation_source": "Set the local user to privilege level 1.\n\nhostname(config)#username <LOCAL_USERNAME> privilege 1",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.2",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Chaque VTY effective accepte uniquement transport input ssh",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre recouvrements de plages VTY et négations"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "audit_procedure_source": "Perform the following to determine if SSH is the only transport method for incoming VTY\nlogins:\nThe result should show only \"ssh\" for \"transport input\"\n\nhostname#sh run | sec vty",
+      "remediation_source": "Apply SSH to transport input on all VTY management lines\n\nhostname(config)#line vty <line-number> <ending-line-number>\nhostname(config-line)#transport input ssh",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.3",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "La ligne aux 0 effective a exec_enabled=false",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Si AUX non observé, déterminer applicabilité avant N/A"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the EXEC process for the aux port is disabled:\nVerify no exec\n\nhostname#sh run | sec aux\n\nVerify you see the following \"no exec\"\n\nhostname#sh line aux 0 | incl exec",
+      "remediation_source": "Disable the EXEC process on the auxiliary port.\n\nhostname(config)#line aux 0\nhostname(config-line)#no exec",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.4",
+      "ir_paths": [
+        "security.acls"
+      ],
+      "positive_expected": "Une ACL d'administration destinée aux VTY existe et possède des entrées",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "La seule existence ne prouve pas l'attachement aux VTY"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the ACL is created:\nVerify the appropriate access-list definitions\n\nhostname#sh ip access-list <vty_acl_number>",
+      "remediation_source": "Configure the VTY ACL that will be used to restrict management access to the device.\n\nhostname(config)#access-list <vty_acl_number> permit tcp\n<vty_acl_block_with_mask> any\nhostname(config)#access-list <vty_acl_number> permit tcp host <vty_acl_host>\nany\nhostname(config)#deny ip any any log",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.5",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Toutes les VTY effectives ont un access_list défini",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre chaque référence ACL via dependencies.management"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the ACL is set:\nVerify you see the access-class defined\n\nhostname#sh run | sec vty <line-number> <ending-line-number>",
+      "remediation_source": "Configure remote management access control restrictions for all VTY lines.\n\nhostname(config)#line vty <line-number> <ending-line-number>\nhostname(config-line)# access-class <vty_acl_number> in",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.6",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Chaque AUX effective a idle_timeout_seconds entre 1 et 600",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Une valeur zéro désactive le timeout; traiter la ligne absente explicitement"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the timeout is configured:\nVerify you return a result NOTE: If you set an exec-timeout of 10 minutes, this will not\nshow up in the configuration\n\nhostname#sh run | sec line aux 0",
+      "remediation_source": "Configure device timeout (10 minutes or less) to disconnect sessions after a fixed idle time.\n\nhostname(config)#line aux 0\nhostname(config-line)#exec-timeout <timeout_in_minutes> <timeout_in_seconds>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.7",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Chaque console effective a idle_timeout_seconds entre 1 et 600",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier les valeurs par défaut IOS et source complète"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the timeout is configured:\nVerify you return a result NOTE: If you set an exec-timeout of 10 minutes, this will not\nshow up in the configuration\n\nhostname#sh run | sec line con 0",
+      "remediation_source": "Configure device timeout (10 minutes or less) to disconnect sessions after a fixed idle time.\n\nhostname(config)#line con 0\nhostname(config-line)#exec-timeout <timeout_in_minutes> <timeout_in_seconds>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.8",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Chaque TTY effective a idle_timeout_seconds entre 1 et 600",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Déterminer le périmètre des TTY réelles"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the timeout is configured:\nVerify you return a result NOTE: If you set an exec-timeout of 10 minutes, this will not\nshow up in the configuration\n\nhostname#sh line tty <tty_line_number> | begin Timeout",
+      "remediation_source": "Configure device timeout (10 minutes or less) to disconnect sessions after a fixed idle time.\n\nhostname(config)#line tty {line_number} [ending_line_number]\nhostname(config-line)#exec-timeout <timeout_in_minutes> <timeout_in_seconds>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.9",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "Chaque VTY effective a idle_timeout_seconds entre 1 et 600",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Respecter la dernière redéfinition des plages"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "audit_procedure_source": "Perform the following to determine if the timeout is configured:\nVerify you return a result NOTE: If you set an exec-timeout of 10 minutes, this will not\nshow up in the configuration\n\nhostname#sh line vty <tty_line_number> | begin Timeout",
+      "remediation_source": "Configure device timeout (10 minutes or less) to disconnect sessions after a fixed idle time.\n\nhostname(config)#line vty {line_number} [ending_line_number]\nhostname(config-line)#exec-timeout <<span>timeout_in_minutes>\n<timeout_in_seconds</span>>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.10",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "La sortie opérationnelle show line vty prouve un timeout conforme",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "IR de configuration seul insuffisant lorsque la valeur par défaut ne figure pas dans running-config"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "audit_procedure_source": "Perform the following to determine if the timeout is configured:\nVerify you return a result NOTE: If you set an exec-timeout of 10 minutes, this will not\nshow up in the configuration\n\nhostname#sh line vty <tty_line_number> | begin Timeout",
+      "remediation_source": "Configure device timeout (10 minutes or less) to disconnect sessions after a fixed idle time.\n\nhostname(config)#line vty {line_number} [ending_line_number]\nhostname(config-line)#exec-timeout <<span>timeout_in_minutes>\n<timeout_in_seconds</span>>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.2.11",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "positive_expected": "AUX effective a allowed_transports=[none]",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Conserver la différence entre [] inconnu et none explicite"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if inbound connections for the aux port are disabled:\nVerify you see the following \"Allowed input transports are none\n\nhostname#sh line aux 0 | incl input transports",
+      "remediation_source": "Disable the inbound connections on the auxiliary port.\n\nhostname(config)#line aux 0\nhostname(config-line)#transport input none",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.3.1",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "positive_expected": "banner exec présent avec text_present=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Texte occulté; distinguer type exec et contenu absent"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the exec banner is set:\n\nhostname#sh running-config | beg banner exec\n\nIf the command does not return a result, the banner is not enabled",
+      "remediation_source": "Configure the EXEC banner presented to a user when accessing the devices enable prompt.\n\nhostname(config)#banner exec c\nEnter TEXT message. End with the character 'c'.\n<banner-text>\nc",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.3.2",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "positive_expected": "banner login présent avec text_present=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Texte occulté; distinguer type login et contenu absent"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the login banner is set:\n\nhostname#show running-config | beg banner login\n\nIf the command does not return a result, the banner is not enabled.",
+      "remediation_source": "Configure the device so a login banner presented to a user attempting to access the device.\n\nhostname(config)#banner login c\nEnter TEXT message. End with the character 'c'.\n<banner-text>\nc",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.3.3",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "positive_expected": "banner motd présent avec text_present=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Texte occulté; distinguer type motd et contenu absent"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the login banner is set:\n\nhostname#sh running-config | beg banner motd\n\nIf the command does not return a result, the banner is not enabled.",
+      "remediation_source": "Configure the message of the day (MOTD) banner presented when a user first connects to\nthe device.\n\nhostname(config)#banner motd c\nEnter TEXT message. End with the character 'c'.\n<banner-text>\nc",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.4.1",
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "positive_expected": "Secret enable explicitement configuré",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Aucun secret en clair dans IR; ne pas accepter enable password seul"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "audit_procedure_source": "Perform the following to determine enable secret is set:\nIf the command does not return a result, the enable password is not set.\n\nhostname#sh run | incl enable secret",
+      "remediation_source": "Configure a strong, enable secret password.\n\nhostname(config)#enable secret {ENABLE_SECRET_PASSWORD}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.4.2",
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "positive_expected": "service password-encryption effectif à true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "no service password-encryption doit annuler le paramètre"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Enable 'service password-encryption' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a user with an encrypted password is enabled:\nEnsure a result that matches the command return\n\nhostname#sh run | incl service password-encryption",
+      "remediation_source": "Enable password encryption service to protect sensitive access passwords in the device\nconfiguration.\n\nhostname(config)#service password-encryption",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.4.3",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "positive_expected": "Chaque compte local concerné utilise username secret et non password",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Distinguer credential_type de credential_configured sans exposer le secret"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'username secret' for all local users (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a user with an encrypted password is enabled:\nIf a result does not return with secret, the feature is not enabled\n\n hostname#show run | incl username",
+      "remediation_source": "Create a local user with an encrypted, complex (not easily guessed) password.\n\nhostname(config)#username {{em}LOCAL_USERNAME{/em}} secret\n{{em}LOCAL_PASSWORD{/em}}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.1",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "positive_expected": "Si SNMP inutilisé, no snmp-server explicite et enabled=false",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "L'état métier SNMP inutilisé exige une preuve externe"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "audit_procedure_source": "Verify the result reads \"SNMP agent not enabled\"\n\nhostname#show snmp community",
+      "remediation_source": "Disable SNMP read and write access if not in used to monitor and/or manage device.\n\nhostname(config)#no snmp-server",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.2",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "positive_expected": "Aucune communauté ne porte le nom par défaut private",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Nom secret masqué; utiliser indicateur weak_default_name/provenance sans exposer"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the public community string is enabled:\nEnsure private does not show as a result\n\nhostname# show snmp community",
+      "remediation_source": "Disable the default SNMP community string \"private\"\n\nhostname(config)#no snmp-server community {private}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.3",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "positive_expected": "Aucune communauté ne porte le nom par défaut public",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Nom secret masqué; indicateur weak_default_name ne distingue pas public/private"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the public community string is enabled: Ensure\npublic does not show as a result\n\nhostname# show snmp community",
+      "remediation_source": "Disable the default SNMP community string \"public\"\n\nhostname(config)#no snmp-server community {public}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.4",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "positive_expected": "Toutes les communautés ont access=ro; aucune rw",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Appliquer à toutes les communautés effectives"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a read/write community string is enabled:\nVerify the result does not show a community string with a \"RW\"\n\nhostname#show run | incl snmp-server community",
+      "remediation_source": "Disable SNMP write access.\n\nhostname(config)#no snmp-server community {<em>write_community_string</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.5",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "positive_expected": "Chaque communauté possède une référence access_list valide",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre ACL et vérifier existence de règles effectives"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if an ACL is enabled:\nVerify the result shows a number after the community string\n\nhostname#show run | incl snmp-server community",
+      "remediation_source": "Configure authorized SNMP community string and restrict access to authorized\nmanagement systems.\n\nhostname(config)#snmp-server community <<em>community_string</em>> ro\n{<em>snmp_access-list_number |\n<span>snmp_access-list_name</span></em><span>}</span>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.6",
+      "ir_paths": [
+        "security.acls"
+      ],
+      "positive_expected": "ACL utilisée par SNMP déclarée avec règles adaptées",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "L'existence seule ne prouve pas l'usage: croiser SNMP communities"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the ACL is created:\nVerify you the appropriate access-list definitions\n\nhostname#sh ip access-list <<em>snmp_acl_number</em>>",
+      "remediation_source": "Configure SNMP ACL for restricting access to the device from authorized management\nstations segmented in a trusted management zone.\n\nhostname(config)#access-list <<em>snmp_acl_number</em>> permit\n<<em>snmp_access-list</em>>\nhostname(config)#access-list deny any log",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.7",
+      "ir_paths": [
+        "system.snmp.hosts"
+      ],
+      "positive_expected": "Si SNMP utilisé, au moins un hôte de notification est configuré",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Mode inutilisé/incomplet nécessite qualification"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "audit_procedure_source": "Perform the following to determine if SNMP traps are enabled:\nIf the command returns configuration values, then SNMP is enabled.\n\nhostname#show run | incl snmp-server",
+      "remediation_source": "Configure authorized SNMP trap community string and restrict sending messages to\nauthorized management systems.\n\nhostname(config)#snmp-server host {ip_address} {trap_community_string}\n{notification-type}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.8",
+      "ir_paths": [
+        "system.snmp.snmp_traps_enabled"
+      ],
+      "positive_expected": "SNMP traps snmp activé explicitement",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier l'effet des commandes no"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if SNMP traps are enabled:\nIf the command returns configuration values, then SNMP is enabled.\n\nhostname#show run | incl snmp-server",
+      "remediation_source": "Enable SNMP traps.\n\nhostname(config)#snmp-server enable traps snmp authentication linkup linkdown\ncoldstart",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.9",
+      "ir_paths": [
+        "system.snmp.groups"
+      ],
+      "positive_expected": "Chaque groupe SNMPv3 a security_level=priv",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Groupe référencé par utilisateurs doit exister"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "audit_procedure_source": "Verify the result show the appropriate group name and security model\n\nhostname#show snmp group",
+      "remediation_source": "For each SNMPv3 group created on your router add privacy options by issuing the\nfollowing command...\n\nhostname(config)#snmp-server group {<em>group_name</em>} v3 priv",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "1.5.10",
+      "ir_paths": [
+        "system.snmp.users"
+      ],
+      "positive_expected": "Chaque utilisateur SNMPv3 a privacy_algorithm AES >=128",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre group_reference; aucun secret brut dans IR"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "audit_procedure_source": "Verify the result show the appropriate user name and security settings\n\nhostname#show snmp user",
+      "remediation_source": "For each SNMPv3 user created on your router add privacy options by issuing the following\ncommand.\n\nhostname(config)#snmp-server user {user_name} {group_name} v3 auth sha\n{auth_password} priv aes 128 {priv_password} {acl_name_or_number}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "positive_expected": "hostname non vide et non par défaut",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Un nom présent ne suffit pas toujours à prouver la politique locale"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'hostname' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the local time zone is configured:\nVerify the result shows the summer-time recurrence is configured properly.\n\nhostname#sh run | incl hostname",
+      "remediation_source": "Configure an appropriate host name for the router.\n\nhostname(config)#hostname {<em>router_name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "positive_expected": "ip domain-name configuré non vide",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier no ip domain-name"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'ip domain-name' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the domain name is configured:\nVerify the domain name is configured properly.\n\nhostname#sh run | incl domain-name",
+      "remediation_source": "Configure an appropriate domain name for the router.\n\nhostname (config)#ip domain-name {<em>domain-name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "positive_expected": "Taille RSA connue et >=2048 bits",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne jamais inventer 2048 si taille inconnue"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the RSA key pair is configured:\n\n hostname#sh crypto key mypubkey rsa",
+      "remediation_source": "Generate an RSA key pair for the router.\n\nhostname(config)#crypto key generate rsa general-keys modulus <em>2048</em>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "positive_expected": "Timeout SSH configuré et conforme au seuil CIS détaillé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "show ip ssh peut être indispensable; seuil à confirmer par politique source"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the SSH timeout is configured:\nVerify the timeout is configured properly.\n\nhostname#sh ip ssh",
+      "remediation_source": "Configure the SSH timeout\n\nhostname(config)#ip ssh time-out [<em>60</em>]",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "positive_expected": "Retries SSH connus et <= maximum CIS détaillé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "show ip ssh peut être nécessaire; ne pas inventer la valeur par défaut"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "audit_procedure_source": "Perform the following to determine if SSH authentication retries is configured:\nVerify the authentication retries is configured properly.\n\nhostname#sh ip ssh",
+      "remediation_source": "Configure the SSH timeout:\n\nhostname(config)#ip ssh authentication-retries [<em>3</em>]",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "positive_expected": "version=2 avec version_setting=configured ou preuve IOS équivalente",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "version_setting=removed ne prouve pas SSHv2"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if SSH version 2 is configured:\nVerify that SSH version 2 is configured properly.\n\nhostname#sh ip ssh",
+      "remediation_source": "Configure the router to use SSH version 2\n\nhostname(config)#ip ssh version 2",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.2",
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "positive_expected": "CDP global explicitement désactivé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas confondre CDP interface et CDP global"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no cdp run' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if CDP is enabled:\nVerify the result shows \"CDP is not enabled\"\n\nhostname#show cdp",
+      "remediation_source": "Disable Cisco Discovery Protocol (CDP) service globally.\n\nhostname(config)#no cdp run",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.3",
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "positive_expected": "BOOTP serveur explicitement désactivé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Distinguer absent dans fichier partiel et négation"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no ip bootp server' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if bootp is enabled:\nVerify a \"no ip bootp server\" result returns\n\nhostname#show run | incl bootp",
+      "remediation_source": "Disable the bootp server.\n\nhostname(config)#ip dhcp bootp ignore",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.4",
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "positive_expected": "service dhcp explicitement désactivé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas déduire de l'absence d'un pool DHCP"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no service dhcp' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the DHCP service is enabled:\nVerify no result returns\n\nhostname#show run | incl dhcp",
+      "remediation_source": "Disable the DHCP server.\n\nhostname(config)#<strong>no service dhcp</strong>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.5",
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "positive_expected": "identd explicitement désactivé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas assimiler None à false"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no ip identd' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if identd is enabled:\nVerify no result returns\n\nhostname#show run | incl identd",
+      "remediation_source": "Disable the ident server.\n\nhostname(config)#no ip identd",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.6",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "positive_expected": "TCP keepalives entrants activés",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "La négation doit prévaloir si effective"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is enabled:\nVerify a command string result returns\n\nhostname#show run | incl service tcp",
+      "remediation_source": "Enable TCP keepalives-in service:\n\nhostname(config)#service tcp-keepalives-in",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.7",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "positive_expected": "TCP keepalives sortants activés",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "La négation doit prévaloir si effective"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is enabled:\nVerify a command string result returns\n\nhostname#show run | incl service tcp",
+      "remediation_source": "Enable TCP keepalives-out service:\n\nhostname(config)#service tcp-keepalives-out",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.1.8",
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "positive_expected": "service pad explicitement désactivé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas assimiler None à false"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no service pad' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is disabled:\nVerify no result returns\n\nhostname#show run | incl service pad",
+      "remediation_source": "Disable the PAD service.\n\nhostname(config)#no service pad",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.1",
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "positive_expected": "logging on effectif à true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Conserver négation logging on"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'logging on' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is enabled:\nVerify no result returns\n\nhostname#show run | incl logging",
+      "remediation_source": "Enable system logging.\n\nhostname(config)#logging enable",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.2",
+      "ir_paths": [
+        "system.logging.buffered_enabled"
+      ],
+      "positive_expected": "Logging buffered activé avec buffer_size_bytes renseigné",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas inventer taille par défaut absente du running-config"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is enabled:\nVerify a command string result returns\n\nhostname#show run | incl logging buffered",
+      "remediation_source": "Configure buffered logging (with minimum size). Recommended size is 64000.\n\nhostname(config)#logging buffered [<em>log_buffer_size</em>]",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.3",
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "positive_expected": "Console logging défini au niveau critical ou plus sévère",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Normaliser ordre des niveaux severity"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'logging console critical' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the feature is enabled:\nVerify a command string result returns\n\nhostname#show run | incl logging console",
+      "remediation_source": "Configure console logging level.\n\nhostname(config)#logging console critical",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.4",
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "positive_expected": "Au moins une adresse de destination syslog valide",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Valider type d'adresse et absence de doublons"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set IP address for 'logging host' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a syslog server is enabled:\nVerify one or more IP address(es) returns\n\nhostname#sh log | incl logging host",
+      "remediation_source": "Designate one or more syslog servers by IP address.\n\nhostname(config)#logging host {syslog_server}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.5",
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "positive_expected": "Seuil de trap informational ou plus verbeux selon Audit CIS",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier l'ordre numérique des sévérités"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'logging trap informational' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a syslog server for SNMP traps is enabled:\nVerify \"level informational\" returns\n\nhostname#sh log | incl trap logging",
+      "remediation_source": "Configure SNMP trap and syslog logging level.\n\nhostname(config)#logging trap informational",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.6",
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "positive_expected": "Timestamp debug datetime présent et actif",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier la catégorie debug et non log uniquement"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if the additional detail is enabled:\nVerify a command string result returns\n\nhostname#sh run | incl service timestamps",
+      "remediation_source": "Configure debug messages to include timestamps.\n\nhostname(config)#service timestamps debug datetime {<em>msec</em>} show-\ntimezone",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.2.7",
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "positive_expected": "Interface source logging déclarée et résolue",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre référence contre interfaces"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'logging source interface' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if logging services are bound to a source interface:\nVerify a command string result returns\n\nhostname#sh run | incl logging source",
+      "remediation_source": "Bind logging to the loopback interface.\n\nhostname(config)#logging source-interface loopback\n{<em>loopback_interface_number</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "positive_expected": "NTP authenticate activé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Les clés et trusted-key doivent être cohérentes"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ntp authenticate' (Automated)",
+      "audit_procedure_source": "From the command prompt, execute the following commands:\n\nhostname#show run | include ntp",
+      "remediation_source": "Configure NTP authentication:\n\nhostname(config)#ntp authenticate",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "positive_expected": "Au moins une clé NTP déclarée avec secret_configured=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne jamais sérialiser valeur de clé"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "audit_procedure_source": "From the command prompt, execute the following commands:\n\nhostname#show run | include ntp authentication-key",
+      "remediation_source": "Configure at the NTP key ring and encryption key using the following command\n\nhostname(config)#ntp authentication-key {ntp_key_id} md5 {ntp_key_hash}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "positive_expected": "Au moins un trusted-key déclaré et correspondant à une clé existante",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre références key_id"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "audit_procedure_source": "From the command prompt, execute the following commands:\n\nhostname#show run | include ntp trusted-key\n\nThe above command should return any NTP server(s) configured with encryption keys.\nThis value should be the same as the total number of servers configured as tested in.",
+      "remediation_source": "Configure the NTP trusted key using the following command\n\nhostname(config)#ntp trusted-key {ntp_key_id}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "positive_expected": "Chaque serveur NTP concerné possède authentication_key_id résolu",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "L'authentification NTP doit être activée"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "audit_procedure_source": "From the command prompt, execute the following commands:\n\nhostname#show run | include ntp server",
+      "remediation_source": "Configure each NTP Server to use a key ring using the following command.\n\nhostname(config)#ntp server {<em>ntp-server_ip_address</em>}{key\n<em>ntp_key_id</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.3.2",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "positive_expected": "Au moins un serveur NTP a une adresse IP utilisable",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Nom DNS exige DNS opérationnel ou preuve complémentaire"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "audit_procedure_source": "From the command prompt, execute the following commands:\n\nhostname#sh ntp associations",
+      "remediation_source": "Configure at least one external NTP Server using the following commands\n\nhostname(config)#ntp server {ntp-server_ip_address}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.4.1",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "positive_expected": "Au moins une interface loopback définie et correctement identifiée",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Libellé CIS single loopback: vérifier si exactement une requise"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Create a single 'interface loopback' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if a loopback interface is defined:\nVerify an IP address returns for the defined loopback interface\n\nhostname#sh ip int brief | incl Loopback",
+      "remediation_source": "Define and configure one loopback interface.\n\nhostname(config)#interface loopback <<em>number</em>>\nhostname(config-if)#ip address <<em>loopback_ip_address</em>>\n<<em>loopback_subnet_mask</em>>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.4.2",
+      "ir_paths": [
+        "system.aaa.radius_source_interface"
+      ],
+      "positive_expected": "Source-interface AAA configurée et référence une interface existante",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier aussi TACACS source-interface, selon contexte"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set AAA 'source-interface' (Automated)",
+      "audit_procedure_source": "Perform the following to determine if AAA services are bound to a source interface:\nVerify a command string result returns\n\nhostname#sh run | incl tacacs source | radius source",
+      "remediation_source": "Bind AAA services to the loopback interface.\n\nHostname(config)#ip radius source-interface loopback\n{loopback_interface_number}\nor\nHostname(config)#aaa group server tacacs+ {group_name} hostname(config-sg-\ntacacs+)#ip tacacs source-interface {loopback_interface_number}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.4.3",
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "positive_expected": "NTP source_interface pointe vers interface kind=loopback",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Référence doit être résolue"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "audit_procedure_source": "Perform the following to determine if NTP services are bound to a source interface:\nVerify a command string result returns\n\nhostname#sh run | incl ntp source",
+      "remediation_source": "Bind the NTP service to the loopback interface.\n\nhostname(config)#ntp source loopback {<em>loopback_interface_number}</em>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "2.4.4",
+      "ir_paths": [
+        "system.file_transfer"
+      ],
+      "positive_expected": "TFTP source-interface pointe vers loopback effective",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier champ précis dans FileTransfer"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "audit_procedure_source": "Perform the following to determine if TFTP services are bound to a source interface:\nVerify a command string result returns\n\nhostname#sh run | incl tftp source-interface",
+      "remediation_source": "Bind the TFTP client to the loopback interface.\n\nhostname(config)#ip tftp source-interface loopback\n{<em>loobpback_interface_number</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.1.1",
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "positive_expected": "ip source-route désactivé explicitement",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Distinguer no ip source-route et absence partielle"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no ip source-route' (Automated)",
+      "audit_procedure_source": "Verify the command string result returns\n\nhostname#sh run | incl ip source-route",
+      "remediation_source": "Disable source routing.\n\nhostname(config)#no ip source-route",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.1.3",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "positive_expected": "Aucune interface kind=tunnel effective n'est définie",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Audit utilise show ip int brief: preuve opérationnelle peut être requise"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'no interface tunnel' (Automated)",
+      "audit_procedure_source": "Verify no tunnel interfaces are defined\n\nhostname#sh ip int brief | incl tunnel",
+      "remediation_source": "Remove any tunnel interfaces.\n\nhostname(config)#no interface tunnel {<em>instance</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.1.4",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "positive_expected": "Chaque interface concernée active urpf_enabled=true avec mode conforme",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Déterminer interfaces externes et routes asymétriques"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "audit_procedure_source": "Verify uRPF is running on the appropriate interface(s)\n\nhostname#sh ip int {<em>interface</em>} | incl verify source",
+      "remediation_source": "Configure uRPF.\n\nhostname(config)#interface {<em>interface_name</em>}\nhostname(config-if)#ip verify unicast source reachable-via rx",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Une chaîne de clés EIGRP nécessaire est déclarée",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre son usage sur les interfaces EIGRP"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key chain' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Establish the key chain.\n\nhostname(config)#key chain {<em>key-chain_name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Chaque chaîne EIGRP concernée contient au moins une entrée key",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre identité de chaîne"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Configure the key number.\n\nhostname(config-keychain)#key {<em>key-number</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Chaque key EIGRP concernée a secret_configured=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Aucun secret brut; contrôler usage réel"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key-string' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Configure the key string.\n\nhostname(config-keychain-key)#key-string <<em>key-string</em>>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "positive_expected": "Une famille address-family ipv4 autonome est configurée pour EIGRP nommé",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Distinguer mode named/classic, AS et AF"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "audit_procedure_source": "Verify the appropriate address family is set\n\nhostname#sh run | sec router eigrp",
+      "remediation_source": "Configure the EIGRP address family.\n\nhostname(config)#router eigrp <<em>virtual-instance-name</em>>\nhostname(config-router)#address-family ipv4 autonomous-system {<em>eigrp_as-\nnumber</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "positive_expected": "Un bloc af-interface default applicable est présent",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas inventer une interface physique default"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'af-interface default' (Automated)",
+      "audit_procedure_source": "Verify the setting\n\nhostname#sh run | sec router eigrp",
+      "remediation_source": "Configure the EIGRP address family.\n\nhostname(config)#router eigrp <<em>virtual-instance-name</em>>\nhostname(config-router)#address-family ipv4 autonomous-system {<em>eigrp_as-\nnumber</em>}\nhostname(config-router-af)#af-interface default",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "positive_expected": "Chaque interface EIGRP nommée concernée a authentication.key_chain_reference résolue",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre clé via routing.key_chains"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'authentication key-chain' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is set\n\nhostname#sh run | sec router eigrp",
+      "remediation_source": "Configure the EIGRP address family key chain.\n\nhostname(config)#router eigrp <virtual-instance-name>\nhostname(config-router)#address-family ipv4 autonomous-system {eigrp_as-\nnumber}\nhostname(config-router-af)#af-interface {interface-name}\nhostname(config-router-af-interface)#authentication key-chain {eigrp_key-\nchain_name}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "positive_expected": "Chaque interface EIGRP nommée concernée a authentication.method=md5",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Évaluer named vs classic et override interface"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'authentication mode md5' (Automated)",
+      "audit_procedure_source": "Verify the appropriate address family authentication mode is set\n\nhostname#sh run | sec router eigrp",
+      "remediation_source": "Configure the EIGRP address family authentication mode.\n\nhostname(config)#router eigrp <virtual-instance-name>\nhostname(config-router)#address-family ipv4 autonomous-system {eigrp_as-\nnumber}\nhostname(config-router-af)#af-interface {interface-name}\nhostname(config-router-af-interface)#authentication mode md5",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "positive_expected": "Chaque interface EIGRP classique concernée référence une key-chain valide",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre AS/AF et chaîne"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is set on the appropriate interface(s)\n\nhostname#sh ip eigrp int\nhostname#sh run int {<em>interface_name</em>} | incl key-chain",
+      "remediation_source": "Configure the interface with the EIGRP key chain.\n\nhostname(config)#interface {<em>interface_name</em>}\nhostname(config-if)#ip authentication key-chain eigrp {<em>eigrp_as-\nnumber</em>} {<em>eigrp_key-chain_name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "positive_expected": "Chaque interface EIGRP classique concernée configure authentication.method=md5",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier AS et mode effective"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "audit_procedure_source": "Verify the appropriate authentication mode is set on the appropriate interface(s)\n\nhostname#sh ip eigrp int\nhostname#sh run int {<em>interface_name</em>} | incl authentication mode",
+      "remediation_source": "Configure the interface with the EIGRP authentication mode.\n\nhostname(config)#interface {<em>interface_name</em>}\nhostname(config-if)#ip authentication mode eigrp {<em><span>eigrp_as-\nnumber</span></em><span>}</span> md5",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "positive_expected": "Les zones OSPF applicables ont authentication.method=message_digest",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre zone, interface et négations"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "audit_procedure_source": "Verify message digest for OSPF is defined\n\nhostname#sh run | sec router ospf",
+      "remediation_source": "Configure the Message Digest option for OSPF.\n\nhostname(config)#router ospf <<em>ospf_process-id</em>>\nhostname(config-router)#area <<em>ospf_area-id</em>> authentication message-\ndigest",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "positive_expected": "Chaque interface OSPF concernée configure une clé MD5 message-digest",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre référence au processus OSPF et key-id"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "audit_procedure_source": "Verify the appropriate md5 key is defined on the appropriate interface(s)\n\nhostname#sh run int {<em>interface</em>}",
+      "remediation_source": "Configure the appropriate interface(s) for Message Digest authentication\n\nhostname(config)#interface {<em>interface_name</em>}\nhostname(config-if)#ip ospf message-digest-key {<em>ospf_md5_key-id</em>} md5\n{<em>ospf_md5_key</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Chaîne de clés RIP requise déclarée",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier liaison aux interfaces RIP"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key chain' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Establish the key chain.\n\nhostname(config)#key chain {<em>rip_key-chain_name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Chaîne RIP concernée contient au moins une entrée key",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre chaîne utilisée"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Configure the key number.\n\nhostname(config-keychain)#key {<em>key-number</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "positive_expected": "Clés RIP concernées ont secret_configured=true",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Ne pas exposer mot de passe"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'key-string' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain is defined\n\nhostname#sh run | sec key chain",
+      "remediation_source": "Configure the key string.\n\nhostname(config-keychain-key)#key-string <<em>key-string</em>>",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "positive_expected": "Chaque interface RIP concernée référence une key-chain définie",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre chaîne et interface"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "audit_procedure_source": "Verify the appropriate key chain and mode are set on the appropriate interface(s)\n\nhostname#sh run int {<em>interface_name</em>}",
+      "remediation_source": "Configure the Interface with the RIPv2 key chain.\n\nhostname(config)#interface {<em>interface_name</em>}\nhostname(config-if)#ip rip authentication key-chain {<em>rip_key-\nchain_name</em>}",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "positive_expected": "Chaque interface RIP concernée a authentication mode MD5",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Vérifier méthode effective et négation"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "audit_procedure_source": "Verify the appropriate mode is set on the appropriate interface(s)\n\nhostname#sh run int <<em>interface</em>>",
+      "remediation_source": "Configure the RIPv2 authentication mode on the necessary interface(s)\n\nhostname(config)#interface <<em>interface_name</em>>\nhostname(config-if)#ip rip authentication mode md5",
+      "cis_type": "Automated"
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "positive_expected": "Chaque voisin BGP concerné possède une authentification par mot de passe configurée",
+      "contrary_expected": "FAIL si la configuration complète prouve la contradiction du critère positif",
+      "absent_complete_expected": "FAIL sauf exception d’applicabilité explicitement justifiée",
+      "partial_or_indeterminate_expected": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée",
+      "dependency_checks_6nlg": [
+        "Résoudre voisins/groupes de pairs et héritage; aucun secret brut"
+      ],
+      "semantic_review_required": true,
+      "implementation_status": "NOT_IMPLEMENTED",
+      "title": "Set 'neighbor password' (Automated)",
+      "audit_procedure_source": "Verify you see the appropriate neighbor password is defined:\n\nhostname#sh run | sec router bgp",
+      "remediation_source": "Configure BGP neighbor authentication where feasible.\n\nhostname(config)#router bgp <<em>bgp_as-number</em>>\n\nhostname(config-router)#neighbor <<em>bgp_neighbor-ip</em> | <em>peer-group-\nname</em>> password <<em>password</em>>",
+      "cis_type": "Automated"
+    }
+  ],
+  "manual_controls": [
+    {
+      "cis_id": "3.1.2",
+      "title": "Set 'no ip proxy-arp' (Manual)",
+      "status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "cis_id": "3.2.1",
+      "title": "Set 'ip access-list extended' to Forbid Private Source Addresses from External Networks (Manual)",
+      "status": "MANUAL_REVIEW_REQUIRED"
+    },
+    {
+      "cis_id": "3.2.2",
+      "title": "Set inbound 'ip access-group' on the External Interface (Manual)",
+      "status": "MANUAL_REVIEW_REQUIRED"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schema": "6nlg.cis90.semantic_ambiguity_corrections.v1",
+  "status": "REVIEWED_AGAINST_EXTRACTED_AUDIT_STILL_NOT_ENGINE",
+  "scope": "10 contrôles ambigus; ne pas modifier ni préjuger des verdicts du moteur",
+  "rules": {
+    "1.2.9": {
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "ir_paths": [
+        "system.management.lines[*].idle_timeout_seconds"
+      ],
+      "PASS_proposed": "Toutes VTY effectives: 1 <= idle_timeout_seconds <= 600",
+      "FAIL_proposed": "Au moins une VTY effective avec timeout=0 ou >600",
+      "UNKNOWN": "Valeur implicite 10 min non représentée ou plage VTY incomplète",
+      "required_evidence": [
+        "Configuration VTY effective",
+        "show line vty si valeur implicite"
+      ],
+      "dependencies": [
+        "Fusion des plages VTY, dernière redéfinition"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "La recommandation 1.2.10 a le même titre et la même procédure source; conserver deux identifiants séparés, ne pas compter deux preuves distinctes.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "1.2.10": {
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "ir_paths": [
+        "system.management.lines[*].idle_timeout_seconds"
+      ],
+      "PASS_proposed": "Valeur effective idle <=600 et >0 pour chaque VTY, confirmée y compris cas par défaut",
+      "FAIL_proposed": "Une VTY effective prouvée avec timeout=0 ou >600",
+      "UNKNOWN": "running-config omet exec-timeout 10 ou sortie show line vty manquante",
+      "required_evidence": [
+        "show line vty <numéro> | begin Timeout",
+        "étendue des VTY couvertes"
+      ],
+      "dependencies": [
+        "Même contrôle apparent que 1.2.9; conserver deux résultats traçables"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "Doublon textuel présent dans ce référentiel CIS extrait; validation indépendante de la correspondance à la version officielle nécessaire.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "1.5.1": {
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "PASS_proposed": "SNMP non utilisé ET agent opérationnel explicitement désactivé",
+      "FAIL_proposed": "SNMP déclaré inutilisé mais agent encore actif",
+      "UNKNOWN": "Usage SNMP ou état de show snmp community inconnu",
+      "required_evidence": [
+        "Politique métier SNMP utilisé/non utilisé",
+        "show snmp community: SNMP agent not enabled"
+      ],
+      "dependencies": [
+        "Ne pas confondre absence de communautés et désactivation globale"
+      ],
+      "NOT_APPLICABLE": "Conditionnel: si SNMP est effectivement utilisé, politique à documenter; ne jamais attribuer N/A automatiquement.",
+      "semantic_review": null,
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "1.5.2": {
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities[*].weak_default_kind"
+      ],
+      "PASS_proposed": "Aucune communauté effective classée 'private'",
+      "FAIL_proposed": "Au moins une communauté effective classée 'private'",
+      "UNKNOWN": "Identifiant masqué sans classification public/private, source partielle",
+      "required_evidence": [
+        "weak_default_kind renseigné à la normalisation depuis token redacted"
+      ],
+      "dependencies": [
+        "Traiter négation et réintroduction des communautés, ne jamais exposer la valeur brute"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": null,
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "1.5.3": {
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities[*].weak_default_kind"
+      ],
+      "PASS_proposed": "Aucune communauté effective classée 'public'",
+      "FAIL_proposed": "Au moins une communauté effective classée 'public'",
+      "UNKNOWN": "Identifiant masqué sans classification public/private, source partielle",
+      "required_evidence": [
+        "weak_default_kind renseigné à la normalisation depuis token redacted"
+      ],
+      "dependencies": [
+        "Ne pas réduire public et private à weak_default_name=True"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": null,
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "2.1.1.1.4": {
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "PASS_proposed": "Timeout SSH effectivement configuré conformément au seuil approuvé",
+      "FAIL_proposed": "Timeout démontré supérieur au seuil approuvé ou SSH sans réglage requis",
+      "UNKNOWN": "Valeur effective ou seuil normatif indisponible",
+      "required_evidence": [
+        "show ip ssh",
+        "Valeur exacte configurée",
+        "Seuil de politique retenu"
+      ],
+      "dependencies": [],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "La remédiation CIS montre 60 s comme EXEMPLE; l'extrait Audit ne fixe pas un maximum explicite. Ne pas codifier <=60 comme règle CIS sans revue.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "2.1.1.1.5": {
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "PASS_proposed": "Retries SSH effectifs conformes au seuil approuvé",
+      "FAIL_proposed": "Retries connus supérieurs au maximum approuvé",
+      "UNKNOWN": "Valeur effective ou seuil approuvé absent",
+      "required_evidence": [
+        "show ip ssh",
+        "Seuil max de politique retenu"
+      ],
+      "dependencies": [],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "La remédiation CIS montre 3 comme EXEMPLE; ne pas transformer 3 en seuil normatif sans confirmation.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "2.4.1": {
+      "title": "Create a single 'interface loopback' (Automated)",
+      "ir_paths": [
+        "interfaces[*].kind",
+        "interfaces[*].ipv4.addresses"
+      ],
+      "PASS_proposed": "Au moins une Loopback est déclarée et possède une adresse IPv4 effective",
+      "FAIL_proposed": "Aucune Loopback adressée dans configuration complète",
+      "UNKNOWN": "Loopback présente sans adresse observable ou show ip int brief absent",
+      "required_evidence": [
+        "show ip int brief | incl Loopback",
+        "adresse IPv4 sur interface loopback"
+      ],
+      "dependencies": [
+        "Valider lien interface/configuration/état opérationnel"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "Le titre dit 'single'; Audit vérifie une Loopback adressée, sans interdire explicitement plusieurs. Ne pas sanctionner plusieurs Loopbacks par défaut.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "3.1.3": {
+      "title": "Set 'no interface tunnel' (Automated)",
+      "ir_paths": [
+        "interfaces[*].kind",
+        "interfaces[*].name"
+      ],
+      "PASS_proposed": "Aucune interface Tunnel présente dans inventaire opérationnel complet",
+      "FAIL_proposed": "Au moins une interface Tunnel réellement définie",
+      "UNKNOWN": "Inventaire de configuration ou d interfaces incomplet",
+      "required_evidence": [
+        "show ip int brief | incl tunnel",
+        "inventaire interfaces exhaustif"
+      ],
+      "dependencies": [
+        "La détection syntaxique et la disparition par no interface tunnel doivent être réconciliées"
+      ],
+      "NOT_APPLICABLE": null,
+      "semantic_review": "Le seul running-config peut être insuffisant pour reproduire la commande Audit.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    },
+    "3.3.4.1": {
+      "title": "Set 'neighbor password' (Automated)",
+      "ir_paths": [
+        "routing.bgp[*].neighbors",
+        "routing.bgp[*].peer_groups",
+        "routing.bgp[*].address_families"
+      ],
+      "PASS_proposed": "Chaque voisin BGP effectivement applicable a un secret configuré directement ou hérité sans négation",
+      "FAIL_proposed": "Au moins un voisin applicable sans authentification, preuve complète",
+      "UNKNOWN": "Peer-group non résolu, héritage ambigu, voisin partiel ou secret non observable",
+      "required_evidence": [
+        "show run | sec router bgp",
+        "authentication.secret_configured",
+        "héritage group"
+      ],
+      "dependencies": [
+        "Résoudre neighbors, peer_groups, address_families et override explicite"
+      ],
+      "NOT_APPLICABLE": "Aucun voisin BGP applicable : ne déclarer N/A qu'avec preuve de non-usage BGP.",
+      "semantic_review": "La remédiation précise 'where feasible'; la faisabilité organisationnelle n'est pas déductible du seul IR.",
+      "scenarios": {
+        "secure": "PASS seulement si toutes les preuves requises sont présentes",
+        "vulnerable": "FAIL si contradiction démontrée dans un périmètre complet",
+        "absent_complete": "FAIL sauf inapplicabilité explicitement documentée",
+        "partial": "UNKNOWN; jamais inférer une valeur par défaut à partir de None"
+      }
+    }
+  },
+  "remaining_external_decisions": [
+    "Seuil SSH timeout",
+    "Maximum SSH retries",
+    "Politique SNMP utilisée",
+    "Source opérationnelle show line/show ip ssh/show snmp/show ip int brief",
+    "Qualification de faisabilité BGP"
+  ]
+}

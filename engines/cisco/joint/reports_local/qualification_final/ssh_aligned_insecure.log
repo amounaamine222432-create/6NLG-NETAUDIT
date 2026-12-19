@@ -1,0 +1,35 @@
+{
+  "schema_version": "netaudit-joint/1",
+  "catalog_count": 200,
+  "counts": {
+    "UNKNOWN": 196,
+    "MANUAL": 3,
+    "FAIL": 1
+  },
+  "cis_targets_expected": 1,
+  "cis_targets_executed": 1,
+  "limitations": [
+    "No global compliance percentage: heterogeneous scopes and unknown enumeration.",
+    "CIS strict verdict is authoritative for the joint rollup; conditional verdict retained separately.",
+    "NDTS native scope verdicts retained; temporal instance PASS does not imply global PASS.",
+    "Manual controls not evaluated."
+  ],
+  "execution_status": "LOCAL_IR_SMOKE_ONLY",
+  "origin": "SYNTHETIC_FIXTURE",
+  "case": "ssh_aligned_insecure",
+  "as_of": "2026-12-15T10:05:00+01:00",
+  "failures": [],
+  "shared_capture_execution": false,
+  "capture_count": 3,
+  "input_contract_sha256": "ba8c0e8d15ece3c685d2a37d1d9d140be381521bed4feeffda5fac06c102eee6",
+  "input_policy_sha256": "5a24bdf10ac4f8854252e788cbd634e1ef0d98315b786fb7d46c91d778f7c22c",
+  "cis_execution_index": [
+    {
+      "target": [
+        "SMOKE",
+        "SYNTHETIC_IR"
+      ],
+      "sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b"
+    }
+  ]
+}

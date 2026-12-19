@@ -1,0 +1,201 @@
+﻿id,engine,title,verdict,observations,manual
+CIS-1.1.1,CIS90,Enable 'aaa new-model' (Automated),UNKNOWN,0,False
+CIS-1.1.2,CIS90,Enable 'aaa authentication login' (Automated),UNKNOWN,0,False
+CIS-1.1.3,CIS90,Enable 'aaa authentication enable default' (Automated),UNKNOWN,0,False
+CIS-1.1.4,CIS90,Set 'login authentication for 'line con 0' (Automated),UNKNOWN,0,False
+CIS-1.1.5,CIS90,Set 'login authentication for 'line tty' (Automated),UNKNOWN,0,False
+CIS-1.1.6,CIS90,Set 'login authentication for 'line vty' (Automated),UNKNOWN,0,False
+CIS-1.1.7,CIS90,Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated),UNKNOWN,0,False
+CIS-1.1.8,CIS90,Set 'aaa accounting connection' (Automated),UNKNOWN,0,False
+CIS-1.1.9,CIS90,Set 'aaa accounting exec' (Automated),UNKNOWN,0,False
+CIS-1.1.10,CIS90,Set 'aaa accounting network' (Automated),UNKNOWN,0,False
+CIS-1.1.11,CIS90,Set 'aaa accounting system' (Automated),UNKNOWN,0,False
+CIS-1.2.1,CIS90,Set 'privilege 1' for local users (Automated),UNKNOWN,0,False
+CIS-1.2.2,CIS90,Set 'transport input ssh' for 'line vty' connections (Automated),UNKNOWN,0,False
+CIS-1.2.3,CIS90,Set 'no exec' for 'line aux 0' (Automated),UNKNOWN,0,False
+CIS-1.2.4,CIS90,Create 'access-list' for use with 'line vty' (Automated),UNKNOWN,0,False
+CIS-1.2.5,CIS90,Set 'access-class' for 'line vty' (Automated),UNKNOWN,0,False
+CIS-1.2.6,CIS90,Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated),UNKNOWN,0,False
+CIS-1.2.7,CIS90,Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated),UNKNOWN,0,False
+CIS-1.2.8,CIS90,Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated),UNKNOWN,0,False
+CIS-1.2.9,CIS90,Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ,UNKNOWN,0,False
+CIS-1.2.10,CIS90,Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ,UNKNOWN,0,False
+CIS-1.2.11,CIS90,Set 'transport input none' for 'line aux 0' (Automated),UNKNOWN,0,False
+CIS-1.3.1,CIS90,Set the 'banner-text' for 'banner exec' (Automated),UNKNOWN,0,False
+CIS-1.3.2,CIS90,Set the 'banner-text' for 'banner login' (Automated),UNKNOWN,0,False
+CIS-1.3.3,CIS90,Set the 'banner-text' for 'banner motd' (Automated),UNKNOWN,0,False
+CIS-1.4.1,CIS90,Set 'password' for 'enable secret' (Automated),UNKNOWN,0,False
+CIS-1.4.2,CIS90,Enable 'service password-encryption' (Automated),UNKNOWN,0,False
+CIS-1.4.3,CIS90,Set 'username secret' for all local users (Automated),UNKNOWN,0,False
+CIS-1.5.1,CIS90,Set 'no snmp-server' to disable SNMP when unused (Automated),UNKNOWN,0,False
+CIS-1.5.2,CIS90,Unset 'private' for 'snmp-server community' (Automated),UNKNOWN,0,False
+CIS-1.5.3,CIS90,Unset 'public' for 'snmp-server community' (Automated),UNKNOWN,0,False
+CIS-1.5.4,CIS90,Do not set 'RW' for any 'snmp-server community' (Automated),UNKNOWN,0,False
+CIS-1.5.5,CIS90,Set the ACL for each 'snmp-server community' (Automated),UNKNOWN,0,False
+CIS-1.5.6,CIS90,Create an 'access-list' for use with SNMP (Automated),UNKNOWN,0,False
+CIS-1.5.7,CIS90,Set 'snmp-server host' when using SNMP (Automated),UNKNOWN,0,False
+CIS-1.5.8,CIS90,Set 'snmp-server enable traps snmp' (Automated),UNKNOWN,0,False
+CIS-1.5.9,CIS90,Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated),UNKNOWN,0,False
+CIS-1.5.10,CIS90,Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated),UNKNOWN,0,False
+CIS-2.1.1.1.1,CIS90,Set the 'hostname' (Automated),UNKNOWN,0,False
+CIS-2.1.1.1.2,CIS90,Set the 'ip domain-name' (Automated),UNKNOWN,0,False
+CIS-2.1.1.1.3,CIS90,Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated),UNKNOWN,0,False
+CIS-2.1.1.1.4,CIS90,Set 'seconds' for 'ip ssh timeout' (Automated),UNKNOWN,0,False
+CIS-2.1.1.1.5,CIS90,Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98,UNKNOWN,0,False
+CIS-2.1.1.2,CIS90,Set version 2 for 'ip ssh version' (Automated),UNKNOWN,0,False
+CIS-2.1.2,CIS90,Set 'no cdp run' (Automated),UNKNOWN,0,False
+CIS-2.1.3,CIS90,Set 'no ip bootp server' (Automated),UNKNOWN,0,False
+CIS-2.1.4,CIS90,Set 'no service dhcp' (Automated),UNKNOWN,0,False
+CIS-2.1.5,CIS90,Set 'no ip identd' (Automated),UNKNOWN,0,False
+CIS-2.1.6,CIS90,Set 'service tcp-keepalives-in' (Automated),UNKNOWN,0,False
+CIS-2.1.7,CIS90,Set 'service tcp-keepalives-out' (Automated),UNKNOWN,0,False
+CIS-2.1.8,CIS90,Set 'no service pad' (Automated),UNKNOWN,0,False
+CIS-2.2.1,CIS90,Set 'logging on' (Automated),UNKNOWN,0,False
+CIS-2.2.2,CIS90,Set 'buffer size' for 'logging buffered' (Automated),UNKNOWN,0,False
+CIS-2.2.3,CIS90,Set 'logging console critical' (Automated),UNKNOWN,0,False
+CIS-2.2.4,CIS90,Set IP address for 'logging host' (Automated),UNKNOWN,0,False
+CIS-2.2.5,CIS90,Set 'logging trap informational' (Automated),UNKNOWN,0,False
+CIS-2.2.6,CIS90,Set 'service timestamps debug datetime' (Automated),UNKNOWN,0,False
+CIS-2.2.7,CIS90,Set 'logging source interface' (Automated),UNKNOWN,0,False
+CIS-2.3.1.1,CIS90,Set 'ntp authenticate' (Automated),UNKNOWN,0,False
+CIS-2.3.1.2,CIS90,Set 'ntp authentication-key' (Automated),UNKNOWN,0,False
+CIS-2.3.1.3,CIS90,Set the 'ntp trusted-key' (Automated),UNKNOWN,0,False
+CIS-2.3.1.4,CIS90,Set 'key' for each 'ntp server' (Automated),UNKNOWN,0,False
+CIS-2.3.2,CIS90,Set 'ip address' for 'ntp server' (Automated),UNKNOWN,0,False
+CIS-2.4.1,CIS90,Create a single 'interface loopback' (Automated),UNKNOWN,0,False
+CIS-2.4.2,CIS90,Set AAA 'source-interface' (Automated),UNKNOWN,0,False
+CIS-2.4.3,CIS90,Set 'ntp source' to Loopback Interface (Automated),UNKNOWN,0,False
+CIS-2.4.4,CIS90,Set 'ip tftp source-interface' to the Loopback Interface (Automated),UNKNOWN,0,False
+CIS-3.1.1,CIS90,Set 'no ip source-route' (Automated),UNKNOWN,0,False
+CIS-3.1.3,CIS90,Set 'no interface tunnel' (Automated),UNKNOWN,0,False
+CIS-3.1.4,CIS90,Set 'ip verify unicast source reachable-via' (Automated),UNKNOWN,0,False
+CIS-3.3.1.1,CIS90,Set 'key chain' (Automated),UNKNOWN,0,False
+CIS-3.3.1.2,CIS90,Set 'key' (Automated),UNKNOWN,0,False
+CIS-3.3.1.3,CIS90,Set 'key-string' (Automated),UNKNOWN,0,False
+CIS-3.3.1.4,CIS90,Set 'address-family ipv4 autonomous-system' (Automated),UNKNOWN,0,False
+CIS-3.3.1.5,CIS90,Set 'af-interface default' (Automated),UNKNOWN,0,False
+CIS-3.3.1.6,CIS90,Set 'authentication key-chain' (Automated),UNKNOWN,0,False
+CIS-3.3.1.7,CIS90,Set 'authentication mode md5' (Automated),UNKNOWN,0,False
+CIS-3.3.1.8,CIS90,Set 'ip authentication key-chain eigrp' (Automated),UNKNOWN,0,False
+CIS-3.3.1.9,CIS90,Set 'ip authentication mode eigrp' (Automated),UNKNOWN,0,False
+CIS-3.3.2.1,CIS90,Set 'authentication message-digest' for OSPF area (Automated),UNKNOWN,0,False
+CIS-3.3.2.2,CIS90,Set 'ip ospf message-digest-key md5' (Automated),UNKNOWN,0,False
+CIS-3.3.3.1,CIS90,Set 'key chain' (Automated),UNKNOWN,0,False
+CIS-3.3.3.2,CIS90,Set 'key' (Automated),UNKNOWN,0,False
+CIS-3.3.3.3,CIS90,Set 'key-string' (Automated),UNKNOWN,0,False
+CIS-3.3.3.4,CIS90,Set 'ip rip authentication key-chain' (Automated),UNKNOWN,0,False
+CIS-3.3.3.5,CIS90,Set 'ip rip authentication mode' to 'md5' (Automated),UNKNOWN,0,False
+CIS-3.3.4.1,CIS90,Set 'neighbor password' (Automated),UNKNOWN,0,False
+CIS-3.1.2,CIS90,,MANUAL,0,True
+CIS-3.2.1,CIS90,,MANUAL,0,True
+CIS-3.2.2,CIS90,,MANUAL,0,True
+NDTS-1.1,NDTS110,Identité unique,UNKNOWN,1,False
+NDTS-1.2,NDTS110,Exhaustivité inventaire,UNKNOWN,1,False
+NDTS-1.3,NDTS110,Réciprocité liens,UNKNOWN,1,False
+NDTS-1.4,NDTS110,Liaisons attendues,UNKNOWN,1,False
+NDTS-1.5,NDTS110,Frontières,UNKNOWN,1,False
+NDTS-1.6,NDTS110,Rôles,UNKNOWN,1,False
+NDTS-1.7,NDTS110,Équipements autorisés,UNKNOWN,1,False
+NDTS-1.8,NDTS110,Interconnexions interdites,UNKNOWN,1,False
+NDTS-1.9,NDTS110,Affectation zones,UNKNOWN,1,False
+NDTS-1.10,NDTS110,Architecture approuvée,UNKNOWN,1,False
+NDTS-2.1,NDTS110,Unicité IP,UNKNOWN,1,False
+NDTS-2.2,NDTS110,Sous-réseaux compatibles,UNKNOWN,1,False
+NDTS-2.3,NDTS110,Masques,UNKNOWN,1,False
+NDTS-2.4,NDTS110,Chevauchements,UNKNOWN,1,False
+NDTS-2.5,NDTS110,Disponibilité interface,UNKNOWN,1,False
+NDTS-2.6,NDTS110,État admin/oper,UNKNOWN,1,False
+NDTS-2.7,NDTS110,Interfaces inutilisées,UNKNOWN,1,False
+NDTS-2.8,NDTS110,VLAN encapsulation,UNKNOWN,1,False
+NDTS-2.9,NDTS110,Loopback,UNKNOWN,1,False
+NDTS-2.10,NDTS110,Anti-spoofing global,UNKNOWN,1,False
+NDTS-3.1,NDTS110,Route requise,UNKNOWN,1,False
+NDTS-3.2,NDTS110,Next-hop,UNKNOWN,1,False
+NDTS-3.3,NDTS110,Route défaut,UNKNOWN,1,False
+NDTS-3.4,NDTS110,Boucles,UNKNOWN,1,False
+NDTS-3.5,NDTS110,Black holes,UNKNOWN,1,False
+NDTS-3.6,NDTS110,Routes interdites,UNKNOWN,1,False
+NDTS-3.7,NDTS110,Adjacence OSPF,UNKNOWN,1,False
+NDTS-3.8,NDTS110,Réciprocité OSPF,UNKNOWN,1,False
+NDTS-3.9,NDTS110,Zones OSPF,UNKNOWN,1,False
+NDTS-3.10,NDTS110,Authentification routage,UNKNOWN,1,False
+NDTS-3.11,NDTS110,Session BGP,UNKNOWN,1,False
+NDTS-3.12,NDTS110,AS BGP,UNKNOWN,1,False
+NDTS-3.13,NDTS110,Annonces de routage,UNKNOWN,1,False
+NDTS-3.14,NDTS110,Redistribution,UNKNOWN,1,False
+NDTS-3.15,NDTS110,Chemins imposés,UNKNOWN,1,False
+NDTS-4.1,NDTS110,Filtrage frontière,UNKNOWN,1,False
+NDTS-4.2,NDTS110,Références ACL,UNKNOWN,1,False
+NDTS-4.3,NDTS110,Direction ACL,UNKNOWN,1,False
+NDTS-4.4,NDTS110,Autorisation excessive,UNKNOWN,1,False
+NDTS-4.5,NDTS110,Règles masquées,UNKNOWN,1,False
+NDTS-4.6,NDTS110,Redondance ACL,UNKNOWN,1,False
+NDTS-4.7,NDTS110,Ordre ACE,UNKNOWN,1,False
+NDTS-4.8,NDTS110,Action résiduelle,UNKNOWN,1,False
+NDTS-4.9,NDTS110,Filtrage administration,UNKNOWN,1,False
+NDTS-4.10,NDTS110,Anti-spoofing ACL,UNKNOWN,1,False
+NDTS-4.11,NDTS110,Flux requis et ACL,UNKNOWN,1,False
+NDTS-4.12,NDTS110,Flux interdit et ACL,UNKNOWN,1,False
+NDTS-4.13,NDTS110,Aller-retour,UNKNOWN,1,False
+NDTS-4.14,NDTS110,Logging ACL,UNKNOWN,1,False
+NDTS-4.15,NDTS110,Filtrage distribué,UNKNOWN,1,False
+NDTS-5.1,NDTS110,Rôles NAT,UNKNOWN,1,False
+NDTS-5.2,NDTS110,Références NAT,UNKNOWN,1,False
+NDTS-5.3,NDTS110,Collisions NAT,UNKNOWN,1,False
+NDTS-5.4,NDTS110,Pools NAT,UNKNOWN,1,False
+NDTS-5.5,NDTS110,Sélection NAT,UNKNOWN,1,False
+NDTS-5.6,NDTS110,Translation requise,UNKNOWN,1,False
+NDTS-5.7,NDTS110,Exposition NAT,UNKNOWN,1,False
+NDTS-5.8,NDTS110,Serveurs internes,UNKNOWN,1,False
+NDTS-5.9,NDTS110,Ordre NAT ACL,UNKNOWN,1,False
+NDTS-5.10,NDTS110,Routage post NAT,UNKNOWN,1,False
+NDTS-5.11,NDTS110,NAT VPN,UNKNOWN,1,False
+NDTS-5.12,NDTS110,Ressources NAT,UNKNOWN,1,False
+NDTS-6.1,NDTS110,Identification zones,UNKNOWN,1,False
+NDTS-6.2,NDTS110,Isolation LAN Internet,UNKNOWN,1,False
+NDTS-6.3,NDTS110,Isolation DMZ LAN,UNKNOWN,1,False
+NDTS-6.4,NDTS110,Isolation gestion,UNKNOWN,1,False
+NDTS-6.5,NDTS110,Isolation utilisateurs,UNKNOWN,1,False
+NDTS-6.6,NDTS110,Actifs sensibles,UNKNOWN,1,False
+NDTS-6.7,NDTS110,Isolation sites,UNKNOWN,1,False
+NDTS-6.8,NDTS110,Isolation VRF,UNKNOWN,1,False
+NDTS-6.9,NDTS110,Matrice inter-zones,UNKNOWN,1,False
+NDTS-6.10,NDTS110,Contournement,UNKNOWN,1,False
+NDTS-7.1,NDTS110,Tunnel disponible,UNKNOWN,1,False
+NDTS-7.2,NDTS110,Pairs VPN,UNKNOWN,1,False
+NDTS-7.3,NDTS110,Négociation IKE,UNKNOWN,1,False
+NDTS-7.4,NDTS110,Algorithmes VPN,UNKNOWN,1,False
+NDTS-7.5,NDTS110,Authentification VPN,UNKNOWN,1,False
+NDTS-7.6,NDTS110,SA IPsec,UNKNOWN,1,False
+NDTS-7.7,NDTS110,Sélecteurs VPN,UNKNOWN,1,False
+NDTS-7.8,NDTS110,Exemption NAT,UNKNOWN,1,False
+NDTS-7.9,NDTS110,Absence chemin clair,UNKNOWN,1,False
+NDTS-7.10,NDTS110,Isolation VPN,UNKNOWN,1,False
+NDTS-8.1,NDTS110,SSH opérationnel,UNKNOWN,1,False
+NDTS-8.2,NDTS110,Clé RSA effective,UNKNOWN,1,False
+NDTS-8.3,NDTS110,Exposition administration,UNKNOWN,1,False
+NDTS-8.4,NDTS110,AAA distant,UNKNOWN,1,False
+NDTS-8.5,NDTS110,Fallback AAA,UNKNOWN,1,False
+NDTS-8.6,NDTS110,SNMPv3,UNKNOWN,1,False
+NDTS-8.7,NDTS110,NTP,UNKNOWN,1,False
+NDTS-8.8,NDTS110,Syslog accessible,UNKNOWN,1,False
+NDTS-8.9,NDTS110,Livraison journaux,UNKNOWN,1,False
+NDTS-8.10,NDTS110,Services interdits,UNKNOWN,1,False
+NDTS-9.1,NDTS110,Liaisons de secours,UNKNOWN,1,False
+NDTS-9.2,NDTS110,Chemins indépendants,UNKNOWN,1,False
+NDTS-9.3,NDTS110,SPOF,UNKNOWN,1,False
+NDTS-9.4,NDTS110,Cohérence FHRP,UNKNOWN,1,False
+NDTS-9.5,NDTS110,Passerelle secours,UNKNOWN,1,False
+NDTS-9.6,NDTS110,Connectivité après panne,UNKNOWN,1,False
+NDTS-9.7,NDTS110,Filtrage après panne,UNKNOWN,1,False
+NDTS-9.8,NDTS110,Services redondants,UNKNOWN,1,False
+NDTS-10.1,NDTS110,Autorisation config,UNKNOWN,0,False
+NDTS-10.2,NDTS110,Transitions opérationnelles,UNKNOWN,0,False
+NDTS-10.3,NDTS110,Changements ACL,UNKNOWN,0,False
+NDTS-10.4,NDTS110,Changements NAT,UNKNOWN,0,False
+NDTS-10.5,NDTS110,Changements routage,UNKNOWN,0,False
+NDTS-10.6,NDTS110,Changements topologie,UNKNOWN,0,False
+NDTS-10.7,NDTS110,Dégradation sécurité,UNKNOWN,0,False
+NDTS-10.8,NDTS110,Maintien flux critiques,UNKNOWN,0,False
+NDTS-10.9,NDTS110,Rollback,UNKNOWN,0,False
+NDTS-10.10,NDTS110,Traçabilité,UNKNOWN,0,False

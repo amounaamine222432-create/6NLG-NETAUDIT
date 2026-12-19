@@ -1,0 +1,2438 @@
+===== REPERTOIRE PRINCIPAL =====
+/home/ouni/projet-6nlg/6NLG_FINAL
+total 208K
+drwxr-xr-x  10 ouni ouni 4.0K Dec 19 22:40 .
+drwxr-xr-x 127 ouni ouni  12K Dec 19 22:38 ..
+-rw-r--r--   1 ouni ouni   34 Dec 19 19:28 .gitignore
+drwxr-xr-x   5 ouni ouni 4.0K Dec 19 20:29 .venv
+-rw-r--r--   1 ouni ouni 135K Dec 19 22:40 6NLG_STRUCTURE_FINALE.txt
+-rw-r--r--   1 ouni ouni 1.6K Dec 19 19:28 README.md
+drwxr-xr-x   8 ouni ouni 4.0K Dec 19 22:11 configs_test
+drwxr-xr-x   2 ouni ouni 4.0K Dec 19 22:38 docs
+drwxr-xr-x   6 ouni ouni 4.0K Dec 19 22:25 engines
+-rw-r--r--   1 ouni ouni 7.5K Dec 19 21:56 main.py
+drwx------   7 ouni ouni 4.0K Dec 19 22:31 outputs
+-rw-r--r--   1 ouni ouni  435 Dec 19 22:36 requirements-lock.txt
+-rw-r--r--   1 ouni ouni  100 Dec 19 19:26 requirements.txt
+drwxr-xr-x   6 ouni ouni 4.0K Dec 19 20:29 topology
+drwxr-xr-x   6 ouni ouni 4.0K Dec 19 22:13 topology_replay_v1
+drwxr-xr-x  20 ouni ouni 4.0K Dec 19 22:13 web
+
+===== ARBORESCENCE DES REPERTOIRES =====
+.
+├── configs_test
+│   ├── cisco
+│   ├── complementarite_web
+│   │   ├── fortios
+│   │   └── juniper
+│   ├── fortios
+│   ├── juniper
+│   ├── nginx
+│   │   ├── NG-C01
+│   │   ├── NG-C02
+│   │   ├── NG-C03
+│   │   ├── NG-C04
+│   │   └── NG-C05
+│   └── squid
+│       ├── SQ-C01
+│       ├── SQ-C02
+│       ├── SQ-C03
+│       ├── SQ-C04
+│       └── SQ-C05
+├── docs
+├── engines
+│   ├── cisco
+│   │   ├── cli
+│   │   │   ├── bundles
+│   │   │   │   └── cases
+│   │   │   └── reports
+│   │   └── joint
+│   │       ├── engines
+│   │       ├── examples
+│   │       │   └── cases
+│   │       ├── reports_local
+│   │       │   ├── gate_reference_test
+│   │       │   ├── ndts_reexecution
+│   │       │   ├── qualification_final
+│   │       │   └── smoke
+│   │       └── tests
+│   ├── cisco_final
+│   │   ├── engine
+│   │   │   ├── admin_review
+│   │   │   ├── audit_engine
+│   │   │   ├── benchmarks
+│   │   │   │   └── rules
+│   │   │   ├── campagne_fusion_70_v2
+│   │   │   ├── campaign_transitions
+│   │   │   ├── cis90_etape1_referentiel
+│   │   │   ├── cisco_defaults
+│   │   │   ├── config_merger
+│   │   │   ├── dependencies
+│   │   │   ├── netaudit_unified_v5
+│   │   │   │   ├── static
+│   │   │   │   └── templates
+│   │   │   ├── normalizer
+│   │   │   │   ├── common
+│   │   │   │   └── domains
+│   │   │   ├── parser
+│   │   │   ├── parsers
+│   │   │   │   └── import_independent
+│   │   │   ├── phase1_decisions
+│   │   │   ├── phase1_reference
+│   │   │   ├── phase1_source_review
+│   │   │   ├── phase5_validation
+│   │   │   ├── schemas
+│   │   │   ├── templates
+│   │   │   │   ├── cisco_ios
+│   │   │   │   └── upstream
+│   │   │   ├── tests_cisco_defaults
+│   │   │   ├── tests_integration
+│   │   │   ├── validation_cis90
+│   │   │   │   ├── consolidation_finale
+│   │   │   │   └── revue_normative
+│   │   │   └── webapp_cis90_v2
+│   │   │       ├── static
+│   │   │       └── templates
+│   │   ├── fixture
+│   │   ├── fixture02
+│   │   ├── results
+│   │   └── results02
+│   ├── multi
+│   │   ├── cis_sources
+│   │   │   ├── catalogues
+│   │   │   │   ├── fortigate
+│   │   │   │   └── juniper-junos
+│   │   │   └── licenses
+│   │   ├── evidence_mv06d
+│   │   │   ├── fortigate-compliant
+│   │   │   │   ├── empty
+│   │   │   │   ├── na
+│   │   │   │   ├── negative
+│   │   │   │   ├── partial
+│   │   │   │   └── positive
+│   │   │   └── juniper-junos-compliant
+│   │   │       ├── empty
+│   │   │       ├── na
+│   │   │       ├── negative
+│   │   │       ├── partial
+│   │   │       └── positive
+│   │   ├── licenses
+│   │   ├── reference
+│   │   ├── results
+│   │   ├── results_final
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_final2
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_final3
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_local
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv04
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   ├── juniper-junos-noncompliant
+│   │   │   └── reference_wsl
+│   │   │       ├── fortigate-compliant
+│   │   │       ├── fortigate-noncompliant
+│   │   │       ├── juniper-junos-compliant
+│   │   │       └── juniper-junos-noncompliant
+│   │   ├── results_mv05ab
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv05cd
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv06a
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv06b
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv06c
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv06d
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_mv07
+│   │   ├── results_plus
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── results_pp
+│   │   │   ├── fortigate-compliant
+│   │   │   ├── fortigate-noncompliant
+│   │   │   ├── juniper-junos-compliant
+│   │   │   └── juniper-junos-noncompliant
+│   │   ├── samples
+│   │   │   ├── fortigate
+│   │   │   └── juniper-junos
+│   │   ├── samples_mv06a
+│   │   ├── samples_mv06b
+│   │   ├── samples_mv06c
+│   │   └── templates
+│   └── native_archives
+├── topology
+│   ├── bundles
+│   │   └── cases
+│   │       └── enriched
+│   │           └── inputs
+│   ├── inputs
+│   ├── reference
+│   │   ├── R1
+│   │   ├── R2
+│   │   └── R3
+│   └── supplement
+│       ├── R1
+│       ├── R2
+│       └── R3
+├── topology_replay_v1
+│   ├── bundles
+│   │   └── cases
+│   │       └── enriched
+│   │           └── inputs
+│   ├── inputs
+│   ├── reference
+│   │   ├── R1
+│   │   ├── R2
+│   │   └── R3
+│   └── supplement
+│       ├── R1
+│       ├── R2
+│       └── R3
+└── web
+    ├── admin_review
+    ├── audit_engine
+    ├── benchmark_terminal_10
+    │   └── configs
+    │       ├── NG-N01
+    │       ├── NG-N02
+    │       ├── NG-N03
+    │       ├── NG-N04
+    │       ├── NG-N05
+    │       ├── SQ-N01
+    │       ├── SQ-N02
+    │       ├── SQ-N03
+    │       ├── SQ-N04
+    │       └── SQ-N05
+    ├── benchmarks
+    │   └── rules
+    │       └── cisco_ios
+    ├── cis90_etape1_referentiel
+    ├── cisco_defaults
+    ├── config_merger
+    ├── dependencies
+    ├── netaudit_proxy
+    ├── normalizer
+    │   ├── common
+    │   └── domains
+    │       └── routing
+    ├── parser
+    ├── parsers
+    │   └── import_independent
+    ├── proxy_engine
+    │   ├── benchmark_complex_10
+    │   │   ├── NG-C01
+    │   │   ├── NG-C02
+    │   │   ├── NG-C03
+    │   │   ├── NG-C04
+    │   │   ├── NG-C05
+    │   │   ├── SQ-C01
+    │   │   ├── SQ-C02
+    │   │   ├── SQ-C03
+    │   │   ├── SQ-C04
+    │   │   └── SQ-C05
+    │   ├── proxy_audit_validation
+    │   └── proxy_crypto_patch
+    ├── schemas
+    ├── templates
+    │   ├── cisco_ios
+    │   │   ├── advanced
+    │   │   ├── interfaces
+    │   │   ├── routing
+    │   │   └── services
+    │   └── upstream
+    ├── tests
+    ├── validation_integration
+    └── webapp_cis90_v2
+        ├── static
+        │   ├── css
+        │   └── js
+        └── templates
+
+263 directories
+
+===== TAILLE DES REPERTOIRES =====
+42M	.
+34M	./engines
+11M	./engines/multi
+11M	./engines/cisco/joint
+11M	./engines/cisco
+6.4M	./engines/cisco_final
+5.7M	./engines/native_archives
+5.3M	./engines/cisco_final/engine
+3.4M	./web
+1.9M	./topology_replay_v1
+1.9M	./topology
+1.4M	./topology_replay_v1/reference
+1.4M	./topology/reference
+1.4M	./engines/multi/cis_sources
+1.2M	./engines/multi/results_mv06c
+1000K	./engines/multi/results_mv06b
+812K	./engines/multi/results_mv05cd
+736K	./engines/multi/results_mv06a
+728K	./web/proxy_engine
+680K	./engines/multi/reference
+552K	./engines/multi/results_mv04
+520K	./engines/multi/results_mv05ab
+488K	./engines/cisco/cli
+480K	./docs
+432K	./engines/multi/results_final3
+428K	./engines/multi/results_final
+424K	./engines/multi/results_final2
+416K	./engines/multi/results_pp
+416K	./engines/multi/results_plus
+412K	./engines/cisco_final/fixture
+392K	./web/cisco_defaults
+388K	./web/proxy_engine/proxy_audit_validation
+344K	./web/schemas
+344K	./engines/multi/results_mv06d
+340K	./web/webapp_cis90_v2
+272K	./web/normalizer
+264K	./web/templates
+260K	./engines/cisco_final/results02
+260K	./engines/cisco_final/results
+244K	./topology_replay_v1/bundles
+244K	./topology/bundles
+240K	./topology_replay_v1/bundles/cases
+240K	./topology/bundles/cases
+228K	./configs_test
+224K	./engines/multi/__pycache__
+208K	./web/templates/cisco_ios
+200K	./web/normalizer/domains
+184K	./web/audit_engine
+144K	./topology_replay_v1/reference/R3
+144K	./topology_replay_v1/reference/R2
+144K	./topology_replay_v1/reference/R1
+144K	./topology/reference/R3
+144K	./topology/reference/R2
+144K	./topology/reference/R1
+144K	./engines/multi/results_mv07
+140K	./web/benchmark_terminal_10
+132K	./web/proxy_engine/benchmark_complex_10
+132K	./web/parsers
+132K	./engines/multi/evidence_mv06d
+124K	./web/webapp_cis90_v2/static
+116K	./web/cis90_etape1_referentiel
+104K	./web/dependencies
+104K	./web/benchmark_terminal_10/configs
+96K	./engines/multi/results
+84K	./web/parser
+80K	./web/webapp_cis90_v2/templates
+80K	./web/admin_review
+80K	./engines/multi/results_local
+80K	./engines/cisco_final/fixture02
+72K	./web/proxy_engine/__pycache__
+68K	./web/proxy_engine/proxy_crypto_patch
+64K	./configs_test/nginx
+60K	./configs_test/complementarite_web
+48K	./web/benchmarks
+48K	./configs_test/squid
+44K	./web/netaudit_proxy
+44K	./web/benchmarks/rules
+44K	./engines/multi/templates
+40K	./web/tests
+40K	./web/normalizer/common
+32K	./engines/multi/samples
+32K	./engines/multi/licenses
+28K	./web/config_merger
+28K	./topology_replay_v1/supplement
+28K	./topology/supplement
+28K	./engines/multi/samples_mv06c
+28K	./configs_test/complementarite_web/juniper
+28K	./configs_test/complementarite_web/fortios
+24K	./web/templates/upstream
+20K	./topology_replay_v1/inputs
+20K	./topology/inputs
+16K	./web/validation_integration
+16K	./engines/multi/samples_mv06b
+16K	./engines/multi/samples_mv06a
+16K	./configs_test/juniper
+16K	./configs_test/fortios
+16K	./configs_test/cisco
+12K	./configs_test/squid/SQ-C01
+12K	./configs_test/nginx/NG-C05
+12K	./configs_test/nginx/NG-C04
+12K	./configs_test/nginx/NG-C03
+12K	./configs_test/nginx/NG-C02
+12K	./configs_test/nginx/NG-C01
+8.0K	./web/parsers/import_independent
+8.0K	./topology_replay_v1/supplement/R3
+8.0K	./topology_replay_v1/supplement/R2
+8.0K	./topology_replay_v1/supplement/R1
+8.0K	./topology/supplement/R3
+8.0K	./topology/supplement/R2
+8.0K	./topology/supplement/R1
+8.0K	./configs_test/squid/SQ-C05
+8.0K	./configs_test/squid/SQ-C04
+8.0K	./configs_test/squid/SQ-C03
+8.0K	./configs_test/squid/SQ-C02
+
+===== LISTE COMPLETE DES FICHIERS =====
+./.gitignore
+./6NLG_STRUCTURE_FINALE.txt
+./README.md
+./configs_test/README.txt
+./configs_test/cisco/R1.cfg
+./configs_test/cisco/R2.cfg
+./configs_test/cisco/R3.cfg
+./configs_test/complementarite_web/fortios/configuration.txt
+./configs_test/complementarite_web/fortios/device_id.txt
+./configs_test/complementarite_web/fortios/negative.zip
+./configs_test/complementarite_web/fortios/partial.zip
+./configs_test/complementarite_web/fortios/positive.zip
+./configs_test/complementarite_web/juniper/configuration.txt
+./configs_test/complementarite_web/juniper/device_id.txt
+./configs_test/complementarite_web/juniper/negative.zip
+./configs_test/complementarite_web/juniper/partial.zip
+./configs_test/complementarite_web/juniper/positive.zip
+./configs_test/fortios/fortigate-compliant.txt
+./configs_test/fortios/fortigate-noncompliant.txt
+./configs_test/juniper/juniper-junos-compliant.txt
+./configs_test/juniper/juniper-junos-noncompliant.txt
+./configs_test/nginx/NG-C01/nginx.conf
+./configs_test/nginx/NG-C01/sites.conf
+./configs_test/nginx/NG-C02/nginx.conf
+./configs_test/nginx/NG-C02/sites.conf
+./configs_test/nginx/NG-C03/nginx.conf
+./configs_test/nginx/NG-C03/sites.conf
+./configs_test/nginx/NG-C04/nginx.conf
+./configs_test/nginx/NG-C04/sites.conf
+./configs_test/nginx/NG-C05/nginx.conf
+./configs_test/nginx/NG-C05/sites.conf
+./configs_test/squid/SQ-C01/access.conf
+./configs_test/squid/SQ-C01/squid.conf
+./configs_test/squid/SQ-C02/squid.conf
+./configs_test/squid/SQ-C03/squid.conf
+./configs_test/squid/SQ-C04/squid.conf
+./configs_test/squid/SQ-C05/squid.conf
+./docs/DEMARRAGE_RAPIDE.md
+./docs/EXCLUS.txt
+./docs/VALIDATION.txt
+./docs/VALIDATION_FINALE.md
+./engines/README_MV08.md
+./engines/SHA256SUMS_MV08
+./engines/cisco/cli/README.md
+./engines/cisco/cli/SHA256SUMS
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture0.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture1.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture2.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture3.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture4.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture5.txt
+./engines/cisco/cli/bundles/cases/R01_DRIFT/inputs/snapshots/T00/R01-SECURE/capture6.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture0.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture1.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture2.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture3.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture4.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture5.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE/inputs/snapshots/T00/R01-SECURE/capture6.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture0.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture1.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture2.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture3.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture4.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture5.txt
+./engines/cisco/cli/bundles/cases/R01_SECURE_NO_HEADER/inputs/snapshots/T00/R01-SECURE/capture6.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/snapshots/T00/R02-INSECURE/capture0.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/snapshots/T00/R02-INSECURE/capture1.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/snapshots/T00/R02-INSECURE/capture2.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/snapshots/T00/R02-INSECURE/capture3.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE/inputs/snapshots/T00/R02-INSECURE/capture4.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/snapshots/T00/R02-INSECURE/capture0.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/snapshots/T00/R02-INSECURE/capture1.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/snapshots/T00/R02-INSECURE/capture2.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/snapshots/T00/R02-INSECURE/capture3.txt
+./engines/cisco/cli/bundles/cases/R02_INSECURE_NO_HEADER/inputs/snapshots/T00/R02-INSECURE/capture4.txt
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/snapshots/T00/R03-MIXED/capture0.txt
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/snapshots/T00/R03-MIXED/capture1.txt
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/snapshots/T00/R03-MIXED/capture2.txt
+./engines/cisco/cli/bundles/cases/R03_MISSING_SHOW/inputs/snapshots/T00/R03-MIXED/capture3.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/snapshots/T00/R03-MIXED/capture0.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/snapshots/T00/R03-MIXED/capture1.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/snapshots/T00/R03-MIXED/capture2.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/snapshots/T00/R03-MIXED/capture3.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED/inputs/snapshots/T00/R03-MIXED/capture4.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/capture_contract.json
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/security_policy.json
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/sha256.json
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/snapshots/T00/R03-MIXED/capture0.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/snapshots/T00/R03-MIXED/capture1.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/snapshots/T00/R03-MIXED/capture2.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/snapshots/T00/R03-MIXED/capture3.txt
+./engines/cisco/cli/bundles/cases/R03_MIXED_NO_HEADER/inputs/snapshots/T00/R03-MIXED/capture4.txt
+./engines/cisco/cli/oracles.json
+./engines/cisco/cli/reports/first_pass.json
+./engines/cisco/cli/reports/headerless.json
+./engines/cisco/cli/run_cli.py
+./engines/cisco/cli/run_cli.sh
+./engines/cisco/joint/README.md
+./engines/cisco/joint/distribution_manifest.json
+./engines/cisco/joint/distribution_manifest.json.v2bak
+./engines/cisco/joint/engines/cis_qualification.zip
+./engines/cisco/joint/engines/ndts_qualification.zip
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/capture_contract.json
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/security_policy.json
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/sha256.json
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/snapshots/T00/R-JOINT-SSH/capture0.txt
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/snapshots/T00/R-JOINT-SSH/capture1.txt
+./engines/cisco/joint/examples/cases/ssh_aligned_insecure/inputs/snapshots/T00/R-JOINT-SSH/capture2.txt
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/capture_contract.json
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/security_policy.json
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/sha256.json
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/snapshots/T00/R-JOINT-SSH/capture0.txt
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/snapshots/T00/R-JOINT-SSH/capture1.txt
+./engines/cisco/joint/examples/cases/ssh_aligned_secure/inputs/snapshots/T00/R-JOINT-SSH/capture2.txt
+./engines/cisco/joint/examples/cases/ssh_missing_config/inputs/capture_contract.json
+./engines/cisco/joint/examples/cases/ssh_missing_config/inputs/security_policy.json
+./engines/cisco/joint/examples/cases/ssh_missing_config/inputs/sha256.json
+./engines/cisco/joint/examples/cases/ssh_missing_config/inputs/snapshots/T00/R-JOINT-SSH/capture0.txt
+./engines/cisco/joint/examples/cases/ssh_missing_config/inputs/snapshots/T00/R-JOINT-SSH/capture1.txt
+./engines/cisco/joint/examples/cases/ssh_missing_runtime/inputs/capture_contract.json
+./engines/cisco/joint/examples/cases/ssh_missing_runtime/inputs/security_policy.json
+./engines/cisco/joint/examples/cases/ssh_missing_runtime/inputs/sha256.json
+./engines/cisco/joint/examples/cases/ssh_missing_runtime/inputs/snapshots/T00/R-JOINT-SSH/capture0.txt
+./engines/cisco/joint/examples/cases/ssh_missing_runtime/inputs/snapshots/T00/R-JOINT-SSH/capture1.txt
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/capture_contract.json
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/security_policy.json
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/sha256.json
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/snapshots/T00/R-JOINT-SSH/capture0.txt
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/snapshots/T00/R-JOINT-SSH/capture1.txt
+./engines/cisco/joint/examples/cases/ssh_runtime_drift/inputs/snapshots/T00/R-JOINT-SSH/capture2.txt
+./engines/cisco/joint/final_gate.py
+./engines/cisco/joint/generate_examples.py
+./engines/cisco/joint/joint.py
+./engines/cisco/joint/joint_oracles.json
+./engines/cisco/joint/qualify_joint.py
+./engines/cisco/joint/reports_local/cis_preflight_local.json
+./engines/cisco/joint/reports_local/cis_preflight_local.log
+./engines/cisco/joint/reports_local/gate_reference_test/summary.json
+./engines/cisco/joint/reports_local/ndts_reexecution/NETAUDIT_P6_A_PLUS_COMPLETE_RESULTATS_p6aplus_final_20261215_215753_ZGJlf0.tar.gz
+./engines/cisco/joint/reports_local/ndts_reexecution/campaign330.log
+./engines/cisco/joint/reports_local/ndts_reexecution/campaign330.rc
+./engines/cisco/joint/reports_local/ndts_reexecution/campaign330_oracles.json
+./engines/cisco/joint/reports_local/ndts_reexecution/campaign330_results.json
+./engines/cisco/joint/reports_local/ndts_reexecution/campaign330_summary.json
+./engines/cisco/joint/reports_local/ndts_reexecution/final_gate.json
+./engines/cisco/joint/reports_local/ndts_reexecution/historical.json
+./engines/cisco/joint/reports_local/ndts_reexecution/historical.log
+./engines/cisco/joint/reports_local/ndts_reexecution/historical.rc
+./engines/cisco/joint/reports_local/ndts_reexecution/launcher.log
+./engines/cisco/joint/reports_local/ndts_reexecution/metamorphic_summary.json
+./engines/cisco/joint/reports_local/ndts_reexecution/p6a_summary.json
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p2.log
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p2.rc
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p3.log
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p3.rc
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p4.log
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p4.rc
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p5.log
+./engines/cisco/joint/reports_local/ndts_reexecution/unit_p5.rc
+./engines/cisco/joint/reports_local/prior_wsl_provenance.json
+./engines/cisco/joint/reports_local/qualification_final.log
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_1.log
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_1/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_1/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_1/partial.html
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_1/partial.json
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_2.log
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_2/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_2/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_2/partial.html
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_2/partial.json
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_None.log
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_None/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_None/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_None/partial.html
+./engines/cisco/joint/reports_local/qualification_final/cis_ir_None/partial.json
+./engines/cisco/joint/reports_local/qualification_final/results.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/joint.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/joint.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/registry.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/joint.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/joint.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/registry.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/joint.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/joint.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/registry.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/joint.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/joint.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/registry.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/joint.html
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/joint.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/registry.json
+./engines/cisco/joint/reports_local/qualification_final/summary.json
+./engines/cisco/joint/reports_local/qualification_final/tampered.log
+./engines/cisco/joint/reports_local/qualification_final/tampered/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/tampered/registry.json
+./engines/cisco/joint/reports_local/qualification_final/temporal.log
+./engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke.log
+./engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/evidence_index.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/joint.csv
+./engines/cisco/joint/reports_local/qualification_final/temporal/joint.html
+./engines/cisco/joint/reports_local/qualification_final/temporal/joint.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts.log
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts/audit.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts/ir.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts/p4.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts/report.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/ndts/temporal_audit.json
+./engines/cisco/joint/reports_local/qualification_final/temporal/registry.json
+./engines/cisco/joint/reports_local/smoke.log
+./engines/cisco/joint/reports_local/smoke/cis/smoke.log
+./engines/cisco/joint/reports_local/smoke/cis/smoke/manifest.json
+./engines/cisco/joint/reports_local/smoke/cis/smoke/partial.csv
+./engines/cisco/joint/reports_local/smoke/cis/smoke/partial.html
+./engines/cisco/joint/reports_local/smoke/cis/smoke/partial.json
+./engines/cisco/joint/reports_local/smoke/joint.html
+./engines/cisco/joint/reports_local/smoke/joint.json
+./engines/cisco/joint/reports_local/smoke/ndts.log
+./engines/cisco/joint/reports_local/smoke/ndts/audit.json
+./engines/cisco/joint/reports_local/smoke/ndts/ir.json
+./engines/cisco/joint/reports_local/smoke/ndts/p4.json
+./engines/cisco/joint/reports_local/smoke/ndts/report.json
+./engines/cisco/joint/reports_local/smoke/ndts/temporal_audit.json
+./engines/cisco/joint/reports_local/smoke/registry.json
+./engines/cisco/joint/reports_local/unit_tests.log
+./engines/cisco/joint/run_p6c.sh
+./engines/cisco/joint/select_cis_python.py
+./engines/cisco/joint/tests/test_joint.py
+./engines/cisco/run_mv07_fix.sh
+./engines/cisco_final/README.md
+./engines/cisco_final/README_SNMP_FINAL.md
+./engines/cisco_final/SHA256SUMS
+./engines/cisco_final/engine/ADMIN_RELEASE_MANIFEST.json
+./engines/cisco_final/engine/EXPORT_MANIFEST.json
+./engines/cisco_final/engine/README.md
+./engines/cisco_final/engine/README_ADMIN_REVIEW_FINAL.md
+./engines/cisco_final/engine/README_CIS90_FINAL.txt
+./engines/cisco_final/engine/README_CONFIG_MERGER.md
+./engines/cisco_final/engine/README_FUSION_V2.md
+./engines/cisco_final/engine/README_INTERFACE_FINALE.md
+./engines/cisco_final/engine/README_INTERFACE_MODES.md
+./engines/cisco_final/engine/README_INTERFACE_RESTAUREE.md
+./engines/cisco_final/engine/README_IR_FIDELITE_SNMP.md
+./engines/cisco_final/engine/README_JSON_INTEGRAL.md
+./engines/cisco_final/engine/README_NETAUDIT_2_PHASES.md
+./engines/cisco_final/engine/README_NETAUDIT_2_PHASES_FINAL.md
+./engines/cisco_final/engine/README_NETAUDIT_3_PHASES.md
+./engines/cisco_final/engine/README_NETAUDIT_ADAPTATIF.md
+./engines/cisco_final/engine/README_PHASE2_RESOLVER.txt
+./engines/cisco_final/engine/README_PHASE3_DOCUMENTARY_V2.md
+./engines/cisco_final/engine/README_PHASE3_DYNAMIC.md
+./engines/cisco_final/engine/README_PHASE3_EVALUATORS.txt
+./engines/cisco_final/engine/README_PHASE4_VERDICTS.txt
+./engines/cisco_final/engine/README_PHASE5_10_CLI.txt
+./engines/cisco_final/engine/README_PHASE5_10_V3.txt
+./engines/cisco_final/engine/README_PHASE5_4_2_11.txt
+./engines/cisco_final/engine/README_PHASE5_5_8.txt
+./engines/cisco_final/engine/README_PHASE5_CORRECTION.txt
+./engines/cisco_final/engine/README_PHASE5_ROUTING_COMPLETION.txt
+./engines/cisco_final/engine/README_REVUE_10.md
+./engines/cisco_final/engine/README_REVUE_GUIDEE.md
+./engines/cisco_final/engine/README_SNMP_ACL.md
+./engines/cisco_final/engine/README_UNIFIED_A7.md
+./engines/cisco_final/engine/README_VALIDATION_FUSION_GENERALE.md
+./engines/cisco_final/engine/RELEASE_MANIFEST.json
+./engines/cisco_final/engine/admin_review/__init__.py
+./engines/cisco_final/engine/admin_review/__main__.py
+./engines/cisco_final/engine/admin_review/core.py
+./engines/cisco_final/engine/admin_review/documentary.py
+./engines/cisco_final/engine/admin_review/dynamic.py
+./engines/cisco_final/engine/admin_review/dynamic_cli.py
+./engines/cisco_final/engine/admin_review/question_catalog.json
+./engines/cisco_final/engine/audit_cli.py
+./engines/cisco_final/engine/audit_engine/__init__.py
+./engines/cisco_final/engine/audit_engine/benchmark_importer.py
+./engines/cisco_final/engine/audit_engine/cis15_engine.py
+./engines/cisco_final/engine/audit_engine/cis15_extended_checks.py
+./engines/cisco_final/engine/audit_engine/cis15_phase5_checks.py
+./engines/cisco_final/engine/audit_engine/cis90_aaa.py
+./engines/cisco_final/engine/audit_engine/cis90_all.py
+./engines/cisco_final/engine/audit_engine/ir_inventory.py
+./engines/cisco_final/engine/audit_engine/network_coherence.py
+./engines/cisco_final/engine/audit_engine/operational_evidence.py
+./engines/cisco_final/engine/audit_engine/rule_engine.py
+./engines/cisco_final/engine/audit_engine/show_evidence.py
+./engines/cisco_final/engine/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_extended_lab.json
+./engines/cisco_final/engine/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_lab.json
+./engines/cisco_final/engine/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_phase5_lab.json
+./engines/cisco_final/engine/benchmarks/rules/cisco_ios/demo_rules.json
+./engines/cisco_final/engine/campagne_5_modes.py
+./engines/cisco_final/engine/campagne_fusion_70_v2/summary.json
+./engines/cisco_final/engine/campagne_phase3.py
+./engines/cisco_final/engine/campaign_transitions/oracles.json
+./engines/cisco_final/engine/campaign_transitions/results.json
+./engines/cisco_final/engine/campaign_transitions/run.py
+./engines/cisco_final/engine/cis90_etape1_referentiel/AAA_11_REGLES_FORMELLES.json
+./engines/cisco_final/engine/cis90_etape1_referentiel/AAA_11_REGLES_FORMELLES.md
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_87_FORMALISATION_COMPLETE.json
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_87_FORMALISATION_COMPLETE.md
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_AMBIGUITES_CORRIGEES.json
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_AMBIGUITES_CORRIGEES.md
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_PRE_MOTEUR_VALIDATION.json
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_REQUIREMENTS_PHASE1.json
+./engines/cisco_final/engine/cis90_etape1_referentiel/CIS90_REQUIREMENTS_PHASE1.md
+./engines/cisco_final/engine/cis90_etape1_referentiel/README_ETAPE1.md
+./engines/cisco_final/engine/cisco_defaults/__init__.py
+./engines/cisco_final/engine/cisco_defaults/__main__.py
+./engines/cisco_final/engine/cisco_defaults/aaa_candidate.py
+./engines/cisco_final/engine/cisco_defaults/activation_policy.py
+./engines/cisco_final/engine/cisco_defaults/applicability_resolver.py
+./engines/cisco_final/engine/cisco_defaults/boolean_resolver.py
+./engines/cisco_final/engine/cisco_defaults/cli_review.py
+./engines/cisco_final/engine/cisco_defaults/cli_review_v3.py
+./engines/cisco_final/engine/cisco_defaults/context.py
+./engines/cisco_final/engine/cisco_defaults/dependency_resolver.py
+./engines/cisco_final/engine/cisco_defaults/effective_resolver.py
+./engines/cisco_final/engine/cisco_defaults/evaluators_final.py
+./engines/cisco_final/engine/cisco_defaults/evidence_resolver.py
+./engines/cisco_final/engine/cisco_defaults/family_candidates.py
+./engines/cisco_final/engine/cisco_defaults/final_engine.py
+./engines/cisco_final/engine/cisco_defaults/flask_bridge.py
+./engines/cisco_final/engine/cisco_defaults/inheritance_resolver.py
+./engines/cisco_final/engine/cisco_defaults/integration_contract.py
+./engines/cisco_final/engine/cisco_defaults/ios15_defaults.json
+./engines/cisco_final/engine/cisco_defaults/lab_scope.py
+./engines/cisco_final/engine/cisco_defaults/numeric_resolver.py
+./engines/cisco_final/engine/cisco_defaults/ospf_complete.py
+./engines/cisco_final/engine/cisco_defaults/registry.py
+./engines/cisco_final/engine/cisco_defaults/resolver_final.py
+./engines/cisco_final/engine/cisco_defaults/routing_complete.py
+./engines/cisco_final/engine/cisco_defaults/shadow_audit.py
+./engines/cisco_final/engine/cisco_defaults/snmp_lab.py
+./engines/cisco_final/engine/cisco_defaults/textual_resolver.py
+./engines/cisco_final/engine/cisco_defaults/verdict_guard.py
+./engines/cisco_final/engine/cisco_defaults/verdicts_final.py
+./engines/cisco_final/engine/cli.py
+./engines/cisco_final/engine/config_merger/__init__.py
+./engines/cisco_final/engine/config_merger/cli.py
+./engines/cisco_final/engine/config_merger/engine.py
+./engines/cisco_final/engine/dependencies/__init__.py
+./engines/cisco_final/engine/dependencies/advanced_services.py
+./engines/cisco_final/engine/dependencies/global_validation.py
+./engines/cisco_final/engine/dependencies/interfaces.py
+./engines/cisco_final/engine/dependencies/management.py
+./engines/cisco_final/engine/dependencies/monitoring.py
+./engines/cisco_final/engine/dependencies/policies.py
+./engines/cisco_final/engine/dependencies/routing.py
+./engines/cisco_final/engine/dependencies/routing_auth.py
+./engines/cisco_final/engine/dependencies/source_ios15.py
+./engines/cisco_final/engine/launch_netaudit_unified.py
+./engines/cisco_final/engine/launch_netaudit_v5.py
+./engines/cisco_final/engine/netaudit_a7.py
+./engines/cisco_final/engine/netaudit_unified_v5/__init__.py
+./engines/cisco_final/engine/netaudit_unified_v5/static/huawei.js
+./engines/cisco_final/engine/netaudit_unified_v5/static/vendor.js
+./engines/cisco_final/engine/netaudit_unified_v5/templates/index.html
+./engines/cisco_final/engine/normalizer/README.md
+./engines/cisco_final/engine/normalizer/__init__.py
+./engines/cisco_final/engine/normalizer/common/README.md
+./engines/cisco_final/engine/normalizer/common/__init__.py
+./engines/cisco_final/engine/normalizer/common/absence.py
+./engines/cisco_final/engine/normalizer/common/addresses.py
+./engines/cisco_final/engine/normalizer/common/collections.py
+./engines/cisco_final/engine/normalizer/common/configured.py
+./engines/cisco_final/engine/normalizer/common/contexts.py
+./engines/cisco_final/engine/normalizer/common/validation.py
+./engines/cisco_final/engine/normalizer/domains/README.md
+./engines/cisco_final/engine/normalizer/domains/__init__.py
+./engines/cisco_final/engine/normalizer/domains/aaa_administration.py
+./engines/cisco_final/engine/normalizer/domains/acl.py
+./engines/cisco_final/engine/normalizer/domains/cisco_features.py
+./engines/cisco_final/engine/normalizer/domains/interfaces.py
+./engines/cisco_final/engine/normalizer/domains/nat.py
+./engines/cisco_final/engine/normalizer/domains/nat_validation.py
+./engines/cisco_final/engine/normalizer/domains/pki.py
+./engines/cisco_final/engine/normalizer/domains/policies.py
+./engines/cisco_final/engine/normalizer/domains/qos.py
+./engines/cisco_final/engine/normalizer/domains/routing/README.md
+./engines/cisco_final/engine/normalizer/domains/routing/__init__.py
+./engines/cisco_final/engine/normalizer/domains/routing/authentication.py
+./engines/cisco_final/engine/normalizer/domains/routing/bgp.py
+./engines/cisco_final/engine/normalizer/domains/routing/eigrp.py
+./engines/cisco_final/engine/normalizer/domains/routing/key_chains.py
+./engines/cisco_final/engine/normalizer/domains/routing/ospf.py
+./engines/cisco_final/engine/normalizer/domains/routing/prefix_lists.py
+./engines/cisco_final/engine/normalizer/domains/routing/rip.py
+./engines/cisco_final/engine/normalizer/domains/routing/static_routes.py
+./engines/cisco_final/engine/normalizer/domains/routing/vrf.py
+./engines/cisco_final/engine/normalizer/domains/services.py
+./engines/cisco_final/engine/normalizer/domains/vpn.py
+./engines/cisco_final/engine/normalizer/engine.py
+./engines/cisco_final/engine/normalizer/serialization.py
+./engines/cisco_final/engine/parser/README.md
+./engines/cisco_final/engine/parser/__init__.py
+./engines/cisco_final/engine/parser/admin_context.py
+./engines/cisco_final/engine/parser/admin_secrets.py
+./engines/cisco_final/engine/parser/eigrp_commands.py
+./engines/cisco_final/engine/parser/eigrp_context.py
+./engines/cisco_final/engine/parser/inventory.py
+./engines/cisco_final/engine/parser/platform.py
+./engines/cisco_final/engine/parser/routing_secrets.py
+./engines/cisco_final/engine/parser/run_ttp.py
+./engines/cisco_final/engine/parser/validation.py
+./engines/cisco_final/engine/parsers/cis_f01_f07.py
+./engines/cisco_final/engine/parsers/cis_f08_f15.py
+./engines/cisco_final/engine/parsers/cisco_parser.py
+./engines/cisco_final/engine/parsers/import_independent/verify_independent_config.py
+./engines/cisco_final/engine/phase1_decisions/README.md
+./engines/cisco_final/engine/phase1_decisions/decisions_87.csv
+./engines/cisco_final/engine/phase1_decisions/decisions_87.json
+./engines/cisco_final/engine/phase1_decisions/validate.py
+./engines/cisco_final/engine/phase1_reference/README.md
+./engines/cisco_final/engine/phase1_reference/matrix_87.csv
+./engines/cisco_final/engine/phase1_reference/registry_87.json
+./engines/cisco_final/engine/phase1_reference/review_queue.json
+./engines/cisco_final/engine/phase1_reference/validate.py
+./engines/cisco_final/engine/phase1_source_review/README.md
+./engines/cisco_final/engine/phase1_source_review/review_notes.json
+./engines/cisco_final/engine/phase1_source_review/source_matrix_90.csv
+./engines/cisco_final/engine/phase1_source_review/source_registry_90.json
+./engines/cisco_final/engine/phase1_source_review/validate.py
+./engines/cisco_final/engine/phase5_validation/oracles.json
+./engines/cisco_final/engine/requirements-audit.txt
+./engines/cisco_final/engine/requirements-cli.txt
+./engines/cisco_final/engine/review_remaining.py
+./engines/cisco_final/engine/schemas/COMPATIBILITE.md
+./engines/cisco_final/engine/schemas/README.md
+./engines/cisco_final/engine/schemas/__init__.py
+./engines/cisco_final/engine/schemas/router_contract_v1.py
+./engines/cisco_final/engine/schemas/router_contract_v1.schema.json
+./engines/cisco_final/engine/templates/README.md
+./engines/cisco_final/engine/templates/cisco_ios/acl_extended.ttp
+./engines/cisco_final/engine/templates/cisco_ios/acl_standard.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/isis.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/layer2.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/mpls.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/multicast.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/pki.ttp
+./engines/cisco_final/engine/templates/cisco_ios/advanced/qos.ttp
+./engines/cisco_final/engine/templates/cisco_ios/bgp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/interfaces.ttp
+./engines/cisco_final/engine/templates/cisco_ios/interfaces/eigrp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/ospf.ttp
+./engines/cisco_final/engine/templates/cisco_ios/policies.ttp
+./engines/cisco_final/engine/templates/cisco_ios/prefix.ttp
+./engines/cisco_final/engine/templates/cisco_ios/routes.ttp
+./engines/cisco_final/engine/templates/cisco_ios/routing/eigrp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/routing/key_chains.ttp
+./engines/cisco_final/engine/templates/cisco_ios/routing/rip.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/aaa.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/administration.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/call_home.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/dhcp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/dns.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/flow_telemetry.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/logging.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/network.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/ntp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/snmp.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/system.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/voice.ttp
+./engines/cisco_final/engine/templates/cisco_ios/services/wan_access.ttp
+./engines/cisco_final/engine/templates/cisco_ios/vrf.ttp
+./engines/cisco_final/engine/templates/rule_metadata.json
+./engines/cisco_final/engine/templates/upstream/cisco_ios_show_running_config_pipe_include_source_static.txt
+./engines/cisco_final/engine/templates/upstream/cisco_ios_show_running_config_pipe_section_interface.txt
+./engines/cisco_final/engine/templates/upstream/cisco_ios_show_running_config_pipe_section_router_bgp.txt
+./engines/cisco_final/engine/templates/upstream/cisco_ios_show_running_config_pipe_section_vrf.txt
+./engines/cisco_final/engine/test_adaptive_reports.py
+./engines/cisco_final/engine/test_admin_review.py
+./engines/cisco_final/engine/test_admin_review_web.py
+./engines/cisco_final/engine/test_applicabilite_generale.py
+./engines/cisco_final/engine/test_audit_cli.py
+./engines/cisco_final/engine/test_config_merger.py
+./engines/cisco_final/engine/test_config_merger_v2.py
+./engines/cisco_final/engine/test_documentary.py
+./engines/cisco_final/engine/test_five_reports.py
+./engines/cisco_final/engine/test_fusion_cli_scope.py
+./engines/cisco_final/engine/test_guided_review.py
+./engines/cisco_final/engine/test_ir_fidelity_snmp.py
+./engines/cisco_final/engine/test_lab_native.py
+./engines/cisco_final/engine/test_legacy_document.py
+./engines/cisco_final/engine/test_legacy_modes.py
+./engines/cisco_final/engine/test_netaudit_two_phases.py
+./engines/cisco_final/engine/test_netaudit_unified_a7.py
+./engines/cisco_final/engine/test_netaudit_unified_v5.py
+./engines/cisco_final/engine/test_phase3_dynamic.py
+./engines/cisco_final/engine/test_review_interface.py
+./engines/cisco_final/engine/test_review_remaining.py
+./engines/cisco_final/engine/test_snmp_acl_conditional.py
+./engines/cisco_final/engine/test_snmp_lab_final.py
+./engines/cisco_final/engine/test_webapp_final_core.py
+./engines/cisco_final/engine/test_webapp_final_wsgi.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_aaa_candidate.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_activation_policy.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_applicability_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_boolean_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_cis_fix.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_cli_review.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_cli_review_v3.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_context.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_dependency_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_effective_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_evaluators_final.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_evidence_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_family_candidates.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_final_engine.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_flask_bridge.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_global_validation.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_inheritance_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_integration_contract.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_numeric_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_phase5_correction.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_phase5_routing_completion.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_registry.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_resolver_final.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_shadow_audit.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_textual_resolver.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_verdict_guard.py
+./engines/cisco_final/engine/tests_cisco_defaults/test_verdicts_final.py
+./engines/cisco_final/engine/tests_integration/test_assemblage.py
+./engines/cisco_final/engine/tests_integration/test_cis90_1000_dataset.py
+./engines/cisco_final/engine/tests_integration/test_cis90_70_oracles.py
+./engines/cisco_final/engine/tests_integration/test_cis90_all.py
+./engines/cisco_final/engine/tests_integration/test_cis90_conditional_services_applicability.py
+./engines/cisco_final/engine/tests_integration/test_cis90_etape5_pilote.py
+./engines/cisco_final/engine/tests_integration/test_cis90_final_targeted.py
+./engines/cisco_final/engine/tests_integration/test_cis90_final_three_regressions.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot1_aaa_ssh.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot2_snmp_ntp.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot3_logging_services.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot4_interface_security.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot5_acl_interfaces.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot6_inventory.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_67_registry.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_aaa_campaign.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_evidence.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_final_report.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_remaining_77_registry.py
+./engines/cisco_final/engine/tests_integration/test_cis90_lot7_runner.py
+./engines/cisco_final/engine/tests_integration/test_cis90_moteur_aaa.py
+./engines/cisco_final/engine/tests_integration/test_cis90_normative_hardening.py
+./engines/cisco_final/engine/tests_integration/test_cis90_null_display.py
+./engines/cisco_final/engine/tests_integration/test_cis90_oracle_review_87.py
+./engines/cisco_final/engine/tests_integration/test_cis90_preengine_snmp_defaults.py
+./engines/cisco_final/engine/tests_integration/test_cis90_rip_process_auth_regression.py
+./engines/cisco_final/engine/tests_integration/test_cis90_routing_applicability.py
+./engines/cisco_final/engine/tests_integration/test_cis90_static_unknown_explanations.py
+./engines/cisco_final/engine/tests_integration/test_cis90_transport_negation.py
+./engines/cisco_final/engine/tests_integration/test_cis90_unknown_evidence_regression.py
+./engines/cisco_final/engine/tests_integration/test_cis90_v542_final_campaign.py
+./engines/cisco_final/engine/tests_integration/test_cis90_v542_last_gate.py
+./engines/cisco_final/engine/tests_integration/test_cis90_v54_api.py
+./engines/cisco_final/engine/tests_integration/test_cis90_v5_static.py
+./engines/cisco_final/engine/tests_integration/test_cis90_validation_semantique_1000.py
+./engines/cisco_final/engine/tests_integration/test_cis90_vty_122_reason_regression.py
+./engines/cisco_final/engine/tests_integration/test_cis90_vty_acl_partial_regression.py
+./engines/cisco_final/engine/tests_integration/test_cis90_web_v2.py
+./engines/cisco_final/engine/tests_integration/test_dhcp_dns_coverage.py
+./engines/cisco_final/engine/tests_integration/test_dhcp_dns_extended.py
+./engines/cisco_final/engine/tests_integration/test_ios15_correctifs_30.py
+./engines/cisco_final/engine/tests_integration/test_ios15_validation_30.py
+./engines/cisco_final/engine/tests_integration/test_nat_pools_chain.py
+./engines/cisco_final/engine/tests_integration/test_nat_pools_dependencies.py
+./engines/cisco_final/engine/tests_integration/test_nat_roles_ir.py
+./engines/cisco_final/engine/tests_integration/test_phase3_1_limites.py
+./engines/cisco_final/engine/tests_integration/test_phase3_1_syntaxe.py
+./engines/cisco_final/engine/tests_integration/test_phase3_2_management.py
+./engines/cisco_final/engine/tests_integration/test_phase3_3_interfaces.py
+./engines/cisco_final/engine/tests_integration/test_phase3_4_monitoring.py
+./engines/cisco_final/engine/tests_integration/test_phase3_4_routing.py
+./engines/cisco_final/engine/tests_integration/test_phase3_5_routing_auth.py
+./engines/cisco_final/engine/tests_integration/test_phase3_6_policies.py
+./engines/cisco_final/engine/tests_integration/test_phase3_7_advanced_services.py
+./engines/cisco_final/engine/tests_integration/test_phase3_8_global.py
+./engines/cisco_final/engine/tests_integration/test_source_catalog.py
+./engines/cisco_final/engine/tests_integration/test_web_nat_diagnostics.py
+./engines/cisco_final/engine/tests_integration/test_webapp_v6_ui.py
+./engines/cisco_final/engine/validation_applicabilite.py
+./engines/cisco_final/engine/validation_cis90/consolidation_finale/bilan_global.json
+./engines/cisco_final/engine/validation_cis90/oracles.json
+./engines/cisco_final/engine/validation_cis90/revue_normative/matrice_normative_87.json
+./engines/cisco_final/engine/validation_fusion_generale.py
+./engines/cisco_final/engine/webapp_cis90_v2/DIAGNOSTIC_3_CONFIGS.md
+./engines/cisco_final/engine/webapp_cis90_v2/README.md
+./engines/cisco_final/engine/webapp_cis90_v2/README_DESIGN_HERITAGE.md
+./engines/cisco_final/engine/webapp_cis90_v2/README_RAPPORTS_RESUMES.md
+./engines/cisco_final/engine/webapp_cis90_v2/README_RAPPORT_UNIFIE_COMMANDES.md
+./engines/cisco_final/engine/webapp_cis90_v2/__init__.py
+./engines/cisco_final/engine/webapp_cis90_v2/__main__.py
+./engines/cisco_final/engine/webapp_cis90_v2/adaptive_reports.py
+./engines/cisco_final/engine/webapp_cis90_v2/app.py
+./engines/cisco_final/engine/webapp_cis90_v2/display.py
+./engines/cisco_final/engine/webapp_cis90_v2/fusion_workflow.py
+./engines/cisco_final/engine/webapp_cis90_v2/nat_report.py
+./engines/cisco_final/engine/webapp_cis90_v2/review_workflow.py
+./engines/cisco_final/engine/webapp_cis90_v2/source_catalog.py
+./engines/cisco_final/engine/webapp_cis90_v2/static/css/app.css
+./engines/cisco_final/engine/webapp_cis90_v2/static/css/diagnostics.css
+./engines/cisco_final/engine/webapp_cis90_v2/static/css/netaudit_legacy_theme.css
+./engines/cisco_final/engine/webapp_cis90_v2/static/css/source_browser.css
+./engines/cisco_final/engine/webapp_cis90_v2/static/css/v6.css
+./engines/cisco_final/engine/webapp_cis90_v2/static/js/app.js
+./engines/cisco_final/engine/webapp_cis90_v2/static/js/source_browser.js
+./engines/cisco_final/engine/webapp_cis90_v2/summary_reports.py
+./engines/cisco_final/engine/webapp_cis90_v2/templates/index.html
+./engines/cisco_final/engine/webapp_cis90_v2/templates/report.html
+./engines/cisco_final/engine/webapp_cis90_v2/templates/report_final.html
+./engines/cisco_final/engine/webapp_cis90_v2/templates/report_summary.html
+./engines/cisco_final/engine/webapp_cis90_v2/templates/source_browser.html
+./engines/cisco_final/engine/webapp_cis90_v2/two_phase_reports.py
+./engines/cisco_final/fixture/01_parsing.json
+./engines/cisco_final/fixture/02_normalisation_ir.json
+./engines/cisco_final/fixture/R-TEST-01-enriched.cfg
+./engines/cisco_final/fixture/comparison_14.csv
+./engines/cisco_final/fixture/comparison_14.json
+./engines/cisco_final/fixture/conditional_native.html
+./engines/cisco_final/fixture/conditional_native.json
+./engines/cisco_final/fixture/lab_policy.json
+./engines/cisco_final/fixture/lab_profile.json
+./engines/cisco_final/fixture/original.cfg
+./engines/cisco_final/fixture/strict.html
+./engines/cisco_final/fixture/strict.json
+./engines/cisco_final/fixture/summary.json
+./engines/cisco_final/fixture/synthetic_attestation.json
+./engines/cisco_final/fixture/synthetic_native.html
+./engines/cisco_final/fixture/synthetic_native.json
+./engines/cisco_final/fixture/synthetic_operational.json
+./engines/cisco_final/fixture/synthetic_show_0.txt
+./engines/cisco_final/fixture/synthetic_show_1.txt
+./engines/cisco_final/fixture/synthetic_show_2.txt
+./engines/cisco_final/fixture/synthetic_show_3.txt
+./engines/cisco_final/fixture02/01_parsing.json
+./engines/cisco_final/fixture02/02_normalisation_ir.json
+./engines/cisco_final/fixture02/R-TEST-02.cfg
+./engines/cisco_final/fixture02/lab_profile.json
+./engines/cisco_final/historical.log
+./engines/cisco_final/results/complete.csv
+./engines/cisco_final/results/complete.html
+./engines/cisco_final/results/complete.json
+./engines/cisco_final/results/manifest.json
+./engines/cisco_final/results/partial.csv
+./engines/cisco_final/results/partial.html
+./engines/cisco_final/results/partial.json
+./engines/cisco_final/results02/complete.csv
+./engines/cisco_final/results02/complete.html
+./engines/cisco_final/results02/complete.json
+./engines/cisco_final/results02/manifest.json
+./engines/cisco_final/results02/partial.csv
+./engines/cisco_final/results02/partial.html
+./engines/cisco_final/results02/partial.json
+./engines/cisco_final/run_native.sh
+./engines/cisco_final/run_snmp_final.sh
+./engines/cisco_final/tests.log
+./engines/cisco_final/tests_final.log
+./engines/historical_local.log
+./engines/multi/PREUVES_MV06C.md
+./engines/multi/README.md
+./engines/multi/README_FINAL.md
+./engines/multi/README_FINAL2.md
+./engines/multi/README_FINAL3.md
+./engines/multi/README_MV04.md
+./engines/multi/README_MV05AB.md
+./engines/multi/README_MV05CD.md
+./engines/multi/README_MV06A.md
+./engines/multi/README_MV06B.md
+./engines/multi/README_MV06C.md
+./engines/multi/README_MV06D.md
+./engines/multi/README_MV07.md
+./engines/multi/README_PLUS.md
+./engines/multi/README_PP.md
+./engines/multi/SHA256SUMS
+./engines/multi/SHA256SUMS_MV07
+./engines/multi/catalogue.json
+./engines/multi/cis_sources/catalogue.json
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_1_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_1_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_10.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_11.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_12.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_13.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_5.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_6.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_7.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_8.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_1_9.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_2_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_2_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_3_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_3_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_3_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_3_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_5.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_6.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_7.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_4_8.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_5_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_5_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_5_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_2_5_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_3_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_3_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_3_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_3_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_1_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_5.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_6.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_2_7.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_3_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_3_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_3_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_4_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_5_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_5_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_5_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_4_5_4.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_5_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_5_2_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_6_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_6_1_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_7_1_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_7_2_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_7_3_1.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_7_3_2.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_7_3_3.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_admin_maintainer.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_admin_telnet.yaml
+./engines/multi/cis_sources/catalogues/fortigate/tma_fortigate_ssl_min_proto.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_1_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_2_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_10.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_2_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_2_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_3_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_10_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_11_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_12_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_12_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_1_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_2_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_3_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_3_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_4_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_5_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_5_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_6_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_6_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_7_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_7_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_8_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_4_9_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_5_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_10.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_10.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_11.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_12.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_13.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_1_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_2_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_3_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_3_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_3_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_3_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_4_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_4_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_10.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_11.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_5_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_10_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_11_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_11_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_11_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_11_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_11_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_12_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_13.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_14.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_15.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_16.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_17.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_18.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_19.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_1_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_20.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_21.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_22.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_23.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_2_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_2_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_2_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_3_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_3_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_4_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_4_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_5_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_5_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_5_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_5_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_5_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_10.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_11.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_12.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_13.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_14.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_1_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_1_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_1_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_1_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_1_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_8.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_6_9.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_6.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_7_7.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_8_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_8_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_8_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_8_4.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_8_5.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_9_1.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_9_2.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_6_9_3.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_no_legacy_services.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_ntp_trusted_key.yaml
+./engines/multi/cis_sources/catalogues/juniper-junos/tma_juniper_junos_root_auth_sha512.yaml
+./engines/multi/cis_sources/licenses/AUTHORS
+./engines/multi/cis_sources/licenses/LICENSE
+./engines/multi/cis_sources/licenses/NOTICE
+./engines/multi/cis_sources/reference_manifest.json
+./engines/multi/defaults_cd.json
+./engines/multi/evidence_mv06d/fortigate-compliant/empty/manifest.json
+./engines/multi/evidence_mv06d/fortigate-compliant/empty/observations.json
+./engines/multi/evidence_mv06d/fortigate-compliant/na/manifest.json
+./engines/multi/evidence_mv06d/fortigate-compliant/na/observations.json
+./engines/multi/evidence_mv06d/fortigate-compliant/negative/manifest.json
+./engines/multi/evidence_mv06d/fortigate-compliant/negative/observations.json
+./engines/multi/evidence_mv06d/fortigate-compliant/partial/manifest.json
+./engines/multi/evidence_mv06d/fortigate-compliant/partial/observations.json
+./engines/multi/evidence_mv06d/fortigate-compliant/positive/manifest.json
+./engines/multi/evidence_mv06d/fortigate-compliant/positive/observations.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/empty/manifest.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/empty/observations.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/na/manifest.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/na/observations.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/negative/manifest.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/negative/observations.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/partial/manifest.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/partial/observations.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/positive/manifest.json
+./engines/multi/evidence_mv06d/juniper-junos-compliant/positive/observations.json
+./engines/multi/lab_profiles.json
+./engines/multi/lab_profiles_cd.json
+./engines/multi/licenses/AUTHORS
+./engines/multi/licenses/LICENSE
+./engines/multi/licenses/NOTICE
+./engines/multi/mapping_cis.csv
+./engines/multi/mapping_plus.csv
+./engines/multi/mapping_pp.csv
+./engines/multi/mv03.py
+./engines/multi/mv04.py
+./engines/multi/mv04final.py
+./engines/multi/mv04final2.py
+./engines/multi/mv04final3.py
+./engines/multi/mv04plus.py
+./engines/multi/mv04pp.py
+./engines/multi/mv05ab.py
+./engines/multi/mv05cd.py
+./engines/multi/mv06a.py
+./engines/multi/mv06b.py
+./engines/multi/mv06c.py
+./engines/multi/mv06d.py
+./engines/multi/mv07.py
+./engines/multi/operational.py
+./engines/multi/profiles_mv06a.json
+./engines/multi/profiles_mv06b.json
+./engines/multi/profiles_mv06c.json
+./engines/multi/reference/__init__.py
+./engines/multi/reference/network_ir_example.json
+./engines/multi/reference/router_contract_v1.py
+./engines/multi/reference/router_contract_v1.schema.json
+./engines/multi/replay.go
+./engines/multi/results/replay.json
+./engines/multi/results_final/fortigate-compliant/audit.csv
+./engines/multi/results_final/fortigate-compliant/audit.json
+./engines/multi/results_final/fortigate-compliant/diagnostics.json
+./engines/multi/results_final/fortigate-compliant/normalized.json
+./engines/multi/results_final/fortigate-noncompliant/audit.csv
+./engines/multi/results_final/fortigate-noncompliant/audit.json
+./engines/multi/results_final/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_final/fortigate-noncompliant/normalized.json
+./engines/multi/results_final/juniper-junos-compliant/audit.csv
+./engines/multi/results_final/juniper-junos-compliant/audit.json
+./engines/multi/results_final/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_final/juniper-junos-compliant/normalized.json
+./engines/multi/results_final/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_final/juniper-junos-noncompliant/audit.json
+./engines/multi/results_final/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_final/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_final/pending.csv
+./engines/multi/results_final/summary.json
+./engines/multi/results_final/tests.log
+./engines/multi/results_final2/fortigate-compliant/audit.csv
+./engines/multi/results_final2/fortigate-compliant/audit.json
+./engines/multi/results_final2/fortigate-compliant/diagnostics.json
+./engines/multi/results_final2/fortigate-compliant/normalized.json
+./engines/multi/results_final2/fortigate-noncompliant/audit.csv
+./engines/multi/results_final2/fortigate-noncompliant/audit.json
+./engines/multi/results_final2/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_final2/fortigate-noncompliant/normalized.json
+./engines/multi/results_final2/juniper-junos-compliant/audit.csv
+./engines/multi/results_final2/juniper-junos-compliant/audit.json
+./engines/multi/results_final2/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_final2/juniper-junos-compliant/normalized.json
+./engines/multi/results_final2/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_final2/juniper-junos-noncompliant/audit.json
+./engines/multi/results_final2/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_final2/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_final2/pending.csv
+./engines/multi/results_final2/summary.json
+./engines/multi/results_final2/tests.log
+./engines/multi/results_final3/fortigate-compliant/audit.csv
+./engines/multi/results_final3/fortigate-compliant/audit.json
+./engines/multi/results_final3/fortigate-compliant/diagnostics.json
+./engines/multi/results_final3/fortigate-compliant/normalized.json
+./engines/multi/results_final3/fortigate-noncompliant/audit.csv
+./engines/multi/results_final3/fortigate-noncompliant/audit.json
+./engines/multi/results_final3/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_final3/fortigate-noncompliant/normalized.json
+./engines/multi/results_final3/juniper-junos-compliant/audit.csv
+./engines/multi/results_final3/juniper-junos-compliant/audit.json
+./engines/multi/results_final3/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_final3/juniper-junos-compliant/normalized.json
+./engines/multi/results_final3/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_final3/juniper-junos-noncompliant/audit.json
+./engines/multi/results_final3/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_final3/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_final3/pending.csv
+./engines/multi/results_final3/summary.json
+./engines/multi/results_final3/tests.log
+./engines/multi/results_local/fortigate-compliant/diagnostics.json
+./engines/multi/results_local/fortigate-compliant/normalized.json
+./engines/multi/results_local/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_local/fortigate-noncompliant/normalized.json
+./engines/multi/results_local/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_local/juniper-junos-compliant/normalized.json
+./engines/multi/results_local/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_local/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_local/tests.log
+./engines/multi/results_mv04/fortigate-compliant/audit.csv
+./engines/multi/results_mv04/fortigate-compliant/audit.json
+./engines/multi/results_mv04/fortigate-compliant/diagnostics.json
+./engines/multi/results_mv04/fortigate-compliant/normalized.json
+./engines/multi/results_mv04/fortigate-noncompliant/audit.csv
+./engines/multi/results_mv04/fortigate-noncompliant/audit.json
+./engines/multi/results_mv04/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_mv04/fortigate-noncompliant/normalized.json
+./engines/multi/results_mv04/juniper-junos-compliant/audit.csv
+./engines/multi/results_mv04/juniper-junos-compliant/audit.json
+./engines/multi/results_mv04/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_mv04/juniper-junos-compliant/normalized.json
+./engines/multi/results_mv04/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_mv04/juniper-junos-noncompliant/audit.json
+./engines/multi/results_mv04/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_mv04/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_mv04/reference_wsl/fortigate-compliant/diagnostics.json
+./engines/multi/results_mv04/reference_wsl/fortigate-compliant/normalized.json
+./engines/multi/results_mv04/reference_wsl/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_mv04/reference_wsl/fortigate-noncompliant/normalized.json
+./engines/multi/results_mv04/reference_wsl/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_mv04/reference_wsl/juniper-junos-compliant/normalized.json
+./engines/multi/results_mv04/reference_wsl/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_mv04/reference_wsl/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_mv04/regex_candidates.json
+./engines/multi/results_mv04/summary.json
+./engines/multi/results_mv04/tests.log
+./engines/multi/results_mv05ab/changes.csv
+./engines/multi/results_mv05ab/fortigate-compliant/diagnostics.json
+./engines/multi/results_mv05ab/fortigate-compliant/lab.json
+./engines/multi/results_mv05ab/fortigate-compliant/normalized.json
+./engines/multi/results_mv05ab/fortigate-compliant/strict.json
+./engines/multi/results_mv05ab/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_mv05ab/fortigate-noncompliant/lab.json
+./engines/multi/results_mv05ab/fortigate-noncompliant/normalized.json
+./engines/multi/results_mv05ab/fortigate-noncompliant/strict.json
+./engines/multi/results_mv05ab/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_mv05ab/juniper-junos-compliant/lab.json
+./engines/multi/results_mv05ab/juniper-junos-compliant/normalized.json
+./engines/multi/results_mv05ab/juniper-junos-compliant/strict.json
+./engines/multi/results_mv05ab/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_mv05ab/juniper-junos-noncompliant/lab.json
+./engines/multi/results_mv05ab/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_mv05ab/juniper-junos-noncompliant/strict.json
+./engines/multi/results_mv05ab/summary.json
+./engines/multi/results_mv05cd/fortigate-compliant/diagnostics.json
+./engines/multi/results_mv05cd/fortigate-compliant/lab_ab.json
+./engines/multi/results_mv05cd/fortigate-compliant/lab_cd.json
+./engines/multi/results_mv05cd/fortigate-compliant/normalized.json
+./engines/multi/results_mv05cd/fortigate-compliant/strict.json
+./engines/multi/results_mv05cd/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_mv05cd/fortigate-noncompliant/lab_ab.json
+./engines/multi/results_mv05cd/fortigate-noncompliant/lab_cd.json
+./engines/multi/results_mv05cd/fortigate-noncompliant/normalized.json
+./engines/multi/results_mv05cd/fortigate-noncompliant/strict.json
+./engines/multi/results_mv05cd/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_mv05cd/juniper-junos-compliant/lab_ab.json
+./engines/multi/results_mv05cd/juniper-junos-compliant/lab_cd.json
+./engines/multi/results_mv05cd/juniper-junos-compliant/normalized.json
+./engines/multi/results_mv05cd/juniper-junos-compliant/strict.json
+./engines/multi/results_mv05cd/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_mv05cd/juniper-junos-noncompliant/lab_ab.json
+./engines/multi/results_mv05cd/juniper-junos-noncompliant/lab_cd.json
+./engines/multi/results_mv05cd/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_mv05cd/juniper-junos-noncompliant/strict.json
+./engines/multi/results_mv05cd/remaining_unknown.csv
+./engines/multi/results_mv05cd/summary.json
+./engines/multi/results_mv05cd/tests_all.log
+./engines/multi/results_mv05cd/transitions.csv
+./engines/multi/results_mv06a/fortigate-compliant/enriched.json
+./engines/multi/results_mv06a/fortigate-compliant/enriched_cd.json
+./engines/multi/results_mv06a/fortigate-compliant/enriched_diagnostics.json
+./engines/multi/results_mv06a/fortigate-compliant/enriched_normalized.json
+./engines/multi/results_mv06a/fortigate-compliant/lab_cd.json
+./engines/multi/results_mv06a/fortigate-compliant/same.json
+./engines/multi/results_mv06a/fortigate-compliant/strict.json
+./engines/multi/results_mv06a/fortigate-noncompliant/enriched.json
+./engines/multi/results_mv06a/fortigate-noncompliant/enriched_cd.json
+./engines/multi/results_mv06a/fortigate-noncompliant/enriched_diagnostics.json
+./engines/multi/results_mv06a/fortigate-noncompliant/enriched_normalized.json
+./engines/multi/results_mv06a/fortigate-noncompliant/lab_cd.json
+./engines/multi/results_mv06a/fortigate-noncompliant/same.json
+./engines/multi/results_mv06a/fortigate-noncompliant/strict.json
+./engines/multi/results_mv06a/juniper-junos-compliant/lab_cd.json
+./engines/multi/results_mv06a/juniper-junos-compliant/strict.json
+./engines/multi/results_mv06a/juniper-junos-noncompliant/lab_cd.json
+./engines/multi/results_mv06a/juniper-junos-noncompliant/strict.json
+./engines/multi/results_mv06a/remaining_unknown.csv
+./engines/multi/results_mv06a/summary.json
+./engines/multi/results_mv06a/tests_all.log
+./engines/multi/results_mv06a/transitions.csv
+./engines/multi/results_mv06b/juniper-junos-compliant/enriched.json
+./engines/multi/results_mv06b/juniper-junos-compliant/enriched_cd.json
+./engines/multi/results_mv06b/juniper-junos-compliant/enriched_diagnostics.json
+./engines/multi/results_mv06b/juniper-junos-compliant/enriched_normalized.json
+./engines/multi/results_mv06b/juniper-junos-compliant/lab_cd.json
+./engines/multi/results_mv06b/juniper-junos-compliant/same.json
+./engines/multi/results_mv06b/juniper-junos-compliant/strict.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/enriched.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/enriched_cd.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/enriched_diagnostics.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/enriched_normalized.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/lab_cd.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/same.json
+./engines/multi/results_mv06b/juniper-junos-noncompliant/strict.json
+./engines/multi/results_mv06b/remaining_unknown.csv
+./engines/multi/results_mv06b/summary.json
+./engines/multi/results_mv06b/transitions.csv
+./engines/multi/results_mv06c/fortigate-compliant/baseline.json
+./engines/multi/results_mv06c/fortigate-compliant/enriched.json
+./engines/multi/results_mv06c/fortigate-compliant/enriched_baseline.json
+./engines/multi/results_mv06c/fortigate-compliant/enriched_diagnostics.json
+./engines/multi/results_mv06c/fortigate-compliant/enriched_normalized.json
+./engines/multi/results_mv06c/fortigate-compliant/same.json
+./engines/multi/results_mv06c/fortigate-noncompliant/baseline.json
+./engines/multi/results_mv06c/fortigate-noncompliant/enriched.json
+./engines/multi/results_mv06c/fortigate-noncompliant/enriched_baseline.json
+./engines/multi/results_mv06c/fortigate-noncompliant/enriched_diagnostics.json
+./engines/multi/results_mv06c/fortigate-noncompliant/enriched_normalized.json
+./engines/multi/results_mv06c/fortigate-noncompliant/same.json
+./engines/multi/results_mv06c/juniper-junos-compliant/baseline.json
+./engines/multi/results_mv06c/juniper-junos-compliant/enriched.json
+./engines/multi/results_mv06c/juniper-junos-compliant/enriched_baseline.json
+./engines/multi/results_mv06c/juniper-junos-compliant/enriched_diagnostics.json
+./engines/multi/results_mv06c/juniper-junos-compliant/enriched_normalized.json
+./engines/multi/results_mv06c/juniper-junos-compliant/same.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/baseline.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/enriched.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/enriched_baseline.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/enriched_diagnostics.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/enriched_normalized.json
+./engines/multi/results_mv06c/juniper-junos-noncompliant/same.json
+./engines/multi/results_mv06c/remaining_unknown.csv
+./engines/multi/results_mv06c/summary.json
+./engines/multi/results_mv06c/transitions.csv
+./engines/multi/results_mv06d/candidate_comparisons.csv
+./engines/multi/results_mv06d/fortigate-compliant/actual_static.json
+./engines/multi/results_mv06d/fortigate-compliant/empty_candidate.json
+./engines/multi/results_mv06d/fortigate-compliant/na_candidate.json
+./engines/multi/results_mv06d/fortigate-compliant/negative_candidate.json
+./engines/multi/results_mv06d/fortigate-compliant/partial_candidate.json
+./engines/multi/results_mv06d/fortigate-compliant/positive_candidate.json
+./engines/multi/results_mv06d/fortigate-noncompliant/actual_static.json
+./engines/multi/results_mv06d/juniper-junos-compliant/actual_static.json
+./engines/multi/results_mv06d/juniper-junos-compliant/empty_candidate.json
+./engines/multi/results_mv06d/juniper-junos-compliant/na_candidate.json
+./engines/multi/results_mv06d/juniper-junos-compliant/negative_candidate.json
+./engines/multi/results_mv06d/juniper-junos-compliant/partial_candidate.json
+./engines/multi/results_mv06d/juniper-junos-compliant/positive_candidate.json
+./engines/multi/results_mv06d/juniper-junos-noncompliant/actual_static.json
+./engines/multi/results_mv06d/summary.json
+./engines/multi/results_mv07/historical_local.log
+./engines/multi/results_mv07/matrix.csv
+./engines/multi/results_mv07/summary.json
+./engines/multi/results_mv07/verdicts.csv
+./engines/multi/results_plus/fortigate-compliant/audit.csv
+./engines/multi/results_plus/fortigate-compliant/audit.json
+./engines/multi/results_plus/fortigate-compliant/diagnostics.json
+./engines/multi/results_plus/fortigate-compliant/normalized.json
+./engines/multi/results_plus/fortigate-noncompliant/audit.csv
+./engines/multi/results_plus/fortigate-noncompliant/audit.json
+./engines/multi/results_plus/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_plus/fortigate-noncompliant/normalized.json
+./engines/multi/results_plus/juniper-junos-compliant/audit.csv
+./engines/multi/results_plus/juniper-junos-compliant/audit.json
+./engines/multi/results_plus/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_plus/juniper-junos-compliant/normalized.json
+./engines/multi/results_plus/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_plus/juniper-junos-noncompliant/audit.json
+./engines/multi/results_plus/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_plus/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_plus/summary.json
+./engines/multi/results_plus/tests.log
+./engines/multi/results_pp/fortigate-compliant/audit.csv
+./engines/multi/results_pp/fortigate-compliant/audit.json
+./engines/multi/results_pp/fortigate-compliant/diagnostics.json
+./engines/multi/results_pp/fortigate-compliant/normalized.json
+./engines/multi/results_pp/fortigate-noncompliant/audit.csv
+./engines/multi/results_pp/fortigate-noncompliant/audit.json
+./engines/multi/results_pp/fortigate-noncompliant/diagnostics.json
+./engines/multi/results_pp/fortigate-noncompliant/normalized.json
+./engines/multi/results_pp/juniper-junos-compliant/audit.csv
+./engines/multi/results_pp/juniper-junos-compliant/audit.json
+./engines/multi/results_pp/juniper-junos-compliant/diagnostics.json
+./engines/multi/results_pp/juniper-junos-compliant/normalized.json
+./engines/multi/results_pp/juniper-junos-noncompliant/audit.csv
+./engines/multi/results_pp/juniper-junos-noncompliant/audit.json
+./engines/multi/results_pp/juniper-junos-noncompliant/diagnostics.json
+./engines/multi/results_pp/juniper-junos-noncompliant/normalized.json
+./engines/multi/results_pp/summary.json
+./engines/multi/results_pp/tests.log
+./engines/multi/run_mv03.sh
+./engines/multi/run_mv04.sh
+./engines/multi/run_mv04final.sh
+./engines/multi/run_mv04final2.sh
+./engines/multi/run_mv04final3.sh
+./engines/multi/run_mv04plus.sh
+./engines/multi/run_mv04pp.sh
+./engines/multi/run_mv05ab.sh
+./engines/multi/run_mv05cd.sh
+./engines/multi/run_mv06a.sh
+./engines/multi/run_mv06b.sh
+./engines/multi/run_mv06c.sh
+./engines/multi/run_mv06d.sh
+./engines/multi/run_mv07.sh
+./engines/multi/samples/fortigate/fortigate-compliant.txt
+./engines/multi/samples/fortigate/fortigate-noncompliant.txt
+./engines/multi/samples/juniper-junos/juniper-junos-compliant.txt
+./engines/multi/samples/juniper-junos/juniper-junos-noncompliant.txt
+./engines/multi/samples_mv06a/fortigate-compliant.txt
+./engines/multi/samples_mv06a/fortigate-noncompliant.txt
+./engines/multi/samples_mv06b/juniper-junos-compliant.txt
+./engines/multi/samples_mv06b/juniper-junos-noncompliant.txt
+./engines/multi/samples_mv06c/fortigate-compliant.txt
+./engines/multi/samples_mv06c/fortigate-noncompliant.txt
+./engines/multi/samples_mv06c/juniper-junos-compliant.txt
+./engines/multi/samples_mv06c/juniper-junos-noncompliant.txt
+./engines/multi/templates/fortinet_get_router_info_bgp_summary.textfsm
+./engines/multi/templates/fortinet_get_router_info_routing-table_all.textfsm
+./engines/multi/templates/fortinet_get_system_interface.textfsm
+./engines/multi/templates/fortinet_get_system_status.textfsm
+./engines/multi/templates/juniper_junos_show_bgp_summary.textfsm
+./engines/multi/templates/juniper_junos_show_ospf_neighbor.textfsm
+./engines/multi/templates/juniper_junos_show_route_summary.textfsm
+./engines/multi/templates/juniper_junos_show_version.textfsm
+./engines/multi/test_mv03.py
+./engines/multi/test_mv04.py
+./engines/multi/test_mv04final.py
+./engines/multi/test_mv04final2.py
+./engines/multi/test_mv04final3.py
+./engines/multi/test_mv04plus.py
+./engines/multi/test_mv04pp.py
+./engines/multi/test_mv05ab.py
+./engines/multi/test_mv05cd.py
+./engines/multi/test_mv06a.py
+./engines/multi/test_mv06b.py
+./engines/multi/test_mv06c.py
+./engines/multi/test_mv06d.py
+./engines/multi/verify_mv05cd.py
+./engines/multi/verify_mv06a.py
+./engines/multi/verify_mv06b.py
+./engines/multi/verify_mv06c.py
+./engines/multi/verify_mv06d.py
+./engines/native_archives/NETAUDIT_CIS90_FINAL_FIX.zip
+./engines/native_archives/NETAUDIT_P6_K_VPN_FINAL.zip
+./engines/netaudit.py
+./engines/run_mv08.sh
+./engines/test_mv08.py
+./main.py
+./requirements-lock.txt
+./requirements.txt
+./topology/MV08_PATCHED.sha256
+./topology/README.md
+./topology/SHA256SUMS
+./topology/adapter.py
+./topology/bundles/cases/enriched/inputs/capture_contract.json
+./topology/bundles/cases/enriched/inputs/security_policy.json
+./topology/bundles/cases/enriched/inputs/sha256.json
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture00.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture01.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture02.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture03.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture04.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture05.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture06.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture07.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture08.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture09.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture10.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture11.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R1/capture12.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture00.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture01.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture02.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture03.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture04.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture05.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture06.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture07.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture08.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture09.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture10.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture11.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R2/capture12.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture00.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture01.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture02.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture03.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture04.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture05.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture06.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture07.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture08.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture09.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture10.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture11.txt
+./topology/bundles/cases/enriched/inputs/snapshots/T00/R3/capture12.txt
+./topology/extract_cis.py
+./topology/historical_local.log
+./topology/inputs/R1.cfg
+./topology/inputs/R2.cfg
+./topology/inputs/R3.cfg
+./topology/inputs/topology.json
+./topology/ndts_runner.py
+./topology/qualification.py
+./topology/qualification_policy.json
+./topology/reference/R1/02_normalisation_ir.json
+./topology/reference/R1/cis_audit.json
+./topology/reference/R1/lab_profile.json
+./topology/reference/R1/lab_profile_enriched.json
+./topology/reference/R1/parsing.json
+./topology/reference/R2/02_normalisation_ir.json
+./topology/reference/R2/cis_audit.json
+./topology/reference/R2/lab_profile.json
+./topology/reference/R2/lab_profile_enriched.json
+./topology/reference/R2/parsing.json
+./topology/reference/R3/02_normalisation_ir.json
+./topology/reference/R3/cis_audit.json
+./topology/reference/R3/lab_profile.json
+./topology/reference/R3/lab_profile_enriched.json
+./topology/reference/R3/parsing.json
+./topology/reference/baseline_audit.json
+./topology/reference/baseline_ir.json
+./topology/reference/baseline_summary.json
+./topology/run.py
+./topology/run_bridge.sh
+./topology/run_final.sh
+./topology/supplement/R1/show_cdp.txt
+./topology/supplement/R2/show_cdp.txt
+./topology/supplement/R3/show_cdp.txt
+./topology_replay_v1/MV08_PATCHED.sha256
+./topology_replay_v1/README.md
+./topology_replay_v1/SHA256SUMS
+./topology_replay_v1/adapter.py
+./topology_replay_v1/bundles/cases/enriched/inputs/capture_contract.json
+./topology_replay_v1/bundles/cases/enriched/inputs/security_policy.json
+./topology_replay_v1/bundles/cases/enriched/inputs/sha256.json
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture00.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture01.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture02.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture03.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture04.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture05.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture06.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture07.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture08.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture09.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture10.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture11.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R1/capture12.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture00.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture01.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture02.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture03.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture04.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture05.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture06.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture07.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture08.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture09.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture10.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture11.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R2/capture12.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture00.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture01.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture02.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture03.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture04.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture05.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture06.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture07.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture08.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture09.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture10.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture11.txt
+./topology_replay_v1/bundles/cases/enriched/inputs/snapshots/T00/R3/capture12.txt
+./topology_replay_v1/cis_lab_replay.py
+./topology_replay_v1/extract_cis.py
+./topology_replay_v1/historical_local.log
+./topology_replay_v1/inputs/R1.cfg
+./topology_replay_v1/inputs/R2.cfg
+./topology_replay_v1/inputs/R3.cfg
+./topology_replay_v1/inputs/topology.json
+./topology_replay_v1/ndts_runner.py
+./topology_replay_v1/qualification.py
+./topology_replay_v1/qualification_policy.json
+./topology_replay_v1/reference/R1/02_normalisation_ir.json
+./topology_replay_v1/reference/R1/cis_audit.json
+./topology_replay_v1/reference/R1/lab_profile.json
+./topology_replay_v1/reference/R1/lab_profile_enriched.json
+./topology_replay_v1/reference/R1/parsing.json
+./topology_replay_v1/reference/R2/02_normalisation_ir.json
+./topology_replay_v1/reference/R2/cis_audit.json
+./topology_replay_v1/reference/R2/lab_profile.json
+./topology_replay_v1/reference/R2/lab_profile_enriched.json
+./topology_replay_v1/reference/R2/parsing.json
+./topology_replay_v1/reference/R3/02_normalisation_ir.json
+./topology_replay_v1/reference/R3/cis_audit.json
+./topology_replay_v1/reference/R3/lab_profile.json
+./topology_replay_v1/reference/R3/lab_profile_enriched.json
+./topology_replay_v1/reference/R3/parsing.json
+./topology_replay_v1/reference/baseline_audit.json
+./topology_replay_v1/reference/baseline_ir.json
+./topology_replay_v1/reference/baseline_summary.json
+./topology_replay_v1/run.py
+./topology_replay_v1/run_bridge.sh
+./topology_replay_v1/run_final.sh
+./topology_replay_v1/supplement/R1/show_cdp.txt
+./topology_replay_v1/supplement/R2/show_cdp.txt
+./topology_replay_v1/supplement/R3/show_cdp.txt
+./web/README_INTEGRATION.md
+./web/admin_review/__init__.py
+./web/admin_review/__main__.py
+./web/admin_review/core.py
+./web/admin_review/documentary.py
+./web/admin_review/dynamic.py
+./web/admin_review/dynamic_cli.py
+./web/admin_review/question_catalog.json
+./web/audit_cli.py
+./web/audit_engine/__init__.py
+./web/audit_engine/benchmark_importer.py
+./web/audit_engine/cis15_engine.py
+./web/audit_engine/cis15_extended_checks.py
+./web/audit_engine/cis15_phase5_checks.py
+./web/audit_engine/cis90_aaa.py
+./web/audit_engine/cis90_all.py
+./web/audit_engine/ir_inventory.py
+./web/audit_engine/network_coherence.py
+./web/audit_engine/operational_evidence.py
+./web/audit_engine/rule_engine.py
+./web/audit_engine/show_evidence.py
+./web/benchmark_terminal_10/README.md
+./web/benchmark_terminal_10/configs/NG-N01/nginx.conf
+./web/benchmark_terminal_10/configs/NG-N01/sites.conf
+./web/benchmark_terminal_10/configs/NG-N02/nginx.conf
+./web/benchmark_terminal_10/configs/NG-N02/sites.conf
+./web/benchmark_terminal_10/configs/NG-N03/nginx.conf
+./web/benchmark_terminal_10/configs/NG-N03/sites.conf
+./web/benchmark_terminal_10/configs/NG-N04/nginx.conf
+./web/benchmark_terminal_10/configs/NG-N04/sites.conf
+./web/benchmark_terminal_10/configs/NG-N05/nginx.conf
+./web/benchmark_terminal_10/configs/NG-N05/sites.conf
+./web/benchmark_terminal_10/configs/SQ-N01/squid.conf
+./web/benchmark_terminal_10/configs/SQ-N02/squid.conf
+./web/benchmark_terminal_10/configs/SQ-N03/squid.conf
+./web/benchmark_terminal_10/configs/SQ-N04/squid.conf
+./web/benchmark_terminal_10/configs/SQ-N05/squid.conf
+./web/benchmark_terminal_10/manifest.json
+./web/benchmark_terminal_10/reference_report.json
+./web/benchmark_terminal_10/run.py
+./web/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_extended_lab.json
+./web/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_lab.json
+./web/benchmarks/rules/cisco_ios/cis_ios15_v4.1.1_phase5_lab.json
+./web/benchmarks/rules/cisco_ios/demo_rules.json
+./web/cis90_etape1_referentiel/CIS90_87_FORMALISATION_COMPLETE.json
+./web/cisco_defaults/__init__.py
+./web/cisco_defaults/__main__.py
+./web/cisco_defaults/aaa_candidate.py
+./web/cisco_defaults/activation_policy.py
+./web/cisco_defaults/applicability_resolver.py
+./web/cisco_defaults/boolean_resolver.py
+./web/cisco_defaults/cli_review.py
+./web/cisco_defaults/cli_review_v3.py
+./web/cisco_defaults/context.py
+./web/cisco_defaults/dependency_resolver.py
+./web/cisco_defaults/effective_resolver.py
+./web/cisco_defaults/evaluators_final.py
+./web/cisco_defaults/evidence_resolver.py
+./web/cisco_defaults/family_candidates.py
+./web/cisco_defaults/final_engine.py
+./web/cisco_defaults/flask_bridge.py
+./web/cisco_defaults/inheritance_resolver.py
+./web/cisco_defaults/integration_contract.py
+./web/cisco_defaults/ios15_defaults.json
+./web/cisco_defaults/numeric_resolver.py
+./web/cisco_defaults/ospf_complete.py
+./web/cisco_defaults/registry.py
+./web/cisco_defaults/resolver_final.py
+./web/cisco_defaults/routing_complete.py
+./web/cisco_defaults/shadow_audit.py
+./web/cisco_defaults/textual_resolver.py
+./web/cisco_defaults/verdict_guard.py
+./web/cisco_defaults/verdicts_final.py
+./web/config_merger/__init__.py
+./web/config_merger/cli.py
+./web/config_merger/engine.py
+./web/dependencies/__init__.py
+./web/dependencies/advanced_services.py
+./web/dependencies/global_validation.py
+./web/dependencies/interfaces.py
+./web/dependencies/management.py
+./web/dependencies/monitoring.py
+./web/dependencies/policies.py
+./web/dependencies/routing.py
+./web/dependencies/routing_auth.py
+./web/dependencies/source_ios15.py
+./web/launch_netaudit.py
+./web/netaudit_proxy/__init__.py
+./web/netaudit_proxy/reports.py
+./web/netaudit_proxy/uploads.py
+./web/netaudit_proxy/web.py
+./web/netaudit_proxy/worker.py
+./web/normalizer/README.md
+./web/normalizer/__init__.py
+./web/normalizer/common/README.md
+./web/normalizer/common/__init__.py
+./web/normalizer/common/absence.py
+./web/normalizer/common/addresses.py
+./web/normalizer/common/collections.py
+./web/normalizer/common/configured.py
+./web/normalizer/common/contexts.py
+./web/normalizer/common/validation.py
+./web/normalizer/domains/README.md
+./web/normalizer/domains/__init__.py
+./web/normalizer/domains/aaa_administration.py
+./web/normalizer/domains/acl.py
+./web/normalizer/domains/cisco_features.py
+./web/normalizer/domains/interfaces.py
+./web/normalizer/domains/nat.py
+./web/normalizer/domains/nat_validation.py
+./web/normalizer/domains/pki.py
+./web/normalizer/domains/policies.py
+./web/normalizer/domains/qos.py
+./web/normalizer/domains/routing/README.md
+./web/normalizer/domains/routing/__init__.py
+./web/normalizer/domains/routing/authentication.py
+./web/normalizer/domains/routing/bgp.py
+./web/normalizer/domains/routing/eigrp.py
+./web/normalizer/domains/routing/key_chains.py
+./web/normalizer/domains/routing/ospf.py
+./web/normalizer/domains/routing/prefix_lists.py
+./web/normalizer/domains/routing/rip.py
+./web/normalizer/domains/routing/static_routes.py
+./web/normalizer/domains/routing/vrf.py
+./web/normalizer/domains/services.py
+./web/normalizer/domains/vpn.py
+./web/normalizer/engine.py
+./web/normalizer/serialization.py
+./web/parser/README.md
+./web/parser/__init__.py
+./web/parser/admin_context.py
+./web/parser/admin_secrets.py
+./web/parser/eigrp_commands.py
+./web/parser/eigrp_context.py
+./web/parser/inventory.py
+./web/parser/platform.py
+./web/parser/routing_secrets.py
+./web/parser/run_ttp.py
+./web/parser/validation.py
+./web/parsers/cis_f01_f07.py
+./web/parsers/cis_f08_f15.py
+./web/parsers/cisco_parser.py
+./web/parsers/import_independent/verify_independent_config.py
+./web/proxy_engine/6NLG_PROXY_AUDIT_FINAL_V3.py
+./web/proxy_engine/benchmark_complex_10/NG-C01/nginx.conf
+./web/proxy_engine/benchmark_complex_10/NG-C01/sites.conf
+./web/proxy_engine/benchmark_complex_10/NG-C02/nginx.conf
+./web/proxy_engine/benchmark_complex_10/NG-C02/sites.conf
+./web/proxy_engine/benchmark_complex_10/NG-C03/nginx.conf
+./web/proxy_engine/benchmark_complex_10/NG-C03/sites.conf
+./web/proxy_engine/benchmark_complex_10/NG-C04/nginx.conf
+./web/proxy_engine/benchmark_complex_10/NG-C04/sites.conf
+./web/proxy_engine/benchmark_complex_10/NG-C05/nginx.conf
+./web/proxy_engine/benchmark_complex_10/NG-C05/sites.conf
+./web/proxy_engine/benchmark_complex_10/README.md
+./web/proxy_engine/benchmark_complex_10/SQ-C01/access.conf
+./web/proxy_engine/benchmark_complex_10/SQ-C01/squid.conf
+./web/proxy_engine/benchmark_complex_10/SQ-C02/squid.conf
+./web/proxy_engine/benchmark_complex_10/SQ-C03/squid.conf
+./web/proxy_engine/benchmark_complex_10/SQ-C04/squid.conf
+./web/proxy_engine/benchmark_complex_10/SQ-C05/squid.conf
+./web/proxy_engine/benchmark_complex_10/manifest.json
+./web/proxy_engine/benchmark_complex_10/reference_report.json
+./web/proxy_engine/proxy_audit_validation/README.md
+./web/proxy_engine/proxy_audit_validation/acl_partition.py
+./web/proxy_engine/proxy_audit_validation/after.json
+./web/proxy_engine/proxy_audit_validation/audit.py
+./web/proxy_engine/proxy_audit_validation/baseline_131.json
+./web/proxy_engine/proxy_audit_validation/benchmark.py
+./web/proxy_engine/proxy_audit_validation/catalog.json
+./web/proxy_engine/proxy_audit_validation/foundations.py
+./web/proxy_engine/proxy_audit_validation/generate_proxy_configs.py
+./web/proxy_engine/proxy_audit_validation/legacy.py
+./web/proxy_engine/proxy_audit_validation/normalize_proxy_v4.py
+./web/proxy_engine/proxy_audit_validation/normalize_proxy_v5.py
+./web/proxy_engine/proxy_audit_validation/parse_normalize_proxy_v3.py
+./web/proxy_engine/proxy_audit_validation/policy.json
+./web/proxy_engine/proxy_audit_validation/reference_audit_report.json
+./web/proxy_engine/proxy_audit_validation/reference_repair_report.json
+./web/proxy_engine/proxy_audit_validation/repair_corpus.py
+./web/proxy_engine/proxy_audit_validation/test_corrections.py
+./web/proxy_engine/proxy_audit_validation/test_integrated.py
+./web/proxy_engine/proxy_audit_validation/validation_summary.json
+./web/proxy_engine/proxy_crypto_patch/README.md
+./web/proxy_engine/proxy_crypto_patch/crypto_check.py
+./web/proxy_engine/proxy_crypto_patch/reference_benchmark.json
+./web/proxy_engine/proxy_crypto_patch/test_crypto.py
+./web/requirements-web.txt
+./web/schemas/COMPATIBILITE.md
+./web/schemas/README.md
+./web/schemas/__init__.py
+./web/schemas/router_contract_v1.py
+./web/schemas/router_contract_v1.schema.json
+./web/templates/README.md
+./web/templates/cisco_ios/acl_extended.ttp
+./web/templates/cisco_ios/acl_standard.ttp
+./web/templates/cisco_ios/advanced/isis.ttp
+./web/templates/cisco_ios/advanced/layer2.ttp
+./web/templates/cisco_ios/advanced/mpls.ttp
+./web/templates/cisco_ios/advanced/multicast.ttp
+./web/templates/cisco_ios/advanced/pki.ttp
+./web/templates/cisco_ios/advanced/qos.ttp
+./web/templates/cisco_ios/bgp.ttp
+./web/templates/cisco_ios/interfaces.ttp
+./web/templates/cisco_ios/interfaces/eigrp.ttp
+./web/templates/cisco_ios/ospf.ttp
+./web/templates/cisco_ios/policies.ttp
+./web/templates/cisco_ios/prefix.ttp
+./web/templates/cisco_ios/routes.ttp
+./web/templates/cisco_ios/routing/eigrp.ttp
+./web/templates/cisco_ios/routing/key_chains.ttp
+./web/templates/cisco_ios/routing/rip.ttp
+./web/templates/cisco_ios/services/aaa.ttp
+./web/templates/cisco_ios/services/administration.ttp
+./web/templates/cisco_ios/services/call_home.ttp
+./web/templates/cisco_ios/services/dhcp.ttp
+./web/templates/cisco_ios/services/dns.ttp
+./web/templates/cisco_ios/services/flow_telemetry.ttp
+./web/templates/cisco_ios/services/logging.ttp
+./web/templates/cisco_ios/services/network.ttp
+./web/templates/cisco_ios/services/ntp.ttp
+./web/templates/cisco_ios/services/snmp.ttp
+./web/templates/cisco_ios/services/system.ttp
+./web/templates/cisco_ios/services/voice.ttp
+./web/templates/cisco_ios/services/wan_access.ttp
+./web/templates/cisco_ios/vrf.ttp
+./web/templates/rule_metadata.json
+./web/templates/upstream/cisco_ios_show_running_config_pipe_include_source_static.txt
+./web/templates/upstream/cisco_ios_show_running_config_pipe_section_interface.txt
+./web/templates/upstream/cisco_ios_show_running_config_pipe_section_router_bgp.txt
+./web/templates/upstream/cisco_ios_show_running_config_pipe_section_vrf.txt
+./web/tests/__init__.py
+./web/tests/cisco_ir_lab.json
+./web/tests/test_complementarity_http.py
+./web/tests/test_integration_offline.py
+./web/tests/test_web_integration.py
+./web/validation_integration/integrite_moteurs.json
+./web/validation_integration/non_regression_proxy.json
+./web/validation_integration/tests_hors_serveur.txt
+./web/webapp_cis90_v2/DIAGNOSTIC_3_CONFIGS.md
+./web/webapp_cis90_v2/README.md
+./web/webapp_cis90_v2/README_DESIGN_HERITAGE.md
+./web/webapp_cis90_v2/README_RAPPORTS_RESUMES.md
+./web/webapp_cis90_v2/README_RAPPORT_UNIFIE_COMMANDES.md
+./web/webapp_cis90_v2/__init__.py
+./web/webapp_cis90_v2/__main__.py
+./web/webapp_cis90_v2/adaptive_reports.py
+./web/webapp_cis90_v2/app.py
+./web/webapp_cis90_v2/display.py
+./web/webapp_cis90_v2/evidence_guidance.py
+./web/webapp_cis90_v2/fusion_workflow.py
+./web/webapp_cis90_v2/mv09_workspace.py
+./web/webapp_cis90_v2/nat_report.py
+./web/webapp_cis90_v2/review_workflow.py
+./web/webapp_cis90_v2/source_catalog.py
+./web/webapp_cis90_v2/static/css/app.css
+./web/webapp_cis90_v2/static/css/diagnostics.css
+./web/webapp_cis90_v2/static/css/mv09_workspace.css
+./web/webapp_cis90_v2/static/css/netaudit_legacy_theme.css
+./web/webapp_cis90_v2/static/css/proxy.css
+./web/webapp_cis90_v2/static/css/source_browser.css
+./web/webapp_cis90_v2/static/css/unknown_workflow.css
+./web/webapp_cis90_v2/static/css/v6.css
+./web/webapp_cis90_v2/static/css/vendor_unified.css
+./web/webapp_cis90_v2/static/js/app.js
+./web/webapp_cis90_v2/static/js/mv09_workspace.js
+./web/webapp_cis90_v2/static/js/proxy.js
+./web/webapp_cis90_v2/static/js/source_browser.js
+./web/webapp_cis90_v2/static/js/unknown_workflow.js
+./web/webapp_cis90_v2/static/js/vendor_unified.js
+./web/webapp_cis90_v2/summary_reports.py
+./web/webapp_cis90_v2/templates/index.html
+./web/webapp_cis90_v2/templates/mv09_workspace.html
+./web/webapp_cis90_v2/templates/proxy_index.html
+./web/webapp_cis90_v2/templates/report.html
+./web/webapp_cis90_v2/templates/report_final.html
+./web/webapp_cis90_v2/templates/report_summary.html
+./web/webapp_cis90_v2/templates/source_browser.html
+./web/webapp_cis90_v2/templates/vendor_selector.html
+./web/webapp_cis90_v2/two_phase_reports.py
+
+===== POINT D'ENTREE MAIN.PY =====
+"""Point d'entrée local 6NLG; délégation aux moteurs natifs."""
+import argparse, os, subprocess, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent
+def main():
+    p = argparse.ArgumentParser()
+    s = p.add_subparsers(dest="command", required=True)
+    w = s.add_parser("web"); w.add_argument("--port", type=int, default=5050)
+    a = s.add_parser("audit"); a.add_argument("config", type=Path)
+    a.add_argument("--vendor", choices=["auto","cisco","fortios","fortinet","juniper","squid","nginx"], default="auto")
+    a.add_argument("--out", type=Path, required=True)
+    a.add_argument("--scope", choices=["partial","complete"], default="partial")
+    a.add_argument("--profile", choices=["actual","lab"], default="actual")
+
+    # Complementarite multiconstructeur
+    a.add_argument("--evidence", type=Path)
+    a.add_argument("--device-id")
+    a.add_argument("--lab-fixture")
+
+    # Complementarite Cisco native
+    a.add_argument("--operational", type=Path)
+    a.add_argument("--attestation", type=Path)
+    a.add_argument("--defaults", type=Path)
+    a.add_argument("--lab-profile", type=Path)
+    a.add_argument("--declare-complete", action="store_true")
+    a.add_argument("--assume-ios15-defaults", action="store_true")
+    a.add_argument("--cis-mode",
+                   choices=["partial", "complete", "both"],
+                   default="partial")
+
+    b = s.add_parser("bundle"); b.add_argument("--root", type=Path, required=True); b.add_argument("--case", required=True); b.add_argument("--as-of", required=True); b.add_argument("--out", type=Path, required=True)
+    t = s.add_parser(
+        "topology",
+        help="Qualification topologique Cisco CIS/NDTS LAB"
+    )
+
+    modes = t.add_mutually_exclusive_group()
+    modes.add_argument("--full", action="store_true")
+    modes.add_argument("--reference-ir", action="store_true")
+
+    t.add_argument("--out", type=Path)
+
+    x = p.parse_args()
+    env = dict(os.environ, NETAUDIT_MV08_CLI=str(ROOT/"engines/netaudit.py"), PYTHONDONTWRITEBYTECODE="1")
+
+    if x.command == "audit":
+
+        multi = any([
+            x.evidence,
+            x.device_id,
+            x.lab_fixture
+        ])
+
+        cisco = any([
+            x.operational,
+            x.attestation,
+            x.defaults,
+            x.lab_profile,
+            x.declare_complete,
+            x.assume_ios15_defaults,
+            x.cis_mode != "partial"
+        ])
+
+        if multi or cisco:
+
+            if x.scope != "partial" or x.profile != "actual":
+                p.error("Options scope/profile reservees au proxy")
+
+            if not x.config.is_file():
+                p.error("Configuration introuvable")
+
+            if x.out.exists():
+                p.error("Le dossier de sortie existe deja")
+
+            if multi and cisco:
+                p.error("Options Cisco et MV06D incompatibles")
+
+            if multi:
+
+                if x.vendor not in (
+                    "fortios", "fortinet", "juniper"
+                ):
+                    p.error("Preciser FortiOS ou Juniper")
+
+                if bool(x.evidence) != bool(x.device_id):
+                    p.error("--evidence et --device-id requis ensemble")
+
+                if x.evidence and not x.evidence.is_dir():
+                    p.error("Dossier de preuves introuvable")
+
+                vendor = (
+                    "fortinet"
+                    if x.vendor == "fortios"
+                    else x.vendor
+                )
+
+                cmd = [
+                    str(ROOT / "engines/netaudit.py"),
+                    "config",
+                    str(x.config.resolve()),
+                    "--vendor", vendor,
+                    "--out", str(x.out.resolve())
+                ]
+
+                if x.evidence:
+                    cmd += [
+                        "--evidence", str(x.evidence.resolve()),
+                        "--device-id", x.device_id
+                    ]
+
+                if x.lab_fixture:
+                    cmd += ["--lab-fixture", x.lab_fixture]
+
+                return subprocess.call(
+                    [sys.executable, *cmd],
+                    cwd=ROOT,
+                    env=env
+                )
+
+            if cisco:
+
+                if x.vendor != "cisco":
+                    p.error("Options reservees a Cisco")
+
+                engine = ROOT / "engines/cisco_final/engine"
+
+                cmd = [
+                    str(engine / "audit_cli.py"),
+                    "--config", str(x.config.resolve()),
+                    "--mode", x.cis_mode,
+                    "--out", str(x.out.resolve())
+                ]
+
+                for flag, value in (
+                    ("--operational", x.operational),
+                    ("--attestation", x.attestation),
+                    ("--defaults", x.defaults),
+                    ("--lab-profile", x.lab_profile)
+                ):
+                    if value:
+                        if not value.is_file():
+                            p.error("Fichier introuvable : " + str(value))
+                        cmd += [flag, str(value.resolve())]
+
+                if x.declare_complete:
+                    cmd.append("--declare-complete")
+
+                if x.assume_ios15_defaults:
+                    cmd.append("--assume-ios15-defaults")
+
+                return subprocess.call(
+                    [sys.executable, *cmd],
+                    cwd=engine,
+                    env=env
+                )
+
+    if x.command == "topology":
+
+        launcher = ROOT / "topology_replay_v1/run_final.sh"
+
+        if not launcher.is_file():
+            p.error("Module topologique introuvable")
+
+        results = (
+            x.out.resolve()
+            if x.out
+            else ROOT / "outputs/topology"
+        )
+
+        results.mkdir(parents=True, exist_ok=True)
+
+        env["NETAUDIT_PYTHON"] = sys.executable
+        env["NETAUDIT_RESULTS_DIR"] = str(results)
+        env["NETAUDIT_EXPORT_DIR"] = str(results)
+
+        mode = (
+            "--reference-ir"
+            if x.reference_ir
+            else "--full"
+        )
+
+        return subprocess.call(
+            [
+                "bash",
+                str(launcher),
+                str(ROOT / "engines"),
+                mode
+            ],
+            cwd=ROOT,
+            env=env
+        )
+
+    if x.command == "web":
+        cmd = [str(ROOT/"web/launch_netaudit.py"), "--port", str(x.port)]
+    elif x.command == "bundle":
+        joint = ROOT/"engines/cisco/joint/engines"
+        missing = [n for n in ("cis_qualification.zip","ndts_qualification.zip") if not (joint/n).is_file()]
+        if missing: p.error("Archives NDTS manquantes : "+", ".join(missing))
+        cmd = [str(ROOT/"engines/netaudit.py"), "bundle", "--root", str(x.root.resolve()), "--case", x.case, "--as-of", x.as_of, "--out", str(x.out.resolve())]
+    elif x.vendor in ("squid","nginx"):
+        src=x.config.resolve()
+        if not src.is_file(): p.error("Configuration introuvable")
+        out=x.out.resolve(); out.mkdir(parents=True, exist_ok=False)
+        cmd=[str(ROOT/"web/netaudit_proxy/worker.py"),"--root",str(src.parent),"--entry",str(src),"--vendor",x.vendor,"--scope",x.scope,"--profile",x.profile,"--out",str(out/"audit.json")]
+    else:
+        if x.scope!="partial" or x.profile!="actual": p.error("Options scope/profile réservées au proxy; utiliser le CLI natif pour les autres modes.")
+        cmd=[str(ROOT/"engines/netaudit.py"),"config",str(x.config.resolve()),"--vendor","fortinet" if x.vendor=="fortios" else x.vendor,"--out",str(x.out.resolve())]
+    return subprocess.call([sys.executable,*cmd],cwd=ROOT,env=env)
+if __name__=="__main__": raise SystemExit(main())

@@ -1,0 +1,121 @@
+Distribution SHA-256 OK : 2553 fichiers
+104
+{'case': 'temporal', 'status': 'PASS', 'temporal_instances': 10, 'same_capture': False, 'cis_targets': 1}
+{'case': 'ssh_aligned_secure', 'status': 'PASS', 'ndts_expected': 'PASS', 'ndts_obtained': 'PASS', 'cis_expected': 'PASS', 'cis_obtained': None, 'same_capture': False, 'cis_raw_tested': False, 'missing_cfg_tested': False}
+{'case': 'ssh_aligned_insecure', 'status': 'PASS', 'ndts_expected': 'FAIL', 'ndts_obtained': 'FAIL', 'cis_expected': 'FAIL', 'cis_obtained': None, 'same_capture': False, 'cis_raw_tested': False, 'missing_cfg_tested': False}
+{'case': 'ssh_runtime_drift', 'status': 'PASS', 'ndts_expected': 'FAIL', 'ndts_obtained': 'FAIL', 'cis_expected': 'PASS', 'cis_obtained': None, 'same_capture': False, 'cis_raw_tested': False, 'missing_cfg_tested': False}
+{'case': 'ssh_missing_runtime', 'status': 'PASS', 'ndts_expected': 'UNKNOWN', 'ndts_obtained': 'UNKNOWN', 'cis_expected': 'PASS', 'cis_obtained': None, 'same_capture': False, 'cis_raw_tested': False, 'missing_cfg_tested': False}
+{'case': 'ssh_missing_config', 'status': 'PASS', 'ndts_expected': 'PASS', 'ndts_obtained': 'PASS', 'cis_expected': 'UNKNOWN', 'cis_obtained': 'UNKNOWN', 'same_capture': False, 'cis_raw_tested': False, 'missing_cfg_tested': True}
+{'case': 'tampered_input', 'status': 'PASS', 'rejected': True, 'reason': 'capture digest mismatch'}
+{'case': 'cis_ir_ssh_probes', 'status': 'PASS', 'cases': [{'version': 2, 'expected': 'PASS', 'actual': 'PASS', 'status': 'PASS', 'scope': 'SYNTHETIC_IR_ONLY'}, {'version': 1, 'expected': 'FAIL', 'actual': 'FAIL', 'status': 'PASS', 'scope': 'SYNTHETIC_IR_ONLY'}, {'version': None, 'expected': 'UNKNOWN', 'actual': 'UNKNOWN', 'status': 'PASS', 'scope': 'SYNTHETIC_IR_ONLY'}]}
+{
+  "status": "P6C_LOCAL_COMPONENT_SMOKE_PASS",
+  "local_only": true,
+  "tests": 8,
+  "matches": 8,
+  "same_capture_cases": 0,
+  "oracle_sha256": "966c5024b599ecb148c9b00aa0f1f55162142de2e0e7bc64ef643c2df4957986",
+  "duration_seconds": 48.838,
+  "results": [
+    {
+      "case": "temporal",
+      "status": "PASS",
+      "temporal_instances": 10,
+      "same_capture": false,
+      "cis_targets": 1
+    },
+    {
+      "case": "ssh_aligned_secure",
+      "status": "PASS",
+      "ndts_expected": "PASS",
+      "ndts_obtained": "PASS",
+      "cis_expected": "PASS",
+      "cis_obtained": null,
+      "same_capture": false,
+      "cis_raw_tested": false,
+      "missing_cfg_tested": false
+    },
+    {
+      "case": "ssh_aligned_insecure",
+      "status": "PASS",
+      "ndts_expected": "FAIL",
+      "ndts_obtained": "FAIL",
+      "cis_expected": "FAIL",
+      "cis_obtained": null,
+      "same_capture": false,
+      "cis_raw_tested": false,
+      "missing_cfg_tested": false
+    },
+    {
+      "case": "ssh_runtime_drift",
+      "status": "PASS",
+      "ndts_expected": "FAIL",
+      "ndts_obtained": "FAIL",
+      "cis_expected": "PASS",
+      "cis_obtained": null,
+      "same_capture": false,
+      "cis_raw_tested": false,
+      "missing_cfg_tested": false
+    },
+    {
+      "case": "ssh_missing_runtime",
+      "status": "PASS",
+      "ndts_expected": "UNKNOWN",
+      "ndts_obtained": "UNKNOWN",
+      "cis_expected": "PASS",
+      "cis_obtained": null,
+      "same_capture": false,
+      "cis_raw_tested": false,
+      "missing_cfg_tested": false
+    },
+    {
+      "case": "ssh_missing_config",
+      "status": "PASS",
+      "ndts_expected": "PASS",
+      "ndts_obtained": "PASS",
+      "cis_expected": "UNKNOWN",
+      "cis_obtained": "UNKNOWN",
+      "same_capture": false,
+      "cis_raw_tested": false,
+      "missing_cfg_tested": true
+    },
+    {
+      "case": "tampered_input",
+      "status": "PASS",
+      "rejected": true,
+      "reason": "capture digest mismatch"
+    },
+    {
+      "case": "cis_ir_ssh_probes",
+      "status": "PASS",
+      "cases": [
+        {
+          "version": 2,
+          "expected": "PASS",
+          "actual": "PASS",
+          "status": "PASS",
+          "scope": "SYNTHETIC_IR_ONLY"
+        },
+        {
+          "version": 1,
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "status": "PASS",
+          "scope": "SYNTHETIC_IR_ONLY"
+        },
+        {
+          "version": null,
+          "expected": "UNKNOWN",
+          "actual": "UNKNOWN",
+          "status": "PASS",
+          "scope": "SYNTHETIC_IR_ONLY"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Local mode uses CIS on separate synthetic IR, not shared raw input.",
+    "WSL joint mode uses official TTP and exact same manifest-bound CFG bytes.",
+    "Targeted synthetic tests, not blind independent qualification of all 200 controls."
+  ]
+}

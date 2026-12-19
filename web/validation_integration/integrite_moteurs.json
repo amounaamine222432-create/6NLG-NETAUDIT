@@ -1,0 +1,8 @@
+{
+  "cisco_core_files_identical": 150,
+  "changed": [],
+  "proxy_final_v3_identical": true,
+  "proxy_engine_source_identical": true,
+  "proxy_import_oracles": "53/53",
+  "http_tests": "NOT_RUN_DEPENDENCIES_MISSING"
+}

@@ -1,0 +1,198 @@
+{
+  "schema": "6nlg.cis90.aaa.semantic_spec.v1",
+  "status": "FORMALIZED_FOR_REVIEW_NOT_EXECUTABLE",
+  "scope": "Famille 1.1, 11 contrôles; moteur CIS non modifié",
+  "preconditions": [
+    "RouterContractV1.validated",
+    "source_config_complete signal explicite",
+    "last effective definition resolved",
+    "partial != absent"
+  ],
+  "decision_priority": [
+    "UNKNOWN si état partiel/ambigu ou dépendance inconnue",
+    "FAIL si contradiction établie dans un périmètre complet",
+    "PASS si tous critères applicables sont démontrés",
+    "NOT_APPLICABLE exclusivement sur preuve d'inapplicabilité"
+  ],
+  "rules": [
+    {
+      "cis_id": "1.1.1",
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "positive_expected": "PASS si enabled=true, dernière définition applicable aaa new-model",
+      "contrary_expected": "FAIL si enabled=false, notamment no aaa new-model",
+      "absent_complete_expected": "FAIL si AAA explicitement absent et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [],
+      "interpretation_note": "Respecter la dernière commande effective et le contexte global.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.2",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif",
+      "contrary_expected": "FAIL si toutes les listes login sont removed, vides ou AAA désactivé",
+      "absent_complete_expected": "FAIL si aucune liste login et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Si method=group avec référence nommée: vérifier groupe AAA et serveurs déclarés; protocole group radius/tacacs distinct d'un nom."
+      ],
+      "interpretation_note": "La simple présence de la commande répond au test textuel CIS; la résolution des serveurs constitue une vérification 6NLG distincte.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.3",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif",
+      "contrary_expected": "FAIL si enable default supprimé, sans méthodes utilisables, ou AAA désactivé",
+      "absent_complete_expected": "FAIL si aucune liste enable default avec configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Vérifier séparément tout groupe AAA référencé; ne pas confondre authentication enable avec authentication login."
+      ],
+      "interpretation_note": "La vérification de dépendance est une exigence de cohérence 6NLG supplémentaire.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.4",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé)",
+      "contrary_expected": "FAIL si console présente avec méthode locale/line_password, liste absente ou supprimée",
+      "absent_complete_expected": "FAIL si console présente sans login authentication en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Résoudre method_list dans les listes service=login; résolution absente du helper VTY existant pour console."
+      ],
+      "interpretation_note": "Le nom IOS 'con 0' peut être normalisé en 'console'; examiner tous les blocs console effectifs.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.5",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée",
+      "contrary_expected": "FAIL si TTY applicable utilise une autre méthode ou une référence login non déclarée",
+      "absent_complete_expected": "UNKNOWN si aucune ligne TTY n'est observée sans preuve d'applicabilité; N/A seulement si absence matérielle établie",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Résoudre les listes login pour chaque TTY; ne pas utiliser effective_vty pour TTY."
+      ],
+      "interpretation_note": "Le périmètre des lignes TTY doit être explicitement déterminé; l'absence de TTY n'implique pas automatiquement PASS.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.6",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "positive_expected": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue",
+      "contrary_expected": "FAIL si une VTY effective omet la sélection AAA, référence une liste supprimée/manquante ou utilise une autre méthode",
+      "absent_complete_expected": "FAIL si VTY déclarées sans login authentication et configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Utiliser dependencies.management.effective_vty; gérer plages VTY superposées, la dernière redéfinition et statut RESOLVED/MISSING/UNKNOWN."
+      ],
+      "interpretation_note": "Le contrôle doit couvrir les VTY effectives, pas seulement la présence d'une seule ligne login authentication.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.7",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si existe service=commands, privilege_level=15, local_setting=configured, accounting_mode=start-stop|stop-only|wait-start et méthodes valides",
+      "contrary_expected": "FAIL si seulement niveau différent de 15, mode none, liste removed ou groupe manifestement manquant",
+      "absent_complete_expected": "FAIL si aucune liste accounting commands 15 en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Pour method=group, résoudre le nom du groupe AAA et ses serveurs; distinguer sélecteur radius/tacacs."
+      ],
+      "interpretation_note": "Les modes exacts admis doivent être rapprochés des commandes Audit et de la politique projet.",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.8",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie",
+      "contrary_expected": "FAIL si service=connection supprimé, mode none ou destination explicitement invalide",
+      "absent_complete_expected": "FAIL si aucune liste accounting connection dans configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler les références de groupes et de serveurs AAA pour la méthode utilisée."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.9",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si toutes les listes exec sont removed, none ou ont des références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting exec en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.10",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si listes network removed, none ou seulement références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting network en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    },
+    {
+      "cis_id": "1.1.11",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "positive_expected": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable",
+      "contrary_expected": "FAIL si listes system removed, none ou seulement références invalides",
+      "absent_complete_expected": "FAIL si aucune liste accounting system en configuration complète",
+      "partial_or_indeterminate_expected": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine",
+      "dependency_checks_6nlg": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "interpretation_note": "",
+      "not_applicable": "Non retenu par défaut: nécessité d'une justification explicite propre au contrôle",
+      "source_provenance": "CIS Audit vérifie la présence de commande; dépendances et scénarios partiels sont des renforcements 6NLG"
+    }
+  ]
+}

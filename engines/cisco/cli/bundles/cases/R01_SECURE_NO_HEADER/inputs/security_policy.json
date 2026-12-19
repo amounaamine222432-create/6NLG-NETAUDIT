@@ -1,0 +1,39 @@
+{
+  "rule_bindings": {
+    "NDTS-8.1": [
+      {
+        "key": [
+          "R01-SECURE"
+        ],
+        "required": true,
+        "allowed_versions": [
+          2
+        ]
+      }
+    ],
+    "NDTS-2.5": [
+      {
+        "key": [
+          "R01-SECURE",
+          "GigabitEthernet0/0"
+        ],
+        "required": true,
+        "expected_state": [
+          "up",
+          "up"
+        ]
+      }
+    ],
+    "NDTS-8.7": [
+      {
+        "key": [
+          "R01-SECURE"
+        ],
+        "required": true,
+        "allowed_sources": [
+          "192.0.2.101"
+        ]
+      }
+    ]
+  }
+}

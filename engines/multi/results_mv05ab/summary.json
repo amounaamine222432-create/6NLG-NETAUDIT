@@ -1,0 +1,56 @@
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "lab": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "lab": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 97,
+      "PASS": 47,
+      "FAIL": 2
+    },
+    "lab": {
+      "MANUAL": 32,
+      "UNKNOWN": 78,
+      "PASS": 49,
+      "NA": 17,
+      "FAIL": 2
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 122,
+      "PASS": 3,
+      "FAIL": 21
+    },
+    "lab": {
+      "MANUAL": 32,
+      "UNKNOWN": 109,
+      "PASS": 4,
+      "FAIL": 21,
+      "NA": 12
+    }
+  }
+}

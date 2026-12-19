@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/p6c-qual-runtime-rghwr7my/p5/pipeline.py", line 108, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/tmp/p6c-qual-runtime-rghwr7my/p5/pipeline.py", line 104, in main
+    r=execute(a.root,a.case,dt.datetime.fromisoformat(a.as_of));a.out.mkdir(parents=True,exist_ok=False)
+  File "/tmp/p6c-qual-runtime-rghwr7my/p5/pipeline.py", line 91, in execute
+    parsed,ir,report=read_manifest(root,case);p4=resolve_extended(ir,root,as_of);audit=run(ir,p4)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/tmp/p6c-qual-runtime-rghwr7my/p5/pipeline.py", line 63, in read_manifest
+    if sha(raw)!=row['sha256']:raise ValueError('capture digest mismatch')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: capture digest mismatch

@@ -1,0 +1,66 @@
+{
+  "complete_incomplete_irs": {
+    "squid": {
+      "complete": 107,
+      "incomplete": 11
+    },
+    "nginx": {
+      "complete": 108,
+      "incomplete": 28
+    }
+  },
+  "unknown_by_context": {
+    "complete": 13,
+    "incomplete": 1172
+  },
+  "unknown_complete_by_rule": {
+    "4.1.5": 13
+  },
+  "synthetic_raw_count": 200,
+  "synthetic_unique_raw_count": 192,
+  "duplicate_groups": [
+    [
+      "SQ-T04-07",
+      "SQ-T08-07"
+    ],
+    [
+      "SQ-T04-02",
+      "SQ-T08-02"
+    ],
+    [
+      "SQ-T04-05",
+      "SQ-T08-05"
+    ],
+    [
+      "SQ-T04-03",
+      "SQ-T08-03"
+    ],
+    [
+      "SQ-T04-06",
+      "SQ-T08-06"
+    ],
+    [
+      "SQ-T04-01",
+      "SQ-T08-01"
+    ],
+    [
+      "SQ-T04-04",
+      "SQ-T08-04"
+    ],
+    [
+      "SQ-T04-08",
+      "SQ-T08-08"
+    ]
+  ],
+  "benchmark_cases": 131,
+  "benchmark_before_matches": 117,
+  "benchmark_after_matches": 131,
+  "baseline_error_types": {
+    "PASS->UNKNOWN": 6,
+    "FAIL->UNKNOWN": 3,
+    "FAIL->PASS": 3,
+    "N/A->FAIL": 1,
+    "UNKNOWN->N/A": 1
+  },
+  "benchmark_scope": "hand-authored static oracles, not independent third-party validation nor native execution"
+}

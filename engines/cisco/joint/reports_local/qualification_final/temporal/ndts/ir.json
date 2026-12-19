@@ -1,0 +1,4512 @@
+{
+  "schema_version": "network-ir/0.2",
+  "status": "DEVELOPMENT_SCOPE_ONLY",
+  "networks": [
+    {
+      "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+      "snapshot": "T00",
+      "snapshot_attested": true,
+      "sources": {
+        "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367": {
+          "schema_version": "p2.1",
+          "command": "show running-config",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "30b01d111ac9439c6fb363df65e218b609238af7a0fbae26a082a8cdba46c747",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41": {
+          "schema_version": "p2.1",
+          "command": "show ip route",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "d1994d27dcfe66729b0477818a45c8dfc5f06b1e51e33d9f342f40df836aed8b",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651": {
+          "schema_version": "p2.1",
+          "command": "show ip cef",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "6a74bb3033043e7fe1068278461dd3afce9d06a83e9589bc8ee1ae7aac6d76dc",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e": {
+          "schema_version": "p2.1",
+          "command": "show ip interface brief",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "5a7ea14a609d21e947c7119d4d75c72634cf1d982f60a6b07b5ac1025b1381d7",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376": {
+          "schema_version": "p2.1",
+          "command": "show cdp neighbors detail",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "d7839bf0a2813467fc8a591825d5d8ca1d896d36e4bdb674daeea19c303b00a0",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f": {
+          "schema_version": "p2.1",
+          "command": "show ip interface",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "f9dbebca521383a8faf1f26658e2eb56d6ef229ca5cae87287acfad52f1bcba5",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656": {
+          "schema_version": "p2.1",
+          "command": "show ip access-lists",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "16b28246233abb788a107b9d232ec8b1f624b8664e9d62059b2f1d256e97be42",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa": {
+          "schema_version": "p2.1",
+          "command": "show inventory",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+          "device": "R1",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "af17d5ab2d2c309bd18c10c5c9a3cf894f3f5031b0d7b798fb136dc7672a40b9",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de": {
+          "schema_version": "p2.1",
+          "command": "show running-config",
+          "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "06510027f41b5649f32c38b85f9e7981310c13794affc60eb66b848e5f174794",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f": {
+          "schema_version": "p2.1",
+          "command": "show ip route",
+          "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "c0d419dcd2b3ac62f1aac2c91788dafabba205cfc1bb9c25fb91dffb46eb65ff",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9": {
+          "schema_version": "p2.1",
+          "command": "show ip cef",
+          "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "b2aaada95500bb7fe5d6895fbfa8a31d488d05937317c3a17175035059a1c89a",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739": {
+          "schema_version": "p2.1",
+          "command": "show ip interface brief",
+          "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "5d41356a216842e2364db2f4bcd69d8bc7aa8d354edf0193d2ebfab08a543701",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad": {
+          "schema_version": "p2.1",
+          "command": "show cdp neighbors detail",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "a7f593e141e094b6069071873b28a62a172865e4f1bd0a11b8ba9c899189cf5b",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3": {
+          "schema_version": "p2.1",
+          "command": "show ip interface",
+          "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "b0651e17d4fd132005aaeef40f7d64fa353d00470a71f39ea9b907d9be618b94",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a": {
+          "schema_version": "p2.1",
+          "command": "show inventory",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+          "device": "R2",
+          "snapshot": "T00",
+          "captured_at": "2026-12-14T09:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "9a284db81359b8175906faff4f0953e69f470ee6766825e0fbef8e3e2082b2ce",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        }
+      },
+      "devices": {
+        "R1": {
+          "identity_attested": false,
+          "interfaces": {
+            "GigabitEthernet0/0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "10.0.0.1",
+                    "mask": "255.255.255.252",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "acl_binding",
+                  "value": {
+                    "acl": "EDGE",
+                    "direction": "out"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "10.0.0.0/30",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "192.0.2.3/32",
+                    "next_hop": "10.0.0.2",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "EDGE"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 3
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "10.0.0.1/30",
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 3
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "10.0.0.1",
+                  "ref": {
+                    "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                    "line": 1
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            },
+            "GigabitEthernet0/1": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "198.51.100.1",
+                    "mask": "255.255.255.0",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 6
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "198.51.100.0/24",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1",
+                    "address": "198.51.100.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1",
+                    "address": "198.51.100.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                    "line": 6
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "198.51.100.1/24",
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 6
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "198.51.100.1",
+                  "ref": {
+                    "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                    "line": 2
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            }
+          },
+          "families": {
+            "identity": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                }
+              }
+            ],
+            "interfaces": [
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "10.0.0.1",
+                  "mask": "255.255.255.252",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "198.51.100.1",
+                  "mask": "255.255.255.0",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 6
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1",
+                  "address": "198.51.100.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1",
+                  "address": "198.51.100.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 4
+                }
+              }
+            ],
+            "acl": [
+              {
+                "kind": "acl_binding",
+                "value": {
+                  "acl": "EDGE",
+                  "direction": "out"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 4
+                }
+              },
+              {
+                "kind": "acl_header",
+                "value": {
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 7
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "10",
+                  "action": "deny",
+                  "expression": "tcp any host 192.0.2.3 eq 22"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 8
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "20",
+                  "action": "permit",
+                  "expression": "ip any any"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 9
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "EDGE"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+                  "line": 6
+                }
+              },
+              {
+                "kind": "acl_header",
+                "value": {
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "10",
+                  "action": "deny",
+                  "expression": "tcp any host 192.0.2.3 eq 22"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "20",
+                  "action": "permit",
+                  "expression": "ip any any"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                  "line": 3
+                }
+              }
+            ],
+            "routing": [
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "198.51.100.0/24",
+                  "detail": "is directly connected, GigabitEthernet0/1",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "198.51.100.0/24",
+                  "detail": "is directly connected, GigabitEthernet0/1",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "S",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "[1/0] via 10.0.0.2",
+                  "next_hop": "10.0.0.2"
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "S",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "[1/0] via 10.0.0.2",
+                  "next_hop": "10.0.0.2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "10.0.0.0/30",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "198.51.100.0/24",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "192.0.2.3/32",
+                  "next_hop": "10.0.0.2",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                  "line": 3
+                }
+              }
+            ],
+            "neighbors": [
+              {
+                "kind": "neighbor_id",
+                "value": {
+                  "neighbor": "R2"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "neighbor_ports",
+                "value": {
+                  "local": "GigabitEthernet0/0",
+                  "remote": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376",
+                  "line": 2
+                }
+              }
+            ]
+          },
+          "acl_sources": {
+            "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367::EDGE": {
+              "name": "EDGE",
+              "type": "extended",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+              "aces": [
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "10",
+                    "action": "deny",
+                    "expression": "tcp any host 192.0.2.3 eq 22"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 8
+                  }
+                },
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "20",
+                    "action": "permit",
+                    "expression": "ip any any"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 9
+                  }
+                }
+              ],
+              "order_status": "EXPLICIT_SEQUENCE",
+              "semantic_aces": [
+                {
+                  "action": "deny",
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 8
+                  },
+                  "supported": true,
+                  "protocol": "tcp",
+                  "source": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination": [
+                    "192.0.2.3",
+                    "0.0.0.0"
+                  ],
+                  "destination_port": 22
+                },
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                    "line": 9
+                  },
+                  "supported": true,
+                  "protocol": "ip",
+                  "source": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination_port": null
+                }
+              ]
+            },
+            "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656::EDGE": {
+              "name": "EDGE",
+              "type": "Extended",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+              "aces": [
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "10",
+                    "action": "deny",
+                    "expression": "tcp any host 192.0.2.3 eq 22"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "Extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "20",
+                    "action": "permit",
+                    "expression": "ip any any"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "Extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                    "line": 3
+                  }
+                }
+              ],
+              "order_status": "EXPLICIT_SEQUENCE",
+              "semantic_aces": [
+                {
+                  "action": "deny",
+                  "ref": {
+                    "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                    "line": 2
+                  },
+                  "supported": false
+                },
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+                    "line": 3
+                  },
+                  "supported": false
+                }
+              ]
+            }
+          },
+          "routes": [
+            {
+              "kind": "route",
+              "prefix": "10.0.0.0/30",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                "line": 1
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "10.0.0.0/30",
+                "detail": "is directly connected, GigabitEthernet0/0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "198.51.100.0/24",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                "line": 2
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "198.51.100.0/24",
+                "detail": "is directly connected, GigabitEthernet0/1",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "10.0.0.2",
+              "vrf": null,
+              "ref": {
+                "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+                "line": 3
+              },
+              "raw": {
+                "code": "S",
+                "prefix": "192.0.2.3/32",
+                "detail": "[1/0] via 10.0.0.2",
+                "next_hop": "10.0.0.2"
+              },
+              "next_hop_candidates": [
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ]
+            },
+            {
+              "kind": "cef",
+              "prefix": "10.0.0.0/30",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                "line": 1
+              },
+              "raw": {
+                "prefix": "10.0.0.0/30",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "198.51.100.0/24",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                "line": 2
+              },
+              "raw": {
+                "prefix": "198.51.100.0/24",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/1"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "10.0.0.2",
+              "vrf": null,
+              "ref": {
+                "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+                "line": 3
+              },
+              "raw": {
+                "prefix": "192.0.2.3/32",
+                "next_hop": "10.0.0.2",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": [
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ]
+            }
+          ],
+          "source_ids": [
+            "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+            "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41",
+            "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651",
+            "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e",
+            "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376",
+            "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f",
+            "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656",
+            "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+          ],
+          "semantic": {
+            "acl_bindings": [
+              {
+                "interface": "GigabitEthernet0/0",
+                "acl": "EDGE",
+                "direction": "out",
+                "definition_candidates": [
+                  "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367::EDGE",
+                  "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656::EDGE"
+                ],
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 4
+                }
+              }
+            ],
+            "nat_roles": [],
+            "nat_static": [],
+            "routing_peers": [],
+            "vpn_observations": [],
+            "fhrp_observations": [],
+            "identity_claims": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                }
+              }
+            ],
+            "segmentation_observations": []
+          }
+        },
+        "R2": {
+          "identity_attested": false,
+          "interfaces": {
+            "GigabitEthernet0/0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "10.0.0.2",
+                    "mask": "255.255.255.252",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "10.0.0.0/30",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.2",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.2",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 3
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "10.0.0.2/30",
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 3
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "10.0.0.2",
+                  "ref": {
+                    "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                    "line": 1
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            },
+            "Loopback0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "Loopback0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "192.0.2.3",
+                    "mask": "255.255.255.255",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "192.0.2.3/32",
+                    "next_hop": "receive",
+                    "interface": "Loopback0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "Loopback0",
+                    "address": "192.0.2.3",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0",
+                    "address": "192.0.2.3",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                    "line": 6
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "192.0.2.3/32",
+                  "ref": {
+                    "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                    "line": 5
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "192.0.2.3",
+                  "ref": {
+                    "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                    "line": 2
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            }
+          },
+          "families": {
+            "identity": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                }
+              }
+            ],
+            "interfaces": [
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "10.0.0.2",
+                  "mask": "255.255.255.252",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "Loopback0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 4
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "192.0.2.3",
+                  "mask": "255.255.255.255",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.2",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.2",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "Loopback0",
+                  "address": "192.0.2.3",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0",
+                  "address": "192.0.2.3",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 4
+                }
+              }
+            ],
+            "routing": [
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "L",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "is directly connected, Loopback0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "L",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "is directly connected, Loopback0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "10.0.0.0/30",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "192.0.2.3/32",
+                  "next_hop": "receive",
+                  "interface": "Loopback0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                  "line": 2
+                }
+              }
+            ],
+            "neighbors": [
+              {
+                "kind": "neighbor_id",
+                "value": {
+                  "neighbor": "R1"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "neighbor_ports",
+                "value": {
+                  "local": "GigabitEthernet0/0",
+                  "remote": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad",
+                  "line": 2
+                }
+              }
+            ],
+            "acl": [
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+                  "line": 6
+                }
+              }
+            ]
+          },
+          "acl_sources": {},
+          "routes": [
+            {
+              "kind": "route",
+              "prefix": "10.0.0.0/30",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+                "line": 1
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "10.0.0.0/30",
+                "detail": "is directly connected, GigabitEthernet0/0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "192.0.2.3/32",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+                "line": 2
+              },
+              "raw": {
+                "code": "L",
+                "prefix": "192.0.2.3/32",
+                "detail": "is directly connected, Loopback0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "10.0.0.0/30",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                "line": 1
+              },
+              "raw": {
+                "prefix": "10.0.0.0/30",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "receive",
+              "vrf": null,
+              "ref": {
+                "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+                "line": 2
+              },
+              "raw": {
+                "prefix": "192.0.2.3/32",
+                "next_hop": "receive",
+                "interface": "Loopback0"
+              },
+              "next_hop_candidates": []
+            }
+          ],
+          "source_ids": [
+            "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+            "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f",
+            "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9",
+            "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739",
+            "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad",
+            "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3",
+            "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+          ],
+          "semantic": {
+            "acl_bindings": [],
+            "nat_roles": [],
+            "nat_static": [],
+            "routing_peers": [],
+            "vpn_observations": [],
+            "fhrp_observations": [],
+            "identity_claims": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                }
+              }
+            ],
+            "segmentation_observations": []
+          }
+        }
+      },
+      "links": [
+        {
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/0"
+            ],
+            [
+              "R2",
+              "GigabitEthernet0/0"
+            ]
+          ],
+          "status": "RECIPROCAL_OBSERVATIONS",
+          "remote_known": true,
+          "refs": [
+            {
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376",
+              "line": 2
+            },
+            {
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad",
+              "line": 2
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "vrf": null,
+          "prefix": "10.0.0.0/30",
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/0"
+            ],
+            [
+              "R2",
+              "GigabitEthernet0/0"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        },
+        {
+          "vrf": null,
+          "prefix": "192.0.2.3/32",
+          "endpoints": [
+            [
+              "R2",
+              "Loopback0"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        },
+        {
+          "vrf": null,
+          "prefix": "198.51.100.0/24",
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/1"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        }
+      ],
+      "conflicts": [],
+      "forwarding_status": "NO_ATTESTED_FORWARDING_MODEL_FROM_PARTIAL_SOURCES",
+      "inventory_scope_attested": true,
+      "inventory_profile": "single_chassis_record_per_device",
+      "cdp_scope_attested": true
+    },
+    {
+      "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+      "snapshot": "T01",
+      "snapshot_attested": true,
+      "sources": {
+        "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e": {
+          "schema_version": "p2.1",
+          "command": "show running-config",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "f11e190cafb403e996b06899afb0544e07e1acc5b7ad5ed2c3bc93bbf3344b9f",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714": {
+          "schema_version": "p2.1",
+          "command": "show ip route",
+          "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "d1994d27dcfe66729b0477818a45c8dfc5f06b1e51e33d9f342f40df836aed8b",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c": {
+          "schema_version": "p2.1",
+          "command": "show ip cef",
+          "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "6a74bb3033043e7fe1068278461dd3afce9d06a83e9589bc8ee1ae7aac6d76dc",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc": {
+          "schema_version": "p2.1",
+          "command": "show ip interface brief",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "5a7ea14a609d21e947c7119d4d75c72634cf1d982f60a6b07b5ac1025b1381d7",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d": {
+          "schema_version": "p2.1",
+          "command": "show cdp neighbors detail",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "d7839bf0a2813467fc8a591825d5d8ca1d896d36e4bdb674daeea19c303b00a0",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586": {
+          "schema_version": "p2.1",
+          "command": "show ip interface",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "f9dbebca521383a8faf1f26658e2eb56d6ef229ca5cae87287acfad52f1bcba5",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d": {
+          "schema_version": "p2.1",
+          "command": "show ip access-lists",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "658c3dbcda0b3fad85c81209a1ddb1ce77f9b8e25e12c5648bb70e0af154e215",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8": {
+          "schema_version": "p2.1",
+          "command": "show inventory",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+          "device": "R1",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "af17d5ab2d2c309bd18c10c5c9a3cf894f3f5031b0d7b798fb136dc7672a40b9",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0": {
+          "schema_version": "p2.1",
+          "command": "show running-config",
+          "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "06510027f41b5649f32c38b85f9e7981310c13794affc60eb66b848e5f174794",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97": {
+          "schema_version": "p2.1",
+          "command": "show ip route",
+          "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "c0d419dcd2b3ac62f1aac2c91788dafabba205cfc1bb9c25fb91dffb46eb65ff",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28": {
+          "schema_version": "p2.1",
+          "command": "show ip cef",
+          "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "b2aaada95500bb7fe5d6895fbfa8a31d488d05937317c3a17175035059a1c89a",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba": {
+          "schema_version": "p2.1",
+          "command": "show ip interface brief",
+          "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "5d41356a216842e2364db2f4bcd69d8bc7aa8d354edf0193d2ebfab08a543701",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3": {
+          "schema_version": "p2.1",
+          "command": "show cdp neighbors detail",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "a7f593e141e094b6069071873b28a62a172865e4f1bd0a11b8ba9c899189cf5b",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1": {
+          "schema_version": "p2.1",
+          "command": "show ip interface",
+          "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "b0651e17d4fd132005aaeef40f7d64fa353d00470a71f39ea9b907d9be618b94",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3": {
+          "schema_version": "p2.1",
+          "command": "show inventory",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+          "device": "R2",
+          "snapshot": "T01",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "9a284db81359b8175906faff4f0953e69f470ee6766825e0fbef8e3e2082b2ce",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        }
+      },
+      "devices": {
+        "R1": {
+          "identity_attested": false,
+          "interfaces": {
+            "GigabitEthernet0/0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "10.0.0.1",
+                    "mask": "255.255.255.252",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "acl_binding",
+                  "value": {
+                    "acl": "EDGE",
+                    "direction": "out"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "10.0.0.0/30",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "192.0.2.3/32",
+                    "next_hop": "10.0.0.2",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "EDGE"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 3
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "10.0.0.1/30",
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 3
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "10.0.0.1",
+                  "ref": {
+                    "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                    "line": 1
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            },
+            "GigabitEthernet0/1": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "198.51.100.1",
+                    "mask": "255.255.255.0",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 6
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "198.51.100.0/24",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/1"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1",
+                    "address": "198.51.100.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/1",
+                    "address": "198.51.100.1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/1",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                    "line": 6
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "198.51.100.1/24",
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 6
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "198.51.100.1",
+                  "ref": {
+                    "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                    "line": 2
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            }
+          },
+          "families": {
+            "identity": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                }
+              }
+            ],
+            "interfaces": [
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "10.0.0.1",
+                  "mask": "255.255.255.252",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "198.51.100.1",
+                  "mask": "255.255.255.0",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 6
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1",
+                  "address": "198.51.100.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/1",
+                  "address": "198.51.100.1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 4
+                }
+              }
+            ],
+            "acl": [
+              {
+                "kind": "acl_binding",
+                "value": {
+                  "acl": "EDGE",
+                  "direction": "out"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 4
+                }
+              },
+              {
+                "kind": "acl_header",
+                "value": {
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 7
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "10",
+                  "action": "permit",
+                  "expression": "tcp any host 192.0.2.3 eq 22"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 8
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "20",
+                  "action": "permit",
+                  "expression": "ip any any"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 9
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "EDGE"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/1",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+                  "line": 6
+                }
+              },
+              {
+                "kind": "acl_header",
+                "value": {
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "10",
+                  "action": "permit",
+                  "expression": "tcp any host 192.0.2.3 eq 22"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ace",
+                "value": {
+                  "sequence": "20",
+                  "action": "permit",
+                  "expression": "ip any any"
+                },
+                "context": {
+                  "kind": "acl_header",
+                  "type": "Extended",
+                  "name": "EDGE"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                  "line": 3
+                }
+              }
+            ],
+            "routing": [
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "198.51.100.0/24",
+                  "detail": "is directly connected, GigabitEthernet0/1",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "198.51.100.0/24",
+                  "detail": "is directly connected, GigabitEthernet0/1",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "S",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "[1/0] via 10.0.0.2",
+                  "next_hop": "10.0.0.2"
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "S",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "[1/0] via 10.0.0.2",
+                  "next_hop": "10.0.0.2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "10.0.0.0/30",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "198.51.100.0/24",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "192.0.2.3/32",
+                  "next_hop": "10.0.0.2",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                  "line": 3
+                }
+              }
+            ],
+            "neighbors": [
+              {
+                "kind": "neighbor_id",
+                "value": {
+                  "neighbor": "R2"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "neighbor_ports",
+                "value": {
+                  "local": "GigabitEthernet0/0",
+                  "remote": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R2"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d",
+                  "line": 2
+                }
+              }
+            ]
+          },
+          "acl_sources": {
+            "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e::EDGE": {
+              "name": "EDGE",
+              "type": "extended",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+              "aces": [
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "10",
+                    "action": "permit",
+                    "expression": "tcp any host 192.0.2.3 eq 22"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 8
+                  }
+                },
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "20",
+                    "action": "permit",
+                    "expression": "ip any any"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 9
+                  }
+                }
+              ],
+              "order_status": "EXPLICIT_SEQUENCE",
+              "semantic_aces": [
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 8
+                  },
+                  "supported": true,
+                  "protocol": "tcp",
+                  "source": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination": [
+                    "192.0.2.3",
+                    "0.0.0.0"
+                  ],
+                  "destination_port": 22
+                },
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                    "line": 9
+                  },
+                  "supported": true,
+                  "protocol": "ip",
+                  "source": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination": [
+                    "0.0.0.0",
+                    "255.255.255.255"
+                  ],
+                  "destination_port": null
+                }
+              ]
+            },
+            "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d::EDGE": {
+              "name": "EDGE",
+              "type": "Extended",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+              "aces": [
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "10",
+                    "action": "permit",
+                    "expression": "tcp any host 192.0.2.3 eq 22"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "Extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ace",
+                  "value": {
+                    "sequence": "20",
+                    "action": "permit",
+                    "expression": "ip any any"
+                  },
+                  "context": {
+                    "kind": "acl_header",
+                    "type": "Extended",
+                    "name": "EDGE"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                    "line": 3
+                  }
+                }
+              ],
+              "order_status": "EXPLICIT_SEQUENCE",
+              "semantic_aces": [
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                    "line": 2
+                  },
+                  "supported": false
+                },
+                {
+                  "action": "permit",
+                  "ref": {
+                    "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+                    "line": 3
+                  },
+                  "supported": false
+                }
+              ]
+            }
+          },
+          "routes": [
+            {
+              "kind": "route",
+              "prefix": "10.0.0.0/30",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                "line": 1
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "10.0.0.0/30",
+                "detail": "is directly connected, GigabitEthernet0/0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "198.51.100.0/24",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                "line": 2
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "198.51.100.0/24",
+                "detail": "is directly connected, GigabitEthernet0/1",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "10.0.0.2",
+              "vrf": null,
+              "ref": {
+                "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+                "line": 3
+              },
+              "raw": {
+                "code": "S",
+                "prefix": "192.0.2.3/32",
+                "detail": "[1/0] via 10.0.0.2",
+                "next_hop": "10.0.0.2"
+              },
+              "next_hop_candidates": [
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ]
+            },
+            {
+              "kind": "cef",
+              "prefix": "10.0.0.0/30",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                "line": 1
+              },
+              "raw": {
+                "prefix": "10.0.0.0/30",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "198.51.100.0/24",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                "line": 2
+              },
+              "raw": {
+                "prefix": "198.51.100.0/24",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/1"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "10.0.0.2",
+              "vrf": null,
+              "ref": {
+                "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+                "line": 3
+              },
+              "raw": {
+                "prefix": "192.0.2.3/32",
+                "next_hop": "10.0.0.2",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": [
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ]
+            }
+          ],
+          "source_ids": [
+            "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+            "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714",
+            "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c",
+            "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc",
+            "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d",
+            "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586",
+            "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d",
+            "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+          ],
+          "semantic": {
+            "acl_bindings": [
+              {
+                "interface": "GigabitEthernet0/0",
+                "acl": "EDGE",
+                "direction": "out",
+                "definition_candidates": [
+                  "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e::EDGE",
+                  "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d::EDGE"
+                ],
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 4
+                }
+              }
+            ],
+            "nat_roles": [],
+            "nat_static": [],
+            "routing_peers": [],
+            "vpn_observations": [],
+            "fhrp_observations": [],
+            "identity_claims": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R1"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                }
+              }
+            ],
+            "segmentation_observations": []
+          }
+        },
+        "R2": {
+          "identity_attested": false,
+          "interfaces": {
+            "GigabitEthernet0/0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "10.0.0.2",
+                    "mask": "255.255.255.252",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 3
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "10.0.0.0/30",
+                    "next_hop": "attached",
+                    "interface": "GigabitEthernet0/0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.2",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "GigabitEthernet0/0",
+                    "address": "10.0.0.2",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 1
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "GigabitEthernet0/0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 3
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "10.0.0.2/30",
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 3
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "10.0.0.2",
+                  "ref": {
+                    "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                    "line": 1
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            },
+            "Loopback0": {
+              "observations": [
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "Loopback0"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_address",
+                  "value": {
+                    "address": "192.0.2.3",
+                    "mask": "255.255.255.255",
+                    "options": ""
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "cef",
+                  "value": {
+                    "prefix": "192.0.2.3/32",
+                    "next_hop": "receive",
+                    "interface": "Loopback0"
+                  },
+                  "context": {},
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "interface",
+                  "value": {
+                    "interface": "Loopback0",
+                    "address": "192.0.2.3",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "interface",
+                    "interface": "Loopback0",
+                    "address": "192.0.2.3",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                    "line": 2
+                  }
+                },
+                {
+                  "kind": "ip_interface",
+                  "value": {
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 4
+                  }
+                },
+                {
+                  "kind": "ip_acl_in",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 5
+                  }
+                },
+                {
+                  "kind": "ip_acl_out",
+                  "value": {
+                    "acl": "not set"
+                  },
+                  "context": {
+                    "kind": "ip_interface",
+                    "interface": "Loopback0",
+                    "status": "up",
+                    "protocol": "up"
+                  },
+                  "parameters": {},
+                  "ref": {
+                    "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                    "line": 6
+                  }
+                }
+              ],
+              "addresses": [
+                {
+                  "address": "192.0.2.3/32",
+                  "ref": {
+                    "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                    "line": 5
+                  },
+                  "secondary": false
+                },
+                {
+                  "address": "192.0.2.3",
+                  "ref": {
+                    "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                    "line": 2
+                  },
+                  "secondary": false
+                }
+              ],
+              "vrfs": []
+            }
+          },
+          "families": {
+            "identity": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                }
+              }
+            ],
+            "interfaces": [
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "10.0.0.2",
+                  "mask": "255.255.255.252",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "Loopback0"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 4
+                }
+              },
+              {
+                "kind": "ip_address",
+                "value": {
+                  "address": "192.0.2.3",
+                  "mask": "255.255.255.255",
+                  "options": ""
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.2",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "GigabitEthernet0/0",
+                  "address": "10.0.0.2",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "interface",
+                "value": {
+                  "interface": "Loopback0",
+                  "address": "192.0.2.3",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "interface",
+                  "interface": "Loopback0",
+                  "address": "192.0.2.3",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "ip_interface",
+                "value": {
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 4
+                }
+              }
+            ],
+            "routing": [
+              {
+                "kind": "route",
+                "value": {
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "C",
+                  "prefix": "10.0.0.0/30",
+                  "detail": "is directly connected, GigabitEthernet0/0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "route",
+                "value": {
+                  "code": "L",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "is directly connected, Loopback0",
+                  "next_hop": null
+                },
+                "context": {
+                  "kind": "route",
+                  "code": "L",
+                  "prefix": "192.0.2.3/32",
+                  "detail": "is directly connected, Loopback0",
+                  "next_hop": null
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "10.0.0.0/30",
+                  "next_hop": "attached",
+                  "interface": "GigabitEthernet0/0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "cef",
+                "value": {
+                  "prefix": "192.0.2.3/32",
+                  "next_hop": "receive",
+                  "interface": "Loopback0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                  "line": 2
+                }
+              }
+            ],
+            "neighbors": [
+              {
+                "kind": "neighbor_id",
+                "value": {
+                  "neighbor": "R1"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "neighbor_ports",
+                "value": {
+                  "local": "GigabitEthernet0/0",
+                  "remote": "GigabitEthernet0/0"
+                },
+                "context": {
+                  "kind": "neighbor_id",
+                  "neighbor": "R1"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3",
+                  "line": 2
+                }
+              }
+            ],
+            "acl": [
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "GigabitEthernet0/0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "ip_acl_in",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 5
+                }
+              },
+              {
+                "kind": "ip_acl_out",
+                "value": {
+                  "acl": "not set"
+                },
+                "context": {
+                  "kind": "ip_interface",
+                  "interface": "Loopback0",
+                  "status": "up",
+                  "protocol": "up"
+                },
+                "parameters": {},
+                "ref": {
+                  "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+                  "line": 6
+                }
+              }
+            ]
+          },
+          "acl_sources": {},
+          "routes": [
+            {
+              "kind": "route",
+              "prefix": "10.0.0.0/30",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+                "line": 1
+              },
+              "raw": {
+                "code": "C",
+                "prefix": "10.0.0.0/30",
+                "detail": "is directly connected, GigabitEthernet0/0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "route",
+              "prefix": "192.0.2.3/32",
+              "next_hop": null,
+              "vrf": null,
+              "ref": {
+                "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+                "line": 2
+              },
+              "raw": {
+                "code": "L",
+                "prefix": "192.0.2.3/32",
+                "detail": "is directly connected, Loopback0",
+                "next_hop": null
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "10.0.0.0/30",
+              "next_hop": "attached",
+              "vrf": null,
+              "ref": {
+                "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                "line": 1
+              },
+              "raw": {
+                "prefix": "10.0.0.0/30",
+                "next_hop": "attached",
+                "interface": "GigabitEthernet0/0"
+              },
+              "next_hop_candidates": []
+            },
+            {
+              "kind": "cef",
+              "prefix": "192.0.2.3/32",
+              "next_hop": "receive",
+              "vrf": null,
+              "ref": {
+                "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+                "line": 2
+              },
+              "raw": {
+                "prefix": "192.0.2.3/32",
+                "next_hop": "receive",
+                "interface": "Loopback0"
+              },
+              "next_hop_candidates": []
+            }
+          ],
+          "source_ids": [
+            "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+            "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97",
+            "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28",
+            "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba",
+            "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3",
+            "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1",
+            "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+          ],
+          "semantic": {
+            "acl_bindings": [],
+            "nat_roles": [],
+            "nat_static": [],
+            "routing_peers": [],
+            "vpn_observations": [],
+            "fhrp_observations": [],
+            "identity_claims": [
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-R2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                }
+              }
+            ],
+            "segmentation_observations": []
+          }
+        }
+      },
+      "links": [
+        {
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/0"
+            ],
+            [
+              "R2",
+              "GigabitEthernet0/0"
+            ]
+          ],
+          "status": "RECIPROCAL_OBSERVATIONS",
+          "remote_known": true,
+          "refs": [
+            {
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d",
+              "line": 2
+            },
+            {
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3",
+              "line": 2
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "vrf": null,
+          "prefix": "10.0.0.0/30",
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/0"
+            ],
+            [
+              "R2",
+              "GigabitEthernet0/0"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        },
+        {
+          "vrf": null,
+          "prefix": "192.0.2.3/32",
+          "endpoints": [
+            [
+              "R2",
+              "Loopback0"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        },
+        {
+          "vrf": null,
+          "prefix": "198.51.100.0/24",
+          "endpoints": [
+            [
+              "R1",
+              "GigabitEthernet0/1"
+            ]
+          ],
+          "status": "SUBNET_CANDIDATE"
+        }
+      ],
+      "conflicts": [],
+      "forwarding_status": "NO_ATTESTED_FORWARDING_MODEL_FROM_PARTIAL_SOURCES",
+      "inventory_scope_attested": true,
+      "inventory_profile": "single_chassis_record_per_device",
+      "cdp_scope_attested": true
+    }
+  ]
+}

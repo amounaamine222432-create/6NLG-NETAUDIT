@@ -1,0 +1,5 @@
+C 10.0.23.0/30 is directly connected, GigabitEthernet0/0
+C 10.255.0.3/32 is directly connected, Loopback0
+O 10.255.0.2/32 [110/1] via 10.0.23.1
+O 10.255.0.1/32 [110/2] via 10.0.23.1
+C 10.0.13.0/30 is directly connected, GigabitEthernet0/1

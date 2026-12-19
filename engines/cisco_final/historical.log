@@ -1,0 +1,12 @@
+test_empty_communities (test_cis_fix.Fix.test_empty_communities) ... ok
+test_hidden_users (test_cis_fix.Fix.test_hidden_users) ... ok
+test_no_declaration (test_cis_fix.Fix.test_no_declaration) ... ok
+test_ntp_explicit (test_cis_fix.Fix.test_ntp_explicit) ... ok
+test_ntp_missing (test_cis_fix.Fix.test_ntp_missing) ... ok
+test_ntp_no_server (test_cis_fix.Fix.test_ntp_no_server) ... ok
+test_snmp_intent (test_cis_fix.Fix.test_snmp_intent) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.284s
+
+OK

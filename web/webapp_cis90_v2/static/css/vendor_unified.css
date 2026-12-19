@@ -1,0 +1,10 @@
+body.vendor-mode .cisco-only {display:none!important;}
+body.vendor-mode #results{display:none!important;}
+body.vendor-mode #vendorResults .kpis {display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;}
+body.vendor-mode #vendorResults .kpis .detail-card {padding:14px;text-align:center;}
+body.vendor-mode #vendorResults .kpis strong {font-size:22px;}
+body.vendor-mode #vendorRules {display:grid;gap:10px;}
+body.vendor-mode #vendorRules .detail-card{padding:14px;}
+body.vendor-mode #vendorRules h3{font-size:14px;margin:0 0 8px;}
+body.vendor-mode #vendorRuleCount{font-size:13px;opacity:.7;}
+#vendorView pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:65vh;overflow:auto;}#vendorView details{padding:6px 12px;border-left:1px solid #64748b;}#vendorView p{overflow-wrap:anywhere;margin:4px 0;}#vendorUnknownCards{display:grid;gap:10px;}#vendorComplement label{display:block;margin:10px 0;}#vendorExports button{margin:6px;}

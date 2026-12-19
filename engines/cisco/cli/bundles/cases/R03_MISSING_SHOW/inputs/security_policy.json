@@ -1,0 +1,38 @@
+{
+  "rule_bindings": {
+    "NDTS-8.1": [
+      {
+        "key": [
+          "R03-MIXED"
+        ],
+        "required": true,
+        "allowed_versions": [
+          2
+        ]
+      }
+    ],
+    "NDTS-2.5": [
+      {
+        "key": [
+          "R03-MIXED",
+          "GigabitEthernet0/0"
+        ],
+        "required": true,
+        "expected_state": [
+          "up",
+          "up"
+        ]
+      }
+    ],
+    "NDTS-2.7": [
+      {
+        "key": [
+          "R03-MIXED",
+          "GigabitEthernet0/1"
+        ],
+        "required": true,
+        "unused": true
+      }
+    ]
+  }
+}

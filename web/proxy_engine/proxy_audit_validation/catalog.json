@@ -1,0 +1,604 @@
+[
+  {
+    "id": "SQ-01",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Autorisation globale explicite",
+    "url": "https://www.squid-cache.org/Doc/config/http_access/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-02",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Refus final explicite",
+    "url": "https://www.squid-cache.org/Doc/config/http_access/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-03",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Restriction réseaux clients",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-04",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Règles masquées",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-05",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Conflits ACL",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-06",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Ports destination",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-07",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Garde CONNECT",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-08",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Ports CONNECT autorisés",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-09",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Authentification selon politique",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-10",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Journalisation transactions",
+    "url": "https://www.squid-cache.org/Doc/config/access_log/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-11",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Références ACL",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-12",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Redondance ACL",
+    "url": "https://www.squid-cache.org/Doc/config/http_access/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-13",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Interfaces écoute",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-14",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Cache Manager",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-15",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Destinations sensibles",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-16",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Destinations locales",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-17",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Vérification TLS sortante",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-18",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Versions TLS sortantes",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-19",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Limites ressources",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "SQ-20",
+    "vendor": "squid",
+    "reference": "6NLG-SQUID v1.0",
+    "title": "Confidentialité IP client",
+    "url": "https://www.squid-cache.org/Doc/config/",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "1.1.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 17,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Installation/version",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "1.2.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 20,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Dépôts",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "1.2.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 23,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Mises à jour",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.1.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 26,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Modules nécessaires",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.2.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 30,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Compte non privilégié",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.2.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 33,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Compte verrouillé",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.2.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 36,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Shell non interactif",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.3.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 40,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Propriété fichiers",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.3.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 43,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Permissions fichiers",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.3.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 47,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Protection PID",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.4.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 50,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Ports autorisés",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.4.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 53,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Hôtes inconnus",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.4.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 57,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Keepalive timeout",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.4.4",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 59,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Send timeout",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.5.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 62,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Masquage version",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.5.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 64,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Pages erreur",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "2.5.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 66,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Fichiers cachés",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "2.5.4",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 70,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Divulgation backend",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "3.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 73,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Logs détaillés",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "3.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 77,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Access logs",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "3.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 81,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Error logs",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "3.4",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 84,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "IP source",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 88,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Redirection HTTPS",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 90,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Certificat et chaîne",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 94,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Permissions clés",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "4.1.4",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 96,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "TLS moderne",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.5",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 100,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Chiffrements",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.6",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 103,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "DH TLS 1.3",
+    "implementation": "MANUAL"
+  },
+  {
+    "id": "4.1.7",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 105,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "OCSP",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.8",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 108,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "HSTS",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.9",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 111,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Certificat client upstream",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.10",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 115,
+    "profile": "L2",
+    "official_status": "Manual",
+    "title": "Confiance upstream",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "4.1.11",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 118,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Reprise sessions",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.1.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 124,
+    "profile": "L2",
+    "official_status": "Manual",
+    "title": "ACL IP",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.1.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 126,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Méthodes HTTP",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.2.1",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 131,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Timeouts client",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.2.2",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 134,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Taille body",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.2.3",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 137,
+    "profile": "L1",
+    "official_status": "Manual",
+    "title": "Buffers URI",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.2.4",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 140,
+    "profile": "L2",
+    "official_status": "Manual",
+    "title": "Limite connexions",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "5.2.5",
+    "vendor": "nginx",
+    "reference": "CIS NGINX 3.1.0 DEU/GER",
+    "page": 144,
+    "profile": "L2",
+    "official_status": "Manual",
+    "title": "Limite requêtes",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-01",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Activation HTTPS",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-02",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Indexation",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-03",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Interfaces administratives",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-04",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Chemins sensibles",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-05",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Headers Web",
+    "implementation": "STATIC_SUBCHECK"
+  },
+  {
+    "id": "EXT-06",
+    "vendor": "nginx",
+    "reference": "6NLG-NGINX",
+    "title": "Conflits et surcharges",
+    "implementation": "STATIC_SUBCHECK"
+  }
+]

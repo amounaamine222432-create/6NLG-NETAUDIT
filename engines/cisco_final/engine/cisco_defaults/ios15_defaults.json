@@ -1,0 +1,3290 @@
+{
+  "schema_version": 1,
+  "mode": "OBSERVATION_ONLY",
+  "controls": [
+    {
+      "cis_id": "1.1.1",
+      "title": "Enable 'aaa new-model' (Automated)",
+      "categories": [
+        "A"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "cis_condition": "PASS si enabled=true, dernière définition applicable aaa new-model",
+      "cis_default_text": "AAA is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si enabled=true, dernière définition applicable aaa new-model ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si enabled=false, notamment no aaa new-model ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.2",
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "cis_condition": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif",
+      "cis_default_text": "AAA authentication at login is disabled.",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Si method=group avec référence nommée: vérifier groupe AAA et serveurs déclarés; protocole group radius/tacacs distinct d'un nom."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si au moins une liste service=login, local_setting=configured et méthodes non vides est présente avec AAA actif ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si toutes les listes login sont removed, vides ou AAA désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.3",
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "categories": [
+        "C",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "cis_condition": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif",
+      "cis_default_text": "By default, fallback to the local database is disabled.",
+      "candidate_default": "enable",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Vérifier séparément tout groupe AAA référencé; ne pas confondre authentication enable avec authentication login."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si service=enable et name=default, local_setting=configured, méthodes non vides, AAA actif ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si enable default supprimé, sans méthodes utilisables, ou AAA désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.4",
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "categories": [
+        "E",
+        "F"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "cis_condition": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé)",
+      "cis_default_text": "Login authentication is not enabled.\n\nUses the default set with aaa authentication login.",
+      "candidate_default": "inherit_default_list",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Résoudre method_list dans les listes service=login; résolution absente du helper VTY existant pour console."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si chaque ligne console applicable comporte authentication.method=aaa et référence une liste login configurée (ou default implicite prouvé) ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si console présente avec méthode locale/line_password, liste absente ou supprimée ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.5",
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "categories": [
+        "E",
+        "F",
+        "H"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "cis_condition": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée",
+      "cis_default_text": "Login authentication is not enabled.\n\nUses the default set with aaa authentication login.",
+      "candidate_default": "inherit_default_list",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Résoudre les listes login pour chaque TTY; ne pas utiliser effective_vty pour TTY."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si chaque ligne TTY applicable utilise une liste login AAA configurée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si TTY applicable utilise une autre méthode ou une référence login non déclarée ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence matérielle de TTY établie ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.6",
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "categories": [
+        "E",
+        "F"
+      ],
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "cis_condition": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue",
+      "cis_default_text": "Login authentication is not enabled.\n\nUses the default set with aaa authentication login.",
+      "candidate_default": "inherit_default_list",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_authentication.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Utiliser dependencies.management.effective_vty; gérer plages VTY superposées, la dernière redéfinition et statut RESOLVED/MISSING/UNKNOWN."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si toutes les VTY effectives couvertes ont authentication.method=aaa avec liste login résolue ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si une VTY effective omet la sélection AAA, référence une liste supprimée/manquante ou utilise une autre méthode ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.7",
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "cis_condition": "PASS si existe service=commands, privilege_level=15, local_setting=configured, accounting_mode=start-stop|stop-only|wait-start et méthodes valides",
+      "cis_default_text": "AAA accounting is disabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_accounting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Pour method=group, résoudre le nom du groupe AAA et ses serveurs; distinguer sélecteur radius/tacacs."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si existe service=commands, privilege_level=15, local_setting=configured, accounting_mode=start-stop|stop-only|wait-start et méthodes valides ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si seulement niveau différent de 15, mode none, liste removed ou groupe manifestement manquant ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.8",
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "cis_condition": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie",
+      "cis_default_text": "AAA accounting is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_accounting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Contrôler les références de groupes et de serveurs AAA pour la méthode utilisée."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si service=connection, local_setting=configured, accounting_mode approprié et destination d'accounting définie ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si service=connection supprimé, mode none ou destination explicitement invalide ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.9",
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "cis_condition": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable",
+      "cis_default_text": "AAA accounting is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_accounting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si service=exec, local_setting=configured, mode non none et méthode exploitable ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si toutes les listes exec sont removed, none ou ont des références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.10",
+      "title": "Set 'aaa accounting network' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "cis_condition": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable",
+      "cis_default_text": "AAA accounting is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_accounting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si service=network, local_setting=configured, mode non none et méthode exploitable ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si listes network removed, none ou seulement références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.1.11",
+      "title": "Set 'aaa accounting system' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "cis_condition": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable",
+      "cis_default_text": "AAA accounting is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_aaa/configuration/15-mt/sec-usr-aaa-15-mt-book/configuring_accounting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/a1/sec-a1-cr-book/sec-cr-a1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Contrôler la résolution des groupes et serveurs AAA utilisés."
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "PASS si service=system, local_setting=configured, mode non none et méthode exploitable ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si listes system removed, none ou seulement références invalides ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN: preuve insuffisante; ne pas assimiler null à false ou [] à absence certaine ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.1",
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "categories": [
+        "B",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "cis_condition": "Tous les utilisateurs locaux concernés ont privilege_level=1 explicite",
+      "cis_default_text": null,
+      "candidate_default": 1,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_cfg/configuration/15-mt/sec-usr-cfg-15-mt-book/sec-cfg-sec-4cli.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Ne pas confondre privilege_level absent avec niveau 1 implicite"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Tous les utilisateurs locaux concernés ont privilege_level=1 explicite ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Privilège local implicite versus commande explicite",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.2",
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "categories": [
+        "D"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Chaque VTY effective accepte uniquement transport input ssh",
+      "cis_default_text": null,
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://team-development.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios/termserv/command/reference/tsv_book/tsv_s1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Résoudre recouvrements de plages VTY et négations"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque VTY effective accepte uniquement transport input ssh ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Défaut transport selon ligne/version",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.3",
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "categories": [
+        "A",
+        "H"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "La ligne aux 0 effective a exec_enabled=false",
+      "cis_default_text": null,
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Si AUX non observé, déterminer applicabilité avant N/A"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "La ligne aux 0 effective a exec_enabled=false ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence matérielle AUX établie ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.4",
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "security.acls"
+      ],
+      "cis_condition": "Une ACL d'administration destinée aux VTY existe et possède des entrées",
+      "cis_default_text": null,
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://team-development.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "La seule existence ne prouve pas l'attachement aux VTY"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Une ACL d'administration destinée aux VTY existe et possède des entrées ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.5",
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Toutes les VTY effectives ont un access_list défini",
+      "cis_default_text": null,
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://team-development.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Résoudre chaque référence ACL via dependencies.management"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Toutes les VTY effectives ont un access_list défini ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.6",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "categories": [
+        "B",
+        "H"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Chaque AUX effective a idle_timeout_seconds entre 1 et 600",
+      "cis_default_text": null,
+      "candidate_default": 600,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Une valeur zéro désactive le timeout; traiter la ligne absente explicitement"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque AUX effective a idle_timeout_seconds entre 1 et 600 ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence matérielle AUX établie ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.7",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "categories": [
+        "B"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Chaque console effective a idle_timeout_seconds entre 1 et 600",
+      "cis_default_text": null,
+      "candidate_default": 600,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Vérifier les valeurs par défaut IOS et source complète"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque console effective a idle_timeout_seconds entre 1 et 600 ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.8",
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "categories": [
+        "B",
+        "H"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Chaque TTY effective a idle_timeout_seconds entre 1 et 600",
+      "cis_default_text": null,
+      "candidate_default": 600,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Déterminer le périmètre des TTY réelles"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque TTY effective a idle_timeout_seconds entre 1 et 600 ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence matérielle TTY établie ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.9",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "categories": [
+        "B"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "Chaque VTY effective a idle_timeout_seconds entre 1 et 600",
+      "cis_default_text": null,
+      "candidate_default": 600,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Respecter la dernière redéfinition des plages"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque VTY effective a idle_timeout_seconds entre 1 et 600 ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Distinction avec 1.2.10",
+        "decision_note": "Procédure extraite identique à 1.2.10; ne pas fusionner ni supposer une distinction normative.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.10",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "categories": [
+        "B",
+        "G"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "La sortie opérationnelle show line vty prouve un timeout conforme",
+      "cis_default_text": null,
+      "candidate_default": 600,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/D_through_E.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "IR de configuration seul insuffisant lorsque la valeur par défaut ne figure pas dans running-config"
+      ],
+      "operational_evidence_candidate": "show line",
+      "verdicts": {
+        "PASS": "La sortie opérationnelle show line vty prouve un timeout conforme ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Sans preuve show line vty requise par la formalisation actuelle; distinction 1.2.9/1.2.10 à arbitrer. ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Distinction avec 1.2.9 et preuve show line",
+        "decision_note": "Procédure extraite identique à 1.2.9; conserver preuve show line pour les deux en audit strict.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.2.11",
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "categories": [
+        "D",
+        "H"
+      ],
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "cis_condition": "AUX effective a allowed_transports=[none]",
+      "cis_default_text": null,
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://team-development.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios/termserv/command/reference/tsv_book/tsv_s1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Conserver la différence entre [] inconnu et none explicite"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "AUX effective a allowed_transports=[none] ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence matérielle AUX établie ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.3.1",
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "cis_condition": "banner exec présent avec text_present=true",
+      "cis_default_text": "No banner is set by default",
+      "candidate_default": {
+        "banner_type": "exec",
+        "configured": false,
+        "scope": "global",
+        "verification": "DOCUMENTED",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html"
+      },
+      "candidate_kind": "structured_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios/fundamentals/configuration/guide/TIPs_Conversion/cf_15_1s_book/cf_connections.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Texte occulté; distinguer type exec et contenu absent"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "banner exec présent avec text_present=true ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.3.2",
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "cis_condition": "banner login présent avec text_present=true",
+      "cis_default_text": "No banner is set by default",
+      "candidate_default": {
+        "banner_type": "login",
+        "configured": false,
+        "scope": "global",
+        "verification": "DOCUMENTED",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html"
+      },
+      "candidate_kind": "structured_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Texte occulté; distinguer type login et contenu absent"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "banner login présent avec text_present=true ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.3.3",
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "cis_condition": "banner motd présent avec text_present=true",
+      "cis_default_text": "No banner is set by default",
+      "candidate_default": {
+        "banner_type": "motd",
+        "configured": false,
+        "scope": "global",
+        "verification": "DOCUMENTED",
+        "source_url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html"
+      },
+      "candidate_kind": "structured_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/A_through_B.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios/fundamentals/configuration/guide/TIPs_Conversion/cf_15_1s_book/cf_connections.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Texte occulté; distinguer type motd et contenu absent"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "banner motd présent avec text_present=true ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.4.1",
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "categories": [
+        "A",
+        "I"
+      ],
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "cis_condition": "Secret enable explicitement configuré",
+      "cis_default_text": "No enable secret password setup by default",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-e1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Aucun secret en clair dans IR; ne pas accepter enable password seul"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Secret enable explicitement configuré ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.4.2",
+      "title": "Enable 'service password-encryption' (Automated)",
+      "categories": [
+        "A"
+      ],
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "cis_condition": "service password-encryption effectif à true",
+      "cis_default_text": "Service password encryption is not set by default",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/s1/sec-s1-cr-book/sec-cr-s1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "no service password-encryption doit annuler le paramètre"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "service password-encryption effectif à true ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.4.3",
+      "title": "Set 'username secret' for all local users (Automated)",
+      "categories": [
+        "I",
+        "F"
+      ],
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "cis_condition": "Chaque compte local concerné utilise username secret et non password",
+      "cis_default_text": "No passwords are set by default",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/s1/sec-s1-cr-book/sec-cr-t2-z.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Distinguer credential_type de credential_configured sans exposer le secret"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque compte local concerné utilise username secret et non password ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Couverture des utilisateurs et collection vide",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.1",
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "categories": [
+        "H",
+        "A",
+        "G"
+      ],
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "cis_condition": "Si SNMP inutilisé, no snmp-server explicite et enabled=false",
+      "cis_default_text": null,
+      "candidate_default": "Etat agent et usage métier distincts",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "L'état métier SNMP inutilisé exige une preuve externe"
+      ],
+      "operational_evidence_candidate": "show snmp",
+      "verdicts": {
+        "PASS": "Si SNMP inutilisé, no snmp-server explicite et enabled=false ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "SNMP nécessaire attesté ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "État agent versus nécessité métier",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.2",
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "cis_condition": "Aucune communauté ne porte le nom par défaut private",
+      "cis_default_text": null,
+      "candidate_default": "Aucun nom private à présumer",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Nom secret masqué; utiliser indicateur weak_default_name/provenance sans exposer"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Aucune communauté ne porte le nom par défaut private ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.3",
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "cis_condition": "Aucune communauté ne porte le nom par défaut public",
+      "cis_default_text": null,
+      "candidate_default": "Aucun nom public à présumer",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Nom secret masqué; indicateur weak_default_name ne distingue pas public/private"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Aucune communauté ne porte le nom par défaut public ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.4",
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "categories": [
+        "C",
+        "F"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "cis_condition": "Toutes les communautés ont access=ro; aucune rw",
+      "cis_default_text": null,
+      "candidate_default": "RO par défaut pour communauté configurée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Appliquer à toutes les communautés effectives"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Toutes les communautés ont access=ro; aucune rw ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.5",
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "cis_condition": "Chaque communauté possède une référence access_list valide",
+      "cis_default_text": "No ACL is set for SNMP",
+      "candidate_default": "ACL facultative",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Résoudre ACL et vérifier existence de règles effectives"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque communauté possède une référence access_list valide ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.6",
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "security.acls"
+      ],
+      "cis_condition": "ACL utilisée par SNMP déclarée avec règles adaptées",
+      "cis_default_text": "SNMP does not use an access list.",
+      "candidate_default": "Pas de création automatique ACL SNMP",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "L'existence seule ne prouve pas l'usage: croiser SNMP communities"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "ACL utilisée par SNMP déclarée avec règles adaptées ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.7",
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "categories": [
+        "I",
+        "H"
+      ],
+      "ir_paths": [
+        "system.snmp.hosts"
+      ],
+      "cis_condition": "Si SNMP utilisé, au moins un hôte de notification est configuré",
+      "cis_default_text": "A recipient is not specified to receive notifications.",
+      "candidate_default": "Aucun destinataire selon CIS",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Mode inutilisé/incomplet nécessite qualification"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Si SNMP utilisé, au moins un hôte de notification est configuré ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "SNMP inutilisé attesté ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.8",
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.snmp.snmp_traps_enabled"
+      ],
+      "cis_condition": "SNMP traps snmp activé explicitement",
+      "cis_default_text": "SNMP notifications are disabled.",
+      "candidate_default": "Notifications globales désactivées selon CIS; nuances par type",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Vérifier l'effet des commandes no"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "SNMP traps snmp activé explicitement ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "SNMP inutilisé attesté ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.9",
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "categories": [
+        "H",
+        "F"
+      ],
+      "ir_paths": [
+        "system.snmp.groups"
+      ],
+      "cis_condition": "Chaque groupe SNMPv3 a security_level=priv",
+      "cis_default_text": "No SNMP server groups are configured.",
+      "candidate_default": "Aucun groupe selon CIS; aucun algorithme implicite",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Groupe référencé par utilisateurs doit exister"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque groupe SNMPv3 a security_level=priv ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence de groupes SNMPv3 attestée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "1.5.10",
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "categories": [
+        "G",
+        "H",
+        "F"
+      ],
+      "ir_paths": [
+        "system.snmp.users"
+      ],
+      "cis_condition": "Chaque utilisateur SNMPv3 a privacy_algorithm AES >=128",
+      "cis_default_text": "SNMP username as not set by default.",
+      "candidate_default": "Aucun algorithme AES implicite; utilisateurs invisibles dans running-config",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/command/nm-snmp-cr-book/nm-snmp-cr-s2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-mt/snmp-15-mt-book/nm-snmp-cfg-snmp-support.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/15-s/snmp-15-s-book.pdf"
+      ],
+      "scope": "IOS 15, guides 15M&T et 15S; pas de généralisation automatique",
+      "dependencies": [
+        "Résoudre group_reference; aucun secret brut dans IR"
+      ],
+      "operational_evidence_candidate": "show snmp user",
+      "verdicts": {
+        "PASS": "Chaque utilisateur SNMPv3 a privacy_algorithm AES >=128 ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Inventaire des utilisateurs SNMPv3 absent ou incomplet, algorithme indéterminé; running-config seul insuffisant. ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence d’utilisateurs SNMPv3 attestée par inventaire fiable ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Inventaire SNMPv3 invisible dans running-config; taille AES",
+        "decision_note": "Inventaire opérationnel requis; absence dans running-config insuffisante.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "title": "Set the 'hostname' (Automated)",
+      "categories": [
+        "C",
+        "D"
+      ],
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "cis_condition": "hostname non vide et non par défaut",
+      "cis_default_text": "The default hostname is Router.",
+      "candidate_default": "Router",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/F_through_K.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Un nom présent ne suffit pas toujours à prouver la politique locale"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "hostname non vide et non par défaut ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": null,
+        "decision_note": "Hostname Router documenté; portée équipement à confirmer.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/F_through_K.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "title": "Set the 'ip domain-name' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "cis_condition": "ip domain-name configuré non vide",
+      "cis_default_text": "No domain is set.",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dns/configuration/15-sy/dns-15-sy-book/Configuring-DNS.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Vérifier no ip domain-name"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "ip domain-name configuré non vide ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": null,
+        "decision_note": "Commande documentée; absence universelle du domaine non démontrée.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dns/configuration/15-sy/dns-15-sy-book/Configuring-DNS.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "categories": [
+        "G"
+      ],
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "cis_condition": "Taille RSA connue et >=2048 bits",
+      "cis_default_text": "RSA key pairs do not exist.",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_ssh/configuration/15-e/sec-usr-ssh-15-e-book/sec-secure-shell-v2.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Ne jamais inventer 2048 si taille inconnue"
+      ],
+      "operational_evidence_candidate": "show crypto key mypubkey rsa",
+      "verdicts": {
+        "PASS": "Taille RSA connue et >=2048 bits ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Taille des clés RSA non attestée; absence de commande de génération non probante. ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Preuve RSA opérationnelle",
+        "decision_note": "Taille de clé existante à observer; aucun défaut de taille à injecter.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "categories": [
+        "B",
+        "D"
+      ],
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "cis_condition": "Timeout SSH configuré et conforme au seuil CIS détaillé",
+      "cis_default_text": "SSH in not enabled by default.",
+      "candidate_default": 120,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/en/US/docs/ios-xml/ios/sec_usr_ssh/configuration/15-0sy/sec-usr-ssh-sec-shell.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "show ip ssh peut être indispensable; seuil à confirmer par politique source"
+      ],
+      "operational_evidence_candidate": "show ip ssh",
+      "verdicts": {
+        "PASS": "Timeout SSH configuré et conforme au seuil CIS détaillé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": null,
+        "decision_note": "120 s documenté; preuve show ip ssh exigée par procédure extraite; portée à confirmer.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "categories": [
+        "B",
+        "D"
+      ],
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "cis_condition": "Retries SSH connus et <= maximum CIS détaillé",
+      "cis_default_text": "SSH is not enabled by default. When set, the default value is 3.",
+      "candidate_default": 3,
+      "candidate_kind": "integer",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_ssh/configuration/15-e/sec-usr-ssh-15-e-book/sec-secure-shell-v2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "show ip ssh peut être nécessaire; ne pas inventer la valeur par défaut"
+      ],
+      "operational_evidence_candidate": "show ip ssh",
+      "verdicts": {
+        "PASS": "Retries SSH connus et <= maximum CIS détaillé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": null,
+        "decision_note": "3 tentatives documentées; preuve show ip ssh et portée à confirmer.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "categories": [
+        "C",
+        "D",
+        "G"
+      ],
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "cis_condition": "version=2 avec version_setting=configured ou preuve IOS équivalente",
+      "cis_default_text": "SSH is not enabled by default. When enabled, SSH operates in compatibility mode (versions\n1 and 2 supported).",
+      "candidate_default": "compatibility_v1_v2",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_usr_ssh/configuration/15-e/sec-usr-ssh-15-e-book/sec-secure-shell-v2.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "version_setting=removed ne prouve pas SSHv2"
+      ],
+      "operational_evidence_candidate": "show ip ssh",
+      "verdicts": {
+        "PASS": "version=2 avec version_setting=configured ou preuve IOS équivalente ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.2",
+      "title": "Set 'no cdp run' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "cis_condition": "CDP global explicitement désactivé",
+      "cis_default_text": "Enabled on all platforms except the Cisco 10000 Series Edge Services Router",
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cdp/command/cdp-cr-book/cdp-cr-a1.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Ne pas confondre CDP interface et CDP global"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "CDP global explicitement désactivé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Exceptions de plateforme CDP",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.3",
+      "title": "Set 'no ip bootp server' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "cis_condition": "BOOTP serveur explicitement désactivé",
+      "cis_default_text": "Enabled",
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/F_through_K.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Distinguer absent dans fichier partiel et négation"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "BOOTP serveur explicitement désactivé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.4",
+      "title": "Set 'no service dhcp' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "cis_condition": "service dhcp explicitement désactivé",
+      "cis_default_text": "Enabled by default, but also requires a DHCP pool to be set to activate the DHCP server.",
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipaddr_dhcp/configuration/15-mt/dhcp-15-mt-book/config-dhcp-server.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Ne pas déduire de l'absence d'un pool DHCP"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "service dhcp explicitement désactivé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.5",
+      "title": "Set 'no ip identd' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "cis_condition": "identd explicitement désactivé",
+      "cis_default_text": "Disabled by default",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-20190925-identd-dos.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Ne pas assimiler None à false"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "identd explicitement désactivé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.6",
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "categories": [
+        "A"
+      ],
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "cis_condition": "TCP keepalives entrants activés",
+      "cis_default_text": "Disabled by default.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/R_through_setup.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "La négation doit prévaloir si effective"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "TCP keepalives entrants activés ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.7",
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "categories": [
+        "A"
+      ],
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "cis_condition": "TCP keepalives sortants activés",
+      "cis_default_text": "Disabled by default.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/R_through_setup.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "La négation doit prévaloir si effective"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "TCP keepalives sortants activés ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.1.8",
+      "title": "Set 'no service pad' (Automated)",
+      "categories": [
+        "D",
+        "A"
+      ],
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "cis_condition": "service pad explicitement désactivé",
+      "cis_default_text": "Enabled by default.",
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html"
+      ],
+      "scope": "À établir pour la cible exacte",
+      "dependencies": [
+        "Ne pas assimiler None à false"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "service pad explicitement désactivé ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "FAIL si la configuration complète prouve la contradiction du critère positif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "UNKNOWN si source partielle, champ None, référence inconnue ou dépendance non prouvée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Non autorisé par défaut; exception spécifique à documenter et approuver."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Portée PAD",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.1",
+      "title": "Set 'logging on' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "cis_condition": "logging on effectif à true",
+      "cis_default_text": "Logging is not enabled/",
+      "candidate_default": true,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Conserver négation logging on"
+      ],
+      "operational_evidence_candidate": "show logging",
+      "verdicts": {
+        "PASS": "logging on effectif ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "logging off effectif ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": "Divergence CIS/Cisco logging on",
+        "decision_note": "Processus logging actif par défaut dans le guide; divergence CIS à conserver.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.2",
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "categories": [
+        "D",
+        "B"
+      ],
+      "ir_paths": [
+        "system.logging.buffered_enabled"
+      ],
+      "cis_condition": "Logging buffered activé avec buffer_size_bytes renseigné",
+      "cis_default_text": "No logging buffer is set by default",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/L_through_mode.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Ne pas inventer taille par défaut absente du running-config"
+      ],
+      "operational_evidence_candidate": "show logging",
+      "verdicts": {
+        "PASS": "tampon actif et taille attestée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "tampon désactivé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Taille versus activation du tampon",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.3",
+      "title": "Set 'logging console critical' (Automated)",
+      "categories": [
+        "C",
+        "D"
+      ],
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "cis_condition": "Console logging défini au niveau critical ou plus sévère",
+      "cis_default_text": "Tthe default is to log all messages",
+      "candidate_default": "debugging",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Normaliser ordre des niveaux severity"
+      ],
+      "operational_evidence_candidate": "show logging",
+      "verdicts": {
+        "PASS": "niveau 0 à 2 selon moteur actuel ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "niveau 3 à 7 ou console désactivée selon exigence à confirmer ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.4",
+      "title": "Set IP address for 'logging host' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "cis_condition": "Au moins une adresse de destination syslog valide",
+      "cis_default_text": "System logging messages are not sent to any remote host.",
+      "candidate_default": [],
+      "candidate_kind": "collection_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Valider type d'adresse et absence de doublons"
+      ],
+      "operational_evidence_candidate": "show logging",
+      "verdicts": {
+        "PASS": "destination IP valide configurée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "aucune destination IP requise ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.5",
+      "title": "Set 'logging trap informational' (Automated)",
+      "categories": [
+        "C",
+        "D",
+        "F"
+      ],
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "cis_condition": "Seuil de trap informational ou plus verbeux selon Audit CIS",
+      "cis_default_text": "Disabled",
+      "candidate_default": "informational",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-troubleshooting.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-1s/bsm-troubleshooting.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Vérifier l'ordre numérique des sévérités"
+      ],
+      "operational_evidence_candidate": "show logging",
+      "verdicts": {
+        "PASS": "niveau 6; niveau 7 à arbitrer avec CIS ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "niveau 0 à 5 ou envoi désactivé si exigé ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": "Divergence CIS/Cisco et seuil exact 6 versus 7",
+        "decision_note": "Niveau informational par défaut; activation distincte; procédure CIS exige informational.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-1s/bsm-troubleshooting.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.6",
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "categories": [
+        "D",
+        "C"
+      ],
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "cis_condition": "Timestamp debug datetime présent et actif",
+      "cis_default_text": "Time stamps are applied to debug and logging messages.",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/fundamentals/command/reference/cf_book/cf_r1.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Vérifier la catégorie debug et non log uniquement"
+      ],
+      "operational_evidence_candidate": "show running-config all",
+      "verdicts": {
+        "PASS": "debug datetime attesté ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "format incompatible ou absence établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Format horodatage implicite",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.2.7",
+      "title": "Set 'logging source interface' (Automated)",
+      "categories": [
+        "I",
+        "F"
+      ],
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "cis_condition": "Interface source logging déclarée et résolue",
+      "cis_default_text": "The wildcard interface address is used.",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-s/bsm-15-s-book/bsm-troubleshooting.html"
+      ],
+      "scope": "Portée version/plateforme à établir",
+      "dependencies": [
+        "Résoudre référence contre interfaces"
+      ],
+      "operational_evidence_candidate": "show running-config all",
+      "verdicts": {
+        "PASS": "interface source explicite résolue ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "absence de liaison explicite ou référence invalide établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Preuve insuffisante, configuration partielle sans preuve décisive, conflit ou défaut non applicable/indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Seulement si exception CIS documentée et démontrée; aucune exception générale retenue ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "title": "Set 'ntp authenticate' (Automated)",
+      "categories": [
+        "A"
+      ],
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "cis_condition": "NTP authenticate activé",
+      "cis_default_text": "NTP authentication is not enabled.",
+      "candidate_default": false,
+      "candidate_kind": "boolean",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/bsm-cr-n1.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-time-calendar-set.html"
+      ],
+      "scope": "Cisco IOS command reference and IOS 15M&T guide; platform/release applicability pending",
+      "dependencies": [
+        "Les clés et trusted-key doivent être cohérentes"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Authentication enabled ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Authentication disabled ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Evidence or scope insufficient; partial absence is not proof ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Only if rule-specific inapplicability established; not inferred from missing command ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "cis_condition": "Au moins une clé NTP déclarée avec secret_configured=true",
+      "cis_default_text": "No authentication key is defined for NTP.",
+      "candidate_default": [],
+      "candidate_kind": "collection_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/bsm-cr-n1.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-time-calendar-set.html"
+      ],
+      "scope": "Cisco IOS command reference and IOS 15M&T guide; platform/release applicability pending",
+      "dependencies": [
+        "Ne jamais sérialiser valeur de clé"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "At least one required key with secret configured ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Required key absent or invalid ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Evidence or scope insufficient; partial absence is not proof ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Only if rule-specific inapplicability established; not inferred from missing command ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "cis_condition": "Au moins un trusted-key déclaré et correspondant à une clé existante",
+      "cis_default_text": "Authentication of the identity of the system is disabled.",
+      "candidate_default": [],
+      "candidate_kind": "collection_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/bsm-cr-n1.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-time-calendar-set.html"
+      ],
+      "scope": "Cisco IOS command reference and IOS 15M&T guide; platform/release applicability pending",
+      "dependencies": [
+        "Résoudre références key_id"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Required trusted keys resolve to defined keys; coverage checked ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Required trust reference absent or invalid ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Evidence or scope insufficient; partial absence is not proof ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Only if rule-specific inapplicability established; not inferred from missing command ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Couverture des clés de confiance",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "cis_condition": "Chaque serveur NTP concerné possède authentication_key_id résolu",
+      "cis_default_text": "No NTP key is set by default",
+      "candidate_default": null,
+      "candidate_kind": "unresolved",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/bsm-cr-n1.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-time-calendar-set.html"
+      ],
+      "scope": "Cisco IOS command reference and IOS 15M&T guide; platform/release applicability pending",
+      "dependencies": [
+        "L'authentification NTP doit être activée"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Every applicable server has a defined key; trust dependency checked ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Observed server has no key or invalid reference, with sufficient evidence ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Evidence or scope insufficient; partial absence is not proof ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Only if rule-specific inapplicability established; not inferred from missing command ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Dépendance aux clés de confiance versus critère CIS",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.3.2",
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "categories": [
+        "I",
+        "G"
+      ],
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "cis_condition": "Au moins un serveur NTP a une adresse IP utilisable",
+      "cis_default_text": "No servers are configured by default.",
+      "candidate_default": [],
+      "candidate_kind": "collection_candidate",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/bsm-cr-n1.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/15-mt/bsm-15-mt-book/bsm-time-calendar-set.html"
+      ],
+      "scope": "Cisco IOS command reference and IOS 15M&T guide; platform/release applicability pending",
+      "dependencies": [
+        "Nom DNS exige DNS opérationnel ou preuve complémentaire"
+      ],
+      "operational_evidence_candidate": "show ntp associations",
+      "verdicts": {
+        "PASS": "Required server association attested for full CIS audit ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Required server absent with sufficient evidence ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Evidence or scope insufficient; partial absence is not proof ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Only if rule-specific inapplicability established; not inferred from missing command ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "PASS structurel versus preuve opérationnelle",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.4.1",
+      "title": "Create a single 'interface loopback' (Automated)",
+      "categories": [
+        "I"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "cis_condition": "Au moins une interface loopback définie et correctement identifiée",
+      "cis_default_text": "There are no loopback interfaces defined by default.",
+      "candidate_default": "Aucune Loopback définie selon CIS",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/configuration/15-mt/ir-15-mt-book/ir-cfg-vir-if.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Libellé CIS single loopback: vérifier si exactement une requise"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Une Loopback IPv4 adressée; multiplicité à arbitrer ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Absence de Loopback adressée établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Inventaire incomplet ou multiplicité non arbitrée ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Exception CIS démontrée uniquement ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "REFERENCE_RECHECKED_SCOPE_PENDING",
+        "priority_issue": "Sens de Loopback unique",
+        "decision_note": "Création Loopback documentée; unicité non arbitrée.",
+        "new_source": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/configuration/15-mt/ir-15-mt-book/ir-cfg-vir-if.html",
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.4.2",
+      "title": "Set AAA 'source-interface' (Automated)",
+      "categories": [
+        "F",
+        "E",
+        "H"
+      ],
+      "ir_paths": [
+        "system.aaa.radius_source_interface"
+      ],
+      "cis_condition": "Source-interface AAA configurée et référence une interface existante",
+      "cis_default_text": null,
+      "candidate_default": "Aucune source imposée ne doit être inventée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i2.html",
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/security/d1/sec-d1-cr-book/sec-cr-i3.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Vérifier aussi TACACS source-interface, selon contexte"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Sources AAA applicables liées à une Loopback valide, sous réserve du critère strict ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Source requise absente ou non conforme, preuve suffisante ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Usage, couverture ou référence inconnus ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "AAA distant inutilisé et exception validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Type Loopback et couverture AAA",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.4.3",
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "categories": [
+        "F",
+        "I"
+      ],
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "cis_condition": "NTP source_interface pointe vers interface kind=loopback",
+      "cis_default_text": "Source address is determined by the outgoing interface.",
+      "candidate_default": "Source sélectionnée selon interface de sortie",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/command/bsm-cr-book/m_bsm-cr-n1.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Référence doit être résolue"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Source Loopback valide ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Source requise absente ou incorrecte établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Référence ou portée inconnue ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Exception CIS démontrée uniquement ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "2.4.4",
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "categories": [
+        "H",
+        "F"
+      ],
+      "ir_paths": [
+        "system.file_transfer"
+      ],
+      "cis_condition": "TFTP source-interface pointe vers loopback effective",
+      "cis_default_text": "The address of the closest interface to the destination is selected as the source address.",
+      "candidate_default": "Source sélectionnée vers destination; repli si interface indisponible",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/Cisco_IOS_Configuration_Fundamentals_Command_Reference/F_through_K.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Vérifier champ précis dans FileTransfer"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Source Loopback valide ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "TFTP applicable et source non conforme établie ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Usage ou référence inconnus ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "TFTP inutilisé et exception validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Exception TFTP et preuve usage",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.1.1",
+      "title": "Set 'no ip source-route' (Automated)",
+      "categories": [
+        "A",
+        "D"
+      ],
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "cis_condition": "ip source-route désactivé explicitement",
+      "cis_default_text": "Enabled by default",
+      "candidate_default": "true : source routing activé",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipapp/configuration/15-mt/iap-15-mt-book/iap-ipserv.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Distinguer no ip source-route et absence partielle"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Désactivation attestée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Activation explicite ou défaut applicable en configuration complète ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Valeur non observée ou défaut non applicable avec certitude ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Exception CIS démontrée uniquement ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.1.3",
+      "title": "Set 'no interface tunnel' (Automated)",
+      "categories": [
+        "I",
+        "G"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "cis_condition": "Aucune interface kind=tunnel effective n'est définie",
+      "cis_default_text": "No tunnel interfaces are defined",
+      "candidate_default": "Aucun tunnel selon CIS; absence à établir par inventaire",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/interface/configuration/15-sy/ir-15-sy-book/ir-impl-tun.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Audit utilise show ip int brief: preuve opérationnelle peut être requise"
+      ],
+      "operational_evidence_candidate": "show ip interface brief",
+      "verdicts": {
+        "PASS": "Inventaire complet sans tunnel ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Au moins une interface Tunnel définie, même shutdown ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Inventaire incomplet ou contradictoire ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Exception CIS démontrée uniquement; besoin métier distinct ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Exception métier Tunnel distincte du CIS",
+        "decision_note": "Exception métier distincte du verdict strict.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.1.4",
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "categories": [
+        "H",
+        "A",
+        "F"
+      ],
+      "ir_paths": [
+        "interfaces"
+      ],
+      "cis_condition": "Chaque interface concernée active urpf_enabled=true avec mode conforme",
+      "cis_default_text": "Unicast RPF is disabled.",
+      "candidate_default": "false : uRPF désactivé sur interface",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipswitch/command/reference/isw_book/isw_i1.html",
+        "https://www.cisco.com/en/US/docs/ios-xml/ios/sec_data_urpf/configuration/15-1s/sec-unicast-rpf-loose.html"
+      ],
+      "scope": "IOS version et plateforme à confirmer",
+      "dependencies": [
+        "Déterminer interfaces externes et routes asymétriques"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Périmètre non vide établi, toutes interfaces conformes au mode requis ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation établie sur interface applicable ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Périmètre, mode, inventaire ou défaut indéterminé ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Périmètre vide démontré et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Périmètre uRPF et mode rx/any",
+        "decision_note": "Périmètre vide non justifié ne vaut pas PASS ni N/A.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "title": "Set 'key chain' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Une chaîne de clés EIGRP nécessaire est déclarée",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucune chaîne présumée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre son usage sur les interfaces EIGRP"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Une chaîne de clés EIGRP nécessaire est déclarée; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "title": "Set 'key' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Chaque chaîne EIGRP concernée contient au moins une entrée key",
+      "cis_default_text": null,
+      "candidate_default": "Aucun identifiant à inventer",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre identité de chaîne"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque chaîne EIGRP concernée contient au moins une entrée key; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "title": "Set 'key-string' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Chaque key EIGRP concernée a secret_configured=true",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucun secret implicite",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Aucun secret brut; contrôler usage réel"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque key EIGRP concernée a secret_configured=true; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "categories": [
+        "I",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "cis_condition": "Une famille address-family ipv4 autonome est configurée pour EIGRP nommé",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucune famille IPv4 présumée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-a1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Distinguer mode named/classic, AS et AF"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Une famille address-family ipv4 autonome est configurée pour EIGRP nommé; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "title": "Set 'af-interface default' (Automated)",
+      "categories": [
+        "I",
+        "H",
+        "E"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "cis_condition": "Un bloc af-interface default applicable est présent",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucun bloc default explicite présumé",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-a1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Ne pas inventer une interface physique default"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Un bloc af-interface default applicable est présent; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "title": "Set 'authentication key-chain' (Automated)",
+      "categories": [
+        "E",
+        "F",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "cis_condition": "Chaque interface EIGRP nommée concernée a authentication.key_chain_reference résolue",
+      "cis_default_text": "No key chains are specified for EIGRP",
+      "candidate_default": "Aucune chaîne EIGRP par défaut",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-a1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre clé via routing.key_chains"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface EIGRP nommée concernée a authentication.key_chain_reference résolue; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "title": "Set 'authentication mode md5' (Automated)",
+      "categories": [
+        "E",
+        "A",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "cis_condition": "Chaque interface EIGRP nommée concernée a authentication.method=md5",
+      "cis_default_text": "Not defined",
+      "candidate_default": "Authentification désactivée par défaut",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-a1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Évaluer named vs classic et override interface"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface EIGRP nommée concernée a authentication.method=md5; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "cis_condition": "Chaque interface EIGRP classique concernée référence une key-chain valide",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucune chaîne EIGRP par défaut",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-i1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre AS/AF et chaîne"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface EIGRP classique concernée référence une key-chain valide; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "categories": [
+        "A",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "cis_condition": "Chaque interface EIGRP classique concernée configure authentication.method=md5",
+      "cis_default_text": "Not set",
+      "candidate_default": "Authentification désactivée par défaut",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_eigrp/command/ire-cr-book/ire-i1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Vérifier AS et mode effective"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface EIGRP classique concernée configure authentication.method=md5; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "categories": [
+        "E",
+        "A",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "cis_condition": "Les zones OSPF applicables ont authentication.method=message_digest",
+      "cis_default_text": "Not set",
+      "candidate_default": "Pas d’authentification OSPF par défaut",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/support/docs/ip/open-shortest-path-first-ospf/13697-25.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre zone, interface et négations"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Les zones OSPF applicables ont authentication.method=message_digest; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "cis_condition": "Chaque interface OSPF concernée configure une clé MD5 message-digest",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucune clé MD5 présumée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/support/docs/ip/open-shortest-path-first-ospf/13697-25.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre référence au processus OSPF et key-id"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface OSPF concernée configure une clé MD5 message-digest; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Couverture des interfaces OSPF",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "title": "Set 'key chain' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Chaîne de clés RIP requise déclarée",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucune chaîne présumée",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Vérifier liaison aux interfaces RIP"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaîne de clés RIP requise déclarée; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "title": "Set 'key' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Chaîne RIP concernée contient au moins une entrée key",
+      "cis_default_text": null,
+      "candidate_default": "Aucun identifiant à inventer",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre chaîne utilisée"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaîne RIP concernée contient au moins une entrée key; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "title": "Set 'key-string' (Automated)",
+      "categories": [
+        "F",
+        "H",
+        "I"
+      ],
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "cis_condition": "Clés RIP concernées ont secret_configured=true",
+      "cis_default_text": "Not set",
+      "candidate_default": "Aucun secret implicite",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios/iproute_pi/command/reference/iri_book/iri_pi1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Ne pas exposer mot de passe"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Clés RIP concernées ont secret_configured=true; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "categories": [
+        "F",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "cis_condition": "Chaque interface RIP concernée référence une key-chain définie",
+      "cis_default_text": "Not set",
+      "candidate_default": "Sans chaîne aucune authentification",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_rip/command/irr-cr-book/irr-cr-rip.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre chaîne et interface"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface RIP concernée référence une key-chain définie; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": null,
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "categories": [
+        "C",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "cis_condition": "Chaque interface RIP concernée a authentication mode MD5",
+      "cis_default_text": "Not set",
+      "candidate_default": "Mode text par défaut; sans chaîne pas d’authentification",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_rip/command/irr-cr-book/irr-cr-rip.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Vérifier méthode effective et négation"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque interface RIP concernée a authentication mode MD5; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Mode text versus activation RIP",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "title": "Set 'neighbor password' (Automated)",
+      "categories": [
+        "E",
+        "F",
+        "H"
+      ],
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "cis_condition": "Chaque voisin BGP concerné possède une authentification par mot de passe configurée",
+      "cis_default_text": "Not set",
+      "candidate_default": "Pas de mot de passe implicite présumé",
+      "candidate_kind": "text_or_description_requires_normalization",
+      "sources": [
+        "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_bgp/command/irg-cr-book/bgp-m1.html"
+      ],
+      "scope": "Cisco IOS; version, plateforme et couverture à valider",
+      "dependencies": [
+        "Résoudre voisins/groupes de pairs et héritage; aucun secret brut"
+      ],
+      "operational_evidence_candidate": null,
+      "verdicts": {
+        "PASS": "Chaque voisin BGP concerné possède une authentification par mot de passe configurée; couverture applicable démontrée ; couverture requise et preuves suffisantes, défaut seulement après validation de sa portée et du critère CIS.",
+        "FAIL": "Violation démontrée du critère positif sur périmètre applicable, y compris défaut documenté non conforme ; violation décisive attestée, même dans un extrait si la preuve suffit; absence seule non probante hors périmètre couvert.",
+        "UNKNOWN": "Applicabilité, inventaire, héritage ou preuve insuffisants ; conflit non résolu, défaut non validé ou couverture insuffisante, sauf violation décisive déjà prouvée.",
+        "NOT_APPLICABLE": "Absence du protocole ou de la variante concernée démontrée et exception CIS validée ; appliquer uniquement si exception CIS validée, sinon évaluer la règle ou UNKNOWN si indéterminée."
+      },
+      "validation_phase26": {
+        "status": "PRIOR_REVIEW_NOT_INDEPENDENTLY_REVALIDATED",
+        "priority_issue": "Portée des peer-groups BGP",
+        "decision_note": "Conserver les conditions provisoires; vérifier source exacte et portée avant activation.",
+        "new_source": null,
+        "automatic_application": false
+      },
+      "automatic_application": false
+    }
+  ]
+}

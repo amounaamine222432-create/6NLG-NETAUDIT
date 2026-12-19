@@ -1,0 +1,632 @@
+{
+  "configurations": 10,
+  "chain_ok": 10,
+  "assertions": 53,
+  "matches": 48,
+  "mismatches": [
+    {
+      "id": "SQ-C03",
+      "rule": "SQ-04",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "match": false
+    },
+    {
+      "id": "SQ-C03",
+      "rule": "SQ-05",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "match": false
+    },
+    {
+      "id": "NG-C01",
+      "rule": "5.1.1",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "match": false
+    },
+    {
+      "id": "NG-C01",
+      "rule": "EXT-04",
+      "expected": "PASS",
+      "actual": "FAIL",
+      "match": false
+    },
+    {
+      "id": "NG-C02",
+      "rule": "5.1.1",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "match": false
+    }
+  ],
+  "results": [
+    {
+      "id": "SQ-C01",
+      "vendor": "squid",
+      "directives": 24,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/SQ-C01/squid.conf",
+          "line": 17,
+          "pattern": "access.conf",
+          "resolved": [
+            "benchmark_complex_10/SQ-C01/access.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "PASS": 17,
+        "UNKNOWN": 2,
+        "FAIL": 1
+      },
+      "checks": [
+        {
+          "rule": "SQ-02",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-06",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-07",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-09",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-13",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-15",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-16",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "sha256": "12a555e65668326a10b0fc80026cb8991fbcebfe2793c3ff4567666bb6542b51",
+      "chain_ok": true
+    },
+    {
+      "id": "SQ-C02",
+      "vendor": "squid",
+      "directives": 23,
+      "includes": [],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "FAIL": 13,
+        "PASS": 7
+      },
+      "checks": [
+        {
+          "rule": "SQ-01",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-03",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-06",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-07",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-09",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-13",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-15",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        }
+      ],
+      "sha256": "4999f30daae26be4774d8c9d21fe4c910867adf3cbb14c8454ab80d8fc97c145",
+      "chain_ok": true
+    },
+    {
+      "id": "SQ-C03",
+      "vendor": "squid",
+      "directives": 25,
+      "includes": [],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "PASS": 17,
+        "UNKNOWN": 2,
+        "FAIL": 1
+      },
+      "checks": [
+        {
+          "rule": "SQ-04",
+          "expected": "FAIL",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "SQ-05",
+          "expected": "FAIL",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "SQ-06",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-09",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "sha256": "c8800fcf6b2570552f8ff5c54f5e770164a4ce415906f4852a3b9f0b176d5942",
+      "chain_ok": true
+    },
+    {
+      "id": "SQ-C04",
+      "vendor": "squid",
+      "directives": 26,
+      "includes": [],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "PASS": 10,
+        "UNKNOWN": 1,
+        "FAIL": 9
+      },
+      "checks": [
+        {
+          "rule": "SQ-06",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-07",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-08",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-09",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "SQ-13",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "sha256": "7e22a2fd699cef550f1ba59132f9254697fe984a71a8fe0999a4f8888c230a96",
+      "chain_ok": true
+    },
+    {
+      "id": "SQ-C05",
+      "vendor": "squid",
+      "directives": 21,
+      "includes": [],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "PASS": 17,
+        "UNKNOWN": 2,
+        "FAIL": 1
+      },
+      "checks": [
+        {
+          "rule": "SQ-06",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-07",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-08",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-09",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-15",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "SQ-16",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "sha256": "7c78518ca7f2f68a386239c7e71022788370c18d35328bc0abed0f20a6d52d7e",
+      "chain_ok": true
+    },
+    {
+      "id": "NG-C01",
+      "vendor": "nginx",
+      "directives": 52,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/NG-C01/nginx.conf",
+          "line": 23,
+          "pattern": "sites.conf",
+          "resolved": [
+            "benchmark_complex_10/NG-C01/sites.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "MANUAL": 12,
+        "PASS": 24,
+        "FAIL": 6,
+        "UNKNOWN": 2,
+        "N/A": 2
+      },
+      "checks": [
+        {
+          "rule": "2.5.1",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "4.1.4",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "4.1.8",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "5.1.1",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "5.2.4",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "5.2.5",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "EXT-04",
+          "expected": "PASS",
+          "actual": "FAIL",
+          "match": false
+        }
+      ],
+      "sha256": "4d69fc38623146b877c3b4db18dc79d4f61ce466032ddfc4124195a300007088",
+      "chain_ok": true
+    },
+    {
+      "id": "NG-C02",
+      "vendor": "nginx",
+      "directives": 43,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/NG-C02/nginx.conf",
+          "line": 23,
+          "pattern": "sites.conf",
+          "resolved": [
+            "benchmark_complex_10/NG-C02/sites.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "MANUAL": 12,
+        "PASS": 21,
+        "FAIL": 9,
+        "N/A": 3,
+        "UNKNOWN": 1
+      },
+      "checks": [
+        {
+          "rule": "2.5.1",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "4.1.4",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "4.1.8",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "5.1.1",
+          "expected": "FAIL",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "5.2.4",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "5.2.5",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        }
+      ],
+      "sha256": "062b50694bede24ad729006ace9b3f29089a32d7edd9ebea3613cf14a21791f0",
+      "chain_ok": true
+    },
+    {
+      "id": "NG-C03",
+      "vendor": "nginx",
+      "directives": 49,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/NG-C03/nginx.conf",
+          "line": 23,
+          "pattern": "sites.conf",
+          "resolved": [
+            "benchmark_complex_10/NG-C03/sites.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "MANUAL": 12,
+        "PASS": 21,
+        "FAIL": 10,
+        "N/A": 3
+      },
+      "checks": [
+        {
+          "rule": "4.1.8",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "2.5.3",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "EXT-04",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        }
+      ],
+      "sha256": "4d69fc38623146b877c3b4db18dc79d4f61ce466032ddfc4124195a300007088",
+      "chain_ok": true
+    },
+    {
+      "id": "NG-C04",
+      "vendor": "nginx",
+      "directives": 49,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/NG-C04/nginx.conf",
+          "line": 23,
+          "pattern": "sites.conf",
+          "resolved": [
+            "benchmark_complex_10/NG-C04/sites.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "MANUAL": 12,
+        "PASS": 28,
+        "FAIL": 4,
+        "N/A": 1,
+        "UNKNOWN": 1
+      },
+      "checks": [
+        {
+          "rule": "4.1.10",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "4.1.4",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "4.1.8",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "5.2.5",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "sha256": "4d69fc38623146b877c3b4db18dc79d4f61ce466032ddfc4124195a300007088",
+      "chain_ok": true
+    },
+    {
+      "id": "NG-C05",
+      "vendor": "nginx",
+      "directives": 53,
+      "includes": [
+        {
+          "source": "benchmark_complex_10/NG-C05/nginx.conf",
+          "line": 23,
+          "pattern": "sites.conf",
+          "resolved": [
+            "benchmark_complex_10/NG-C05/sites.conf"
+          ],
+          "method": "relative"
+        }
+      ],
+      "issues": [],
+      "classification_diagnostics": [],
+      "context_complete": true,
+      "conservation": true,
+      "rule_count_ok": true,
+      "counts": {
+        "MANUAL": 12,
+        "PASS": 23,
+        "FAIL": 10,
+        "N/A": 1
+      },
+      "checks": [
+        {
+          "rule": "4.1.10",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "5.2.4",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "5.2.5",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "EXT-03",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        }
+      ],
+      "sha256": "4d69fc38623146b877c3b4db18dc79d4f61ce466032ddfc4124195a300007088",
+      "chain_ok": true
+    }
+  ],
+  "native_validation": "NOT_RUN",
+  "scope": "selected independent expectations, not exhaustive CIS validation"
+}

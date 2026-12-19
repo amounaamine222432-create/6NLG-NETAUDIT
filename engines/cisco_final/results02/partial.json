@@ -1,0 +1,1604 @@
+{
+  "mode": "FINAL_STATIC_VERDICT_REVIEW",
+  "snapshot_sha256": "cbf4a5eebe4728b804753161d3d1542ec6f986158727a9527d41b997dc101a6c",
+  "partial_config": true,
+  "automatic_application": false,
+  "verdict_changes_authorized": false,
+  "attestation_authenticated": false,
+  "controls": [
+    {
+      "cis_id": "1.1.1",
+      "title": "Enable 'aaa new-model' (Automated)",
+      "status": "PASS",
+      "reason": "AAA new-model actif",
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "AAA new-model actif",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.2",
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "status": "PASS",
+      "reason": "Au moins une liste applicable correctement configurée",
+      "ir_paths": [
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Au moins une liste applicable correctement configurée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.3",
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "status": "PASS",
+      "reason": "Au moins une liste applicable correctement configurée",
+      "ir_paths": [
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Au moins une liste applicable correctement configurée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.4",
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "status": "PASS",
+      "reason": "Lignes console: AAA login résolu",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Lignes console: AAA login résolu",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.5",
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.6",
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Lignes vty: AAA login résolu",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Lignes vty: AAA login résolu",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.7",
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.8",
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.9",
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.10",
+      "title": "Set 'aaa accounting network' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.11",
+      "title": "Set 'aaa accounting system' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.1",
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "status": "UNKNOWN",
+      "reason": "niveau de privilège local = 1",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "niveau de privilège local = 1",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.2",
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Transport des lignes; couverture requise pour PASS",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Transport des lignes; couverture requise pour PASS",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.3",
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "no exec sur AUX",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "no exec sur AUX",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.4",
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "ir_paths": [
+        "system.management.lines",
+        "security.acls"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.5",
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "ir_paths": [
+        "system.management.lines",
+        "security.acls"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.6",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Timeout explicite 1–600 s; absence non résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.7",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Timeout explicite 1–600 s; absence non résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.8",
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.9",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Timeout explicite 1–600 s; absence non résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.10",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Timeout explicite 1–600 s; absence non résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.11",
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Transport des lignes; couverture requise pour PASS",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Transport des lignes; couverture requise pour PASS",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.3.1",
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: banner exec",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Preuve requise absente: banner exec",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.3.2",
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: banner login",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Preuve requise absente: banner login",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.3.3",
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: banner motd",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: banner motd",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.4.1",
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.4.2",
+      "title": "Enable 'service password-encryption' (Automated)",
+      "status": "FAIL",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.4.3",
+      "title": "Set 'username secret' for all local users (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Type de secret de chaque utilisateur; aucun secret exposé",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Type de secret de chaque utilisateur; aucun secret exposé",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.1",
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.communities",
+        "system.snmp.hosts"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.2",
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Classification des communautés SNMP",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Classification des communautés SNMP",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.3",
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Classification des communautés SNMP",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Classification des communautés SNMP",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.4",
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "status": "FAIL",
+      "reason": "Absence de communauté RW",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Absence de communauté RW",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.5",
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.6",
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "status": "UNKNOWN",
+      "reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.7",
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: snmp-server host",
+      "ir_paths": [
+        "system.snmp.hosts"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Preuve requise absente: snmp-server host",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.8",
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Valeur non observée",
+      "ir_paths": [
+        "system.snmp.snmp_traps_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Valeur non observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.9",
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.groups"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.10",
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.users"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "title": "Set the 'hostname' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: hostname",
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: hostname",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "title": "Set the 'ip domain-name' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: domain_name",
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: domain_name",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Taille des clés RSA installées à confirmer opérationnellement",
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Taille des clés RSA installées à confirmer opérationnellement",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "status": "PASS",
+      "reason": "timeout_seconds=60, limite CIS de référence=60",
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "timeout_seconds=60, limite CIS de référence=60",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "status": "PASS",
+      "reason": "authentication_retries=2, limite CIS de référence=3",
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "authentication_retries=2, limite CIS de référence=3",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "status": "FAIL",
+      "reason": "Condition contredite: SSHv2",
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Condition contredite: SSHv2",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.2",
+      "title": "Set 'no cdp run' (Automated)",
+      "status": "FAIL",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.3",
+      "title": "Set 'no ip bootp server' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.4",
+      "title": "Set 'no service dhcp' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.5",
+      "title": "Set 'no ip identd' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.6",
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.7",
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.8",
+      "title": "Set 'no service pad' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.1",
+      "title": "Set 'logging on' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.2",
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "status": "PASS",
+      "reason": "Tampon actif avec taille positive; dimensionnement métier non vérifié",
+      "ir_paths": [
+        "system.logging.buffer_size_bytes"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Tampon actif avec taille positive; dimensionnement métier non vérifié",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.3",
+      "title": "Set 'logging console critical' (Automated)",
+      "status": "PASS",
+      "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.4",
+      "title": "Set IP address for 'logging host' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Au moins un logging host IP",
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Au moins un logging host IP",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.5",
+      "title": "Set 'logging trap informational' (Automated)",
+      "status": "PASS",
+      "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.6",
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: service timestamps debug datetime",
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: service timestamps debug datetime",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.7",
+      "title": "Set 'logging source interface' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: source-interface logging résolue",
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: source-interface logging résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "title": "Set 'ntp authenticate' (Automated)",
+      "status": "FAIL",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "FAIL",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: Clé NTP sans exposition du secret",
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Preuve requise absente: Clé NTP sans exposition du secret",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Clé NTP approuvée et définie",
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Clé NTP approuvée et définie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Chaque serveur NTP doit référencer une clé définie et approuvée",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Chaque serveur NTP doit référencer une clé définie et approuvée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.2",
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Serveur NTP IP déclaré",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Serveur NTP IP déclaré",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.1",
+      "title": "Create a single 'interface loopback' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Une seule loopback adressée; cardinalité sur inventaire couvert",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Une seule loopback adressée; cardinalité sur inventaire couvert",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.2",
+      "title": "Set AAA 'source-interface' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.aaa.servers",
+        "system.aaa.server_groups"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.3",
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Source interface Loopback",
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Source interface Loopback",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.4",
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.file_transfer.tftp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.1.1",
+      "title": "Set 'no ip source-route' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.1.3",
+      "title": "Set 'no interface tunnel' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Inventaire des interfaces Tunnel",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Inventaire des interfaces Tunnel",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.1.4",
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "title": "Set 'key chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "title": "Set 'key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "title": "Set 'key-string' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "title": "Set 'af-interface default' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "title": "Set 'authentication key-chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "title": "Set 'authentication mode md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "title": "Set 'key chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "title": "Set 'key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "title": "Set 'key-string' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "title": "Set 'neighbor password' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    }
+  ],
+  "manual_controls": [
+    "3.1.2",
+    "3.2.1",
+    "3.2.2"
+  ],
+  "counts": {
+    "FAIL": 5,
+    "NOT_APPLICABLE": 0,
+    "PASS": 26,
+    "UNKNOWN": 56
+  },
+  "completeness_declared": false,
+  "completeness_verified": false,
+  "ios15_defaults_assumed": false,
+  "conditional_counts": {
+    "FAIL": 5,
+    "NOT_APPLICABLE": 0,
+    "PASS": 26,
+    "UNKNOWN": 56
+  },
+  "conditional_changes": 0
+}

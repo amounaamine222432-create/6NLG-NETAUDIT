@@ -1,0 +1,6 @@
+Standard IP access list MGMT
+ 10 permit 192.0.2.0 0.0.0.255
+ 20 deny any log
+Extended IP access list EDGE
+ 10 deny tcp any any eq 22
+ 20 permit ip any any

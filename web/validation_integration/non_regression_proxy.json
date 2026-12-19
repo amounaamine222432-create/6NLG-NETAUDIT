@@ -1,0 +1,19 @@
+{
+  "historical": {
+    "cases": 189,
+    "matches": 189
+  },
+  "complex": {
+    "cases": 53,
+    "matches": 53
+  },
+  "adversarial": {
+    "cases": 14,
+    "matches": 14
+  },
+  "total_cases": 256,
+  "total_matches": 256,
+  "native_validation": "NOT_RUN",
+  "runtime_validation": "PENDING",
+  "policy_scope": "laboratory, HSTS minimum 1 year retained for historical comparability"
+}

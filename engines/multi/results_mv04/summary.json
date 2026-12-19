@@ -1,0 +1,59 @@
+{
+  "fortigate-compliant": {
+    "counts": {
+      "PASS": 9,
+      "UNKNOWN": 42,
+      "MANUAL": 13
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 37,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 4,
+      "INCOMPLETE_CONJUNCTION": 1
+    },
+    "implemented": 14,
+    "source_sha256": "617ac0c63581783bd61c446e54e3077834f251bd67a7a69dea94523b0936e850"
+  },
+  "fortigate-noncompliant": {
+    "counts": {
+      "UNKNOWN": 49,
+      "MANUAL": 13,
+      "FAIL": 2
+    },
+    "unknown_reasons": {
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 9,
+      "EVALUATOR_NOT_IMPLEMENTED": 37,
+      "INCOMPLETE_CONJUNCTION": 3
+    },
+    "implemented": 14,
+    "source_sha256": "e9840a255927fc6b2cb91617753d163257f93373ecbb8a40e2ef3e5f2cb50b4f"
+  },
+  "juniper-junos-compliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 139,
+      "PASS": 7
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 133,
+      "SNMP_INVENTORY_NOT_ATTESTED": 3,
+      "ABSENCE_NOT_ATTESTED": 2,
+      "NTP_INVENTORY_NOT_ATTESTED": 1
+    },
+    "implemented": 13,
+    "source_sha256": "af6bb19d657ca678ff72ea4cad91fe1c103bea48727c8b5bf4c4ac578988382d"
+  },
+  "juniper-junos-noncompliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 139,
+      "FAIL": 7
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 133,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 5,
+      "ABSENCE_NOT_ATTESTED": 1
+    },
+    "implemented": 13,
+    "source_sha256": "2c85f1a2133ed779430b229bf1b1e1bd51fa101a17818cb112809b55d52c17ee"
+  }
+}

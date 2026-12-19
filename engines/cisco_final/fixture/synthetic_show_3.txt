@@ -1,0 +1,3 @@
+show ip ssh
+SSH Enabled - version 2.0
+Authentication timeout: 60 secs; Authentication retries: 2

@@ -1,0 +1,44 @@
+[
+  {
+    "case": "R01_SECURE_NO_HEADER",
+    "status": "PASS",
+    "checks": [
+      {
+        "rule": "NDTS-8.1",
+        "expected": "PASS",
+        "actual": "PASS"
+      },
+      {
+        "rule": "NDTS-2.5",
+        "expected": "PASS",
+        "actual": "PASS"
+      },
+      {
+        "rule": "NDTS-8.7",
+        "expected": "PASS",
+        "actual": "PASS"
+      }
+    ]
+  },
+  {
+    "case": "R02_INSECURE_NO_HEADER",
+    "status": "PASS",
+    "checks": [
+      {
+        "rule": "NDTS-8.1",
+        "expected": "FAIL",
+        "actual": "FAIL"
+      },
+      {
+        "rule": "NDTS-2.5",
+        "expected": "PASS",
+        "actual": "PASS"
+      }
+    ]
+  },
+  {
+    "case": "R03_MIXED_NO_HEADER",
+    "status": "NOT_COMPLETED",
+    "checks": []
+  }
+]

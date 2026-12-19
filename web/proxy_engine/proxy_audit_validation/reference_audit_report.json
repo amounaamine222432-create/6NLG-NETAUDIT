@@ -1,0 +1,963 @@
+{
+  "processed": 254,
+  "catalog": 66,
+  "static_subchecks": 54,
+  "manual": 12,
+  "not_implemented": 0,
+  "counts": {
+    "MANUAL": 1632,
+    "PASS": 1874,
+    "FAIL": 3047,
+    "N/A": 878,
+    "UNKNOWN": 1185
+  },
+  "by_rule": {
+    "SQ-01": {
+      "PASS": 57,
+      "UNKNOWN": 11,
+      "FAIL": 50
+    },
+    "SQ-02": {
+      "PASS": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-03": {
+      "PASS": 57,
+      "UNKNOWN": 11,
+      "FAIL": 50
+    },
+    "SQ-04": {
+      "PASS": 56,
+      "FAIL": 51,
+      "UNKNOWN": 11
+    },
+    "SQ-05": {
+      "PASS": 55,
+      "FAIL": 52,
+      "UNKNOWN": 11
+    },
+    "SQ-06": {
+      "PASS": 66,
+      "FAIL": 41,
+      "UNKNOWN": 11
+    },
+    "SQ-07": {
+      "PASS": 67,
+      "UNKNOWN": 11,
+      "FAIL": 40
+    },
+    "SQ-08": {
+      "PASS": 67,
+      "UNKNOWN": 11,
+      "FAIL": 40
+    },
+    "SQ-09": {
+      "FAIL": 101,
+      "PASS": 6,
+      "UNKNOWN": 11
+    },
+    "SQ-10": {
+      "PASS": 86,
+      "FAIL": 21,
+      "UNKNOWN": 11
+    },
+    "SQ-11": {
+      "PASS": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-12": {
+      "PASS": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-13": {
+      "PASS": 7,
+      "UNKNOWN": 11,
+      "FAIL": 100
+    },
+    "SQ-14": {
+      "FAIL": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-15": {
+      "PASS": 32,
+      "FAIL": 75,
+      "UNKNOWN": 11
+    },
+    "SQ-16": {
+      "FAIL": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-17": {
+      "PASS": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-18": {
+      "FAIL": 106,
+      "PASS": 1,
+      "UNKNOWN": 11
+    },
+    "SQ-19": {
+      "PASS": 107,
+      "UNKNOWN": 11
+    },
+    "SQ-20": {
+      "PASS": 3,
+      "FAIL": 104,
+      "UNKNOWN": 11
+    },
+    "1.1.1": {
+      "MANUAL": 136
+    },
+    "1.2.1": {
+      "MANUAL": 136
+    },
+    "1.2.2": {
+      "MANUAL": 136
+    },
+    "2.1.1": {
+      "PASS": 108,
+      "UNKNOWN": 28
+    },
+    "2.2.1": {
+      "MANUAL": 136
+    },
+    "2.2.2": {
+      "MANUAL": 136
+    },
+    "2.2.3": {
+      "MANUAL": 136
+    },
+    "2.3.1": {
+      "MANUAL": 136
+    },
+    "2.3.2": {
+      "MANUAL": 136
+    },
+    "2.3.3": {
+      "MANUAL": 136
+    },
+    "2.4.1": {
+      "PASS": 108,
+      "UNKNOWN": 28
+    },
+    "2.4.2": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "2.4.3": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "2.4.4": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "2.5.1": {
+      "FAIL": 53,
+      "PASS": 55,
+      "UNKNOWN": 28
+    },
+    "2.5.2": {
+      "MANUAL": 136
+    },
+    "2.5.3": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "2.5.4": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "3.1": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "3.2": {
+      "PASS": 66,
+      "FAIL": 42,
+      "UNKNOWN": 28
+    },
+    "3.3": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "3.4": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "4.1.1": {
+      "FAIL": 95,
+      "N/A": 11,
+      "PASS": 2,
+      "UNKNOWN": 28
+    },
+    "4.1.2": {
+      "N/A": 95,
+      "PASS": 13,
+      "UNKNOWN": 28
+    },
+    "4.1.3": {
+      "MANUAL": 136
+    },
+    "4.1.4": {
+      "N/A": 95,
+      "FAIL": 13,
+      "UNKNOWN": 28
+    },
+    "4.1.5": {
+      "N/A": 95,
+      "UNKNOWN": 41
+    },
+    "4.1.6": {
+      "MANUAL": 136
+    },
+    "4.1.7": {
+      "N/A": 95,
+      "FAIL": 13,
+      "UNKNOWN": 28
+    },
+    "4.1.8": {
+      "N/A": 95,
+      "FAIL": 12,
+      "UNKNOWN": 28,
+      "PASS": 1
+    },
+    "4.1.9": {
+      "N/A": 105,
+      "FAIL": 3,
+      "UNKNOWN": 28
+    },
+    "4.1.10": {
+      "N/A": 105,
+      "PASS": 2,
+      "FAIL": 1,
+      "UNKNOWN": 28
+    },
+    "4.1.11": {
+      "N/A": 95,
+      "PASS": 13,
+      "UNKNOWN": 28
+    },
+    "5.1.1": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "5.1.2": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "5.2.1": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "5.2.2": {
+      "PASS": 68,
+      "FAIL": 40,
+      "UNKNOWN": 28
+    },
+    "5.2.3": {
+      "PASS": 108,
+      "UNKNOWN": 28
+    },
+    "5.2.4": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "5.2.5": {
+      "FAIL": 101,
+      "PASS": 7,
+      "UNKNOWN": 28
+    },
+    "EXT-01": {
+      "FAIL": 95,
+      "PASS": 13,
+      "UNKNOWN": 28
+    },
+    "EXT-02": {
+      "PASS": 108,
+      "UNKNOWN": 28
+    },
+    "EXT-03": {
+      "N/A": 87,
+      "FAIL": 21,
+      "UNKNOWN": 28
+    },
+    "EXT-04": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "EXT-05": {
+      "FAIL": 108,
+      "UNKNOWN": 28
+    },
+    "EXT-06": {
+      "PASS": 107,
+      "FAIL": 1,
+      "UNKNOWN": 28
+    }
+  },
+  "unknown_reason_occurrences": 1209,
+  "unknown_reasons_are_multi_label": true,
+  "unknown_reasons": [
+    {
+      "id": "4.1.5",
+      "reason": "CIPHER_EXPANSION_AND_TLS_LIBRARY_REQUIRED",
+      "count": 30
+    },
+    {
+      "id": "2.1.1",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 25
+    },
+    {
+      "id": "2.4.1",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 24
+    },
+    {
+      "id": "2.4.2",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 24
+    },
+    {
+      "id": "2.4.3",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 23
+    },
+    {
+      "id": "2.4.4",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 25
+    },
+    {
+      "id": "2.5.1",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 24
+    },
+    {
+      "id": "2.5.3",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 24
+    },
+    {
+      "id": "2.5.4",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 16
+    },
+    {
+      "id": "3.1",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 22
+    },
+    {
+      "id": "3.2",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 22
+    },
+    {
+      "id": "3.3",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 22
+    },
+    {
+      "id": "3.4",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 14
+    },
+    {
+      "id": "4.1.1",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 22
+    },
+    {
+      "id": "4.1.2",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 14
+    },
+    {
+      "id": "4.1.4",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 8
+    },
+    {
+      "id": "4.1.7",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 15
+    },
+    {
+      "id": "4.1.8",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 9
+    },
+    {
+      "id": "4.1.9",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 22
+    },
+    {
+      "id": "4.1.10",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 22
+    },
+    {
+      "id": "4.1.11",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 13
+    },
+    {
+      "id": "5.1.1",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 16
+    },
+    {
+      "id": "5.1.2",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 16
+    },
+    {
+      "id": "5.2.1",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 25
+    },
+    {
+      "id": "5.2.2",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 25
+    },
+    {
+      "id": "5.2.3",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 24
+    },
+    {
+      "id": "5.2.4",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 16
+    },
+    {
+      "id": "5.2.5",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 16
+    },
+    {
+      "id": "EXT-01",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 23
+    },
+    {
+      "id": "EXT-02",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 25
+    },
+    {
+      "id": "EXT-03",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 25
+    },
+    {
+      "id": "EXT-04",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 24
+    },
+    {
+      "id": "EXT-05",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 24
+    },
+    {
+      "id": "EXT-06",
+      "reason": "EXPLICIT_PATTERN",
+      "count": 25
+    },
+    {
+      "id": "3.4",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 2
+    },
+    {
+      "id": "4.1.2",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "4.1.4",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 8
+    },
+    {
+      "id": "4.1.5",
+      "reason": "NO_OBSERVED_TLS_SCOPE",
+      "count": 8
+    },
+    {
+      "id": "4.1.7",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "4.1.8",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "4.1.11",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "2.5.4",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "3.4",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "4.1.2",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.1.1",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "5.1.2",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "5.2.4",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "5.2.5",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 9
+    },
+    {
+      "id": "4.1.4",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 11
+    },
+    {
+      "id": "4.1.8",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 8
+    },
+    {
+      "id": "EXT-05",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 9
+    },
+    {
+      "id": "2.1.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.4.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.4.2",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.4.3",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.4.4",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.5.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.5.3",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.5.4",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "3.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "3.2",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "3.3",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "3.4",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.2",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.4",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.5",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.7",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.8",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.9",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.10",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.11",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.1.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.1.2",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.2.1",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.2.2",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.2.3",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.2.4",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "5.2.5",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-01",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-02",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-03",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-04",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-05",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "EXT-06",
+      "reason": "NO_COMPLETE_HTTP_SERVICE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "2.4.4",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 2
+    },
+    {
+      "id": "5.2.1",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 2
+    },
+    {
+      "id": "5.2.2",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 3
+    },
+    {
+      "id": "2.5.4",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 1
+    },
+    {
+      "id": "3.1",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 5
+    },
+    {
+      "id": "3.2",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 5
+    },
+    {
+      "id": "4.1.1",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 3
+    },
+    {
+      "id": "4.1.7",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 1
+    },
+    {
+      "id": "4.1.11",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 3
+    },
+    {
+      "id": "2.4.1",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 1
+    },
+    {
+      "id": "2.4.2",
+      "reason": "UNSUPPORTED_LISTENER_BINDINGS",
+      "count": 1
+    },
+    {
+      "id": "2.5.3",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 1
+    },
+    {
+      "id": "5.2.3",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 1
+    },
+    {
+      "id": "EXT-01",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 2
+    },
+    {
+      "id": "EXT-04",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "count": 1
+    },
+    {
+      "id": "2.4.3",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 2
+    },
+    {
+      "id": "2.5.1",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 1
+    },
+    {
+      "id": "3.3",
+      "reason": "LOCAL_EVIDENCE_ONLY",
+      "count": 3
+    },
+    {
+      "id": "4.1.9",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "4.1.10",
+      "reason": "MISSING_EFFECTIVE_CONTEXT",
+      "count": 3
+    },
+    {
+      "id": "SQ-01",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-02",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-03",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-04",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 5
+    },
+    {
+      "id": "SQ-05",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 3
+    },
+    {
+      "id": "SQ-06",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-07",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-08",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-09",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-10",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 6
+    },
+    {
+      "id": "SQ-11",
+      "reason": "HTTP_ACCESS_REFERENCES_RESOLVED",
+      "count": 11
+    },
+    {
+      "id": "SQ-12",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-13",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-14",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-15",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-16",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-17",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-18",
+      "reason": "TLS_MIN_VERSION_NOT_EXPLICIT_VERSION_REQUIRED",
+      "count": 11
+    },
+    {
+      "id": "SQ-19",
+      "reason": "CONNECT_TIMEOUT_DEFAULT_VERSION_REQUIRED",
+      "count": 11
+    },
+    {
+      "id": "SQ-20",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "count": 11
+    },
+    {
+      "id": "SQ-05",
+      "reason": "UNSUPPORTED_ACL_TYPES:manager",
+      "count": 3
+    },
+    {
+      "id": "SQ-04",
+      "reason": "UNSUPPORTED_ACL_TYPES:localhost,manager",
+      "count": 4
+    },
+    {
+      "id": "SQ-05",
+      "reason": "UNSUPPORTED_ACL_TYPES:localhost,manager",
+      "count": 4
+    },
+    {
+      "id": "SQ-10",
+      "reason": "SQUID_VERSION_OR_LOG_DEFAULT_NOT_ESTABLISHED",
+      "count": 5
+    },
+    {
+      "id": "SQ-04",
+      "reason": "UNSUPPORTED_ACL_TYPES:CONNECT,localhost,manager",
+      "count": 1
+    },
+    {
+      "id": "SQ-05",
+      "reason": "UNSUPPORTED_ACL_TYPES:CONNECT,localhost,manager",
+      "count": 1
+    },
+    {
+      "id": "SQ-04",
+      "reason": "UNSUPPORTED_ACL_TYPES:manager",
+      "count": 1
+    }
+  ]
+}

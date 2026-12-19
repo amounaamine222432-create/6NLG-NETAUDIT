@@ -1,0 +1,75 @@
+{
+  "execution": "FULL_REPARSE_WSL",
+  "origin": "SYNTHETIC_FIXTURE",
+  "devices": 3,
+  "links": 3,
+  "captures": 39,
+  "cis_by_device": {
+    "R1": {
+      "strict": {
+        "PASS": 27,
+        "UNKNOWN": 60,
+        "MANUAL": 3
+      },
+      "conditional": {
+        "PASS": 41,
+        "NOT_APPLICABLE": 25,
+        "FAIL": 15,
+        "UNKNOWN": 6,
+        "MANUAL": 3
+      }
+    },
+    "R2": {
+      "strict": {
+        "PASS": 27,
+        "UNKNOWN": 60,
+        "MANUAL": 3
+      },
+      "conditional": {
+        "PASS": 41,
+        "NOT_APPLICABLE": 25,
+        "FAIL": 15,
+        "UNKNOWN": 6,
+        "MANUAL": 3
+      }
+    },
+    "R3": {
+      "strict": {
+        "PASS": 27,
+        "UNKNOWN": 60,
+        "MANUAL": 3
+      },
+      "conditional": {
+        "PASS": 41,
+        "NOT_APPLICABLE": 25,
+        "FAIL": 15,
+        "UNKNOWN": 6,
+        "MANUAL": 3
+      }
+    }
+  },
+  "cis_total_conditional": {
+    "PASS": 123,
+    "NOT_APPLICABLE": 75,
+    "FAIL": 45,
+    "UNKNOWN": 18,
+    "MANUAL": 9
+  },
+  "ndts_global": {
+    "UNKNOWN": 107,
+    "FAIL": 3
+  },
+  "ndts_instances": {
+    "UNKNOWN": 27,
+    "PASS": 80,
+    "NOT_APPLICABLE": 45,
+    "FAIL": 3
+  },
+  "validation_passed": 29,
+  "ndts_parser_records": 208,
+  "running_config_unparsed_lines": {
+    "R1": 69,
+    "R2": 69,
+    "R3": 69
+  }
+}

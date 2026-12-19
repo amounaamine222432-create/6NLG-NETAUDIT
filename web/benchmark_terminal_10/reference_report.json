@@ -1,0 +1,834 @@
+{
+  "cases": 10,
+  "passed": 10,
+  "checks": 113,
+  "checks_passed": 113,
+  "verdicts": {
+    "PASS": 194,
+    "FAIL": 46,
+    "UNKNOWN": 22,
+    "MANUAL": 60,
+    "N/A": 8
+  },
+  "details": [
+    {
+      "id": "SQ-N01",
+      "directives": 25,
+      "counts": {
+        "PASS": 19,
+        "FAIL": 1,
+        "UNKNOWN": 0,
+        "N/A": 0,
+        "MANUAL": 0
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 25,
+          "expected": 25,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 20,
+          "expected": 20,
+          "ok": true
+        },
+        {
+          "check": "SQ-02",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-06",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-07",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-09",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "SQ-N02",
+      "directives": 25,
+      "counts": {
+        "PASS": 18,
+        "FAIL": 2,
+        "UNKNOWN": 0,
+        "N/A": 0,
+        "MANUAL": 0
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 25,
+          "expected": 25,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 20,
+          "expected": 20,
+          "ok": true
+        },
+        {
+          "check": "SQ-02",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-06",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-07",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "SQ-09",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "SQ-N03",
+      "directives": 24,
+      "counts": {
+        "PASS": 17,
+        "FAIL": 3,
+        "UNKNOWN": 0,
+        "N/A": 0,
+        "MANUAL": 0
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 24,
+          "expected": 24,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 20,
+          "expected": 20,
+          "ok": true
+        },
+        {
+          "check": "SQ-06",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "SQ-13",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "SQ-09",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "SQ-N04",
+      "directives": 25,
+      "counts": {
+        "PASS": 15,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "N/A": 0,
+        "MANUAL": 0
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 25,
+          "expected": 25,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 20,
+          "expected": 20,
+          "ok": true
+        },
+        {
+          "check": "SQ-06",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "SQ-07",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "SQ-09",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "SQ-N05",
+      "directives": 19,
+      "counts": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 20,
+        "N/A": 0,
+        "MANUAL": 0
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 19,
+          "expected": 19,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 1,
+          "expected": 1,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": false,
+          "expected": false,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 20,
+          "expected": 20,
+          "ok": true
+        },
+        {
+          "check": "SQ-01",
+          "actual": "UNKNOWN",
+          "expected": "UNKNOWN",
+          "ok": true
+        },
+        {
+          "check": "SQ-09",
+          "actual": "UNKNOWN",
+          "expected": "UNKNOWN",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "NG-N01",
+      "directives": 55,
+      "counts": {
+        "PASS": 27,
+        "FAIL": 5,
+        "UNKNOWN": 0,
+        "N/A": 2,
+        "MANUAL": 12
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 55,
+          "expected": 55,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 46,
+          "expected": 46,
+          "ok": true
+        },
+        {
+          "check": "2.5.1",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "4.1.8",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "2.5.3",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "EXT-04",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        },
+        {
+          "check": "5.1.1",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "NG-N02",
+      "directives": 56,
+      "counts": {
+        "PASS": 24,
+        "FAIL": 8,
+        "UNKNOWN": 0,
+        "N/A": 2,
+        "MANUAL": 12
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 56,
+          "expected": 56,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 46,
+          "expected": 46,
+          "ok": true
+        },
+        {
+          "check": "4.1.8",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "EXT-02",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "2.5.1",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "NG-N03",
+      "directives": 57,
+      "counts": {
+        "PASS": 25,
+        "FAIL": 9,
+        "UNKNOWN": 0,
+        "N/A": 0,
+        "MANUAL": 12
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 57,
+          "expected": 57,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 46,
+          "expected": 46,
+          "ok": true
+        },
+        {
+          "check": "4.1.10",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "4.1.4",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "4.1.8",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "NG-N04",
+      "directives": 53,
+      "counts": {
+        "PASS": 24,
+        "FAIL": 8,
+        "UNKNOWN": 0,
+        "N/A": 2,
+        "MANUAL": 12
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 53,
+          "expected": 53,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 46,
+          "expected": 46,
+          "ok": true
+        },
+        {
+          "check": "5.2.4",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "5.2.5",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        },
+        {
+          "check": "5.1.2",
+          "actual": "FAIL",
+          "expected": "FAIL",
+          "ok": true
+        }
+      ],
+      "ok": true
+    },
+    {
+      "id": "NG-N05",
+      "directives": 55,
+      "counts": {
+        "PASS": 25,
+        "FAIL": 5,
+        "UNKNOWN": 2,
+        "N/A": 2,
+        "MANUAL": 12
+      },
+      "checks": [
+        {
+          "check": "parsing",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "normalization",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "audit",
+          "actual": "DONE",
+          "expected": "DONE",
+          "ok": true
+        },
+        {
+          "check": "preserved",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "directive_count",
+          "actual": 55,
+          "expected": 55,
+          "ok": true
+        },
+        {
+          "check": "unresolved",
+          "actual": 0,
+          "expected": 0,
+          "ok": true
+        },
+        {
+          "check": "context",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "check": "catalog",
+          "actual": 46,
+          "expected": 46,
+          "ok": true
+        },
+        {
+          "check": "2.5.3",
+          "actual": "UNKNOWN",
+          "expected": "UNKNOWN",
+          "ok": true
+        },
+        {
+          "check": "EXT-04",
+          "actual": "UNKNOWN",
+          "expected": "UNKNOWN",
+          "ok": true
+        },
+        {
+          "check": "2.5.1",
+          "actual": "PASS",
+          "expected": "PASS",
+          "ok": true
+        }
+      ],
+      "ok": true
+    }
+  ],
+  "native_validation": "NOT_RUN"
+}

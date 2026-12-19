@@ -1,0 +1,14 @@
+{
+  "source": "NETAUDIT_P6_K_CIS_FINAL.zip",
+  "source_sha256": "a1d691497cf2112993064ad19e95e5645538719f563f734b13848649e7acb7b2",
+  "contract_version": "1.0.0",
+  "network_ir_version": "network-ir/0.2",
+  "files": {
+    "COMPATIBILITE.md": "40a62267e0e871d157351ec789274cf2dae4ce42d21db53411e523f032bf0b26",
+    "router_contract_v1.py": "7748ebc00ff879c182addc0ddd96f21c9831d74b47e4c168f9883bb5edf131ab",
+    "network_ir_example.json": "b9de99d0e987149404f81bafbe04bb7d70633346c0b3c940c31440dda99523bc",
+    "router_contract_v1.schema.json": "333dda622f434adba2d1d53815994ea56d90c02da9b4d1ef76807183921ecf85",
+    "ndts_catalog.json": "a898b6e85d762bbf6a2186a4d34bea10e81c5a81f5b38351d582395cf747ee86",
+    "README.md": "b4fe05f1dd992a7dc79f3dc515a79afe4c2050e1092146643f95dd8de03cc9b4"
+  }
+}

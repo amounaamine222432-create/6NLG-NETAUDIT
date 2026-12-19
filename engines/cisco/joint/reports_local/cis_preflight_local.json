@@ -1,0 +1,12 @@
+{
+  "status": "CIS_RAW_PREFLIGHT_FAILED",
+  "selected": null,
+  "candidates": [
+    {
+      "python_path": "/opt/pyvenv/bin/python",
+      "returncode": 1,
+      "status": "FAIL",
+      "diagnostic": "ModuleNotFoundError: No module named 'ttp_templates'"
+    }
+  ]
+}

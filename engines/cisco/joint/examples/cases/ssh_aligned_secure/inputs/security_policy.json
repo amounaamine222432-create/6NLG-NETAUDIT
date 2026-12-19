@@ -1,0 +1,15 @@
+{
+  "rule_bindings": {
+    "NDTS-8.1": [
+      {
+        "key": [
+          "R-JOINT-SSH"
+        ],
+        "required": true,
+        "allowed_versions": [
+          2
+        ]
+      }
+    ]
+  }
+}

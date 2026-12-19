@@ -1,0 +1,117 @@
+{
+  "j-time-zone": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system time-zone",
+    "value": "UTC",
+    "rule": "6.18",
+    "verdict": "PASS",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/time-zone-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "j-tries-before-disconnect": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system login retry-options tries-before-disconnect",
+    "value": 3,
+    "rule": "6.6.1.1",
+    "verdict": "PASS",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/retry-options-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "j-backoff-threshold": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system login retry-options backoff-threshold",
+    "value": 2,
+    "rule": "6.6.1.2",
+    "verdict": "PASS",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/retry-options-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "j-backoff-factor": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system login retry-options backoff-factor",
+    "value": 5,
+    "rule": "6.6.1.3",
+    "verdict": "PASS",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/retry-options-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "j-minimum-time": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system login retry-options minimum-time",
+    "value": 20,
+    "rule": "6.6.1.4",
+    "verdict": "PASS",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/retry-options-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "j-lockout-period": {
+    "vendor": "juniper",
+    "version": "23.2R1.13",
+    "path": "system login retry-options lockout-period",
+    "value": 5,
+    "rule": "6.6.1.5",
+    "verdict": "FAIL",
+    "source": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/retry-options-edit-system.html",
+    "source_scope": "Release-general CLI documentation; introduced before 23.2; LAB hypothesis, not exact release validation"
+  },
+  "f-zone": {
+    "vendor": "fortinet",
+    "version": "7.4.3",
+    "path": "system zone/intrazone",
+    "value": "deny",
+    "rule": "1.2",
+    "source": "https://docs.fortinet.com/document/fortigate/7.4.3/cli-reference/314783845/config-system-zone",
+    "source_scope": "Exact release CLI reference; FGT60F single VDOM LAB hypothesis"
+  },
+  "f-password": {
+    "vendor": "fortinet",
+    "version": "7.4.3",
+    "path": "system password-policy/status",
+    "value": "disable",
+    "rule": "2.2.1",
+    "source": "https://docs.fortinet.com/document/fortigate/7.4.3/cli-reference/127236326/config-system-password-policy",
+    "source_scope": "Exact release CLI reference; FGT60F single VDOM LAB hypothesis"
+  },
+  "f-logtraffic": {
+    "vendor": "fortinet",
+    "version": "7.4.3",
+    "path": "firewall policy/logtraffic",
+    "value": "utm",
+    "rule": "3.4",
+    "source": "https://docs.fortinet.com/document/fortigate/7.4.3/cli-reference/333889629/config-firewall-policy",
+    "source_scope": "Exact release CLI reference; FGT60F single VDOM LAB hypothesis"
+  },
+  "f-eventfilter": {
+    "vendor": "fortinet",
+    "version": "7.4.3",
+    "path": "log eventfilter/*",
+    "value": "enable",
+    "rule": "7.1.1",
+    "source": "https://docs.fortinet.com/document/fortigate/7.4.3/cli-reference/320373792/config-log-eventfilter",
+    "source_scope": "Exact release CLI reference; FGT60F single VDOM LAB hypothesis",
+    "fields": [
+      "cifs",
+      "connector",
+      "endpoint",
+      "event",
+      "fortiextender",
+      "ha",
+      "rest-api",
+      "router",
+      "sdwan",
+      "security-rating",
+      "switch-controller",
+      "system",
+      "user",
+      "vpn",
+      "wan-opt",
+      "webproxy",
+      "wireless-activity"
+    ]
+  }
+}

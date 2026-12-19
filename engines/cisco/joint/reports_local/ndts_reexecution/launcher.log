@@ -1,0 +1,61 @@
+Distribution SHA-256 OK : 2553 fichiers
+campaign330 : exit 0
+    "Synthetic CLI and external JSONL evidence only; no live IOS or active collectors.",
+    "No new CIS90 replay.",
+    "Passing triplets establish targeted coverage only."
+  ]
+}
+unit_p5 : exit 0
+----------------------------------------------------------------------
+Ran 357 tests in 12.845s
+
+OK
+unit_p2 : exit 0
+----------------------------------------------------------------------
+Ran 26 tests in 0.041s
+
+OK
+unit_p3 : exit 0
+----------------------------------------------------------------------
+Ran 23 tests in 0.050s
+
+OK
+unit_p4 : exit 0
+----------------------------------------------------------------------
+Ran 18 tests in 0.007s
+
+OK
+historical : exit 0
+    "UNKNOWN": 110,
+    "NO_INSTANCE": 1,
+    "NOT_APPLICABLE": 109
+  }
+}
+p6a : exit 0
+    "Catalog challenges intentionally go beyond narrow nominal profiles.",
+    "Raw pipeline subset only; collector measurements are synthetic.",
+    "No CIS90 replay or live collection."
+  ]
+}
+metamorphic : exit 0
+  "limitations": [
+    "Derived expectations are baseline verdicts, not independent oracles.",
+    "Synthetic captures only. No CIS90 or live IOS."
+  ]
+}
+{
+  "status": "P6A_PLUS_330_SYNTHETIC_PASS",
+  "checks": {
+    "campaign_330": true,
+    "unit_p2": true,
+    "unit_p3": true,
+    "unit_p4": true,
+    "unit_p5": true,
+    "historical_440": true,
+    "p6a_997": true,
+    "metamorphic": true
+  },
+  "new_independent_blind_oracle_suite_complete": false,
+  "qualification": "Complete targeted 330-case campaign; 168 additional cases are template-derived. The independent blind oracle requirement is not closed. No live IOS or CIS90 qualification."
+}
+Archive : /tmp/p6c_ndts_local/exports/NETAUDIT_P6_A_PLUS_COMPLETE_RESULTATS_p6aplus_final_20261215_215753_ZGJlf0.tar.gz

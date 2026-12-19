@@ -1,0 +1,135 @@
+[
+  {
+    "id": "SQ-C01",
+    "vendor": "squid",
+    "description": "ACL ordonnées, IPv4/IPv6, authentification et refus explicite",
+    "entry": "SQ-C01/squid.conf",
+    "expected": {
+      "SQ-02": "PASS",
+      "SQ-06": "PASS",
+      "SQ-07": "PASS",
+      "SQ-09": "PASS",
+      "SQ-13": "PASS",
+      "SQ-15": "PASS",
+      "SQ-16": "PASS"
+    }
+  },
+  {
+    "id": "SQ-C02",
+    "vendor": "squid",
+    "description": "Proxy ouvert : autorisation globale avant les gardes",
+    "entry": "SQ-C02/squid.conf",
+    "expected": {
+      "SQ-01": "FAIL",
+      "SQ-03": "FAIL",
+      "SQ-06": "FAIL",
+      "SQ-07": "FAIL",
+      "SQ-09": "FAIL",
+      "SQ-13": "FAIL",
+      "SQ-15": "FAIL"
+    }
+  },
+  {
+    "id": "SQ-C03",
+    "vendor": "squid",
+    "description": "Réseau approuvé mais sous-réseau interdit masqué, ports conditionnels",
+    "entry": "SQ-C03/squid.conf",
+    "expected": {
+      "SQ-04": "FAIL",
+      "SQ-05": "FAIL",
+      "SQ-06": "PASS",
+      "SQ-09": "PASS"
+    }
+  },
+  {
+    "id": "SQ-C04",
+    "vendor": "squid",
+    "description": "Contournement CONNECT et authentification par exception",
+    "entry": "SQ-C04/squid.conf",
+    "expected": {
+      "SQ-06": "FAIL",
+      "SQ-07": "FAIL",
+      "SQ-08": "FAIL",
+      "SQ-09": "FAIL",
+      "SQ-13": "PASS"
+    }
+  },
+  {
+    "id": "SQ-C05",
+    "vendor": "squid",
+    "description": "Refus des destinations locales et sensibles, règles conditionnelles sans patron Safe_ports",
+    "entry": "SQ-C05/squid.conf",
+    "expected": {
+      "SQ-06": "PASS",
+      "SQ-07": "PASS",
+      "SQ-08": "PASS",
+      "SQ-09": "PASS",
+      "SQ-15": "PASS",
+      "SQ-16": "PASS"
+    }
+  },
+  {
+    "id": "NG-C01",
+    "vendor": "nginx",
+    "description": "TLS strict, vhosts, include, restrictions IP/méthodes et limites",
+    "entry": "NG-C01/nginx.conf",
+    "expected": {
+      "2.5.1": "PASS",
+      "4.1.4": "PASS",
+      "4.1.8": "PASS",
+      "5.1.1": "PASS",
+      "5.2.4": "PASS",
+      "5.2.5": "PASS",
+      "EXT-04": "PASS"
+    }
+  },
+  {
+    "id": "NG-C02",
+    "vendor": "nginx",
+    "description": "TLS ancien, HSTS faible, limites excessives et serveur exposé",
+    "entry": "NG-C02/nginx.conf",
+    "expected": {
+      "2.5.1": "FAIL",
+      "4.1.4": "FAIL",
+      "4.1.8": "FAIL",
+      "5.1.1": "FAIL",
+      "5.2.4": "FAIL",
+      "5.2.5": "FAIL"
+    }
+  },
+  {
+    "id": "NG-C03",
+    "vendor": "nginx",
+    "description": "Héritage HSTS perdu et locations prioritaires contournant les protections",
+    "entry": "NG-C03/nginx.conf",
+    "expected": {
+      "4.1.8": "FAIL",
+      "2.5.3": "FAIL",
+      "EXT-04": "FAIL"
+    }
+  },
+  {
+    "id": "NG-C04",
+    "vendor": "nginx",
+    "description": "Reverse proxy HTTPS avec identité backend explicite et CA déclarée",
+    "entry": "NG-C04/nginx.conf",
+    "expected": {
+      "4.1.10": "PASS",
+      "4.1.4": "PASS",
+      "4.1.8": "PASS",
+      "5.2.5": "PASS"
+    }
+  },
+  {
+    "id": "NG-C05",
+    "vendor": "nginx",
+    "description": "Backend TLS identité incohérente, limitation dry-run, exception administrative",
+    "entry": "NG-C05/nginx.conf",
+    "expected": {
+      "4.1.10": "FAIL",
+      "5.2.4": "FAIL",
+      "5.2.5": "FAIL",
+      "EXT-03": "FAIL"
+    }
+  }
+]

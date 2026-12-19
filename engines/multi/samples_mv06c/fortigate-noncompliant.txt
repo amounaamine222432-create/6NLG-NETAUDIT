@@ -1,0 +1,134 @@
+#config-version=FGT60F-7.4.3-FW-build2573-240101:opmode=0:vdom=0
+# MV06A synthetic expanded sample; not device export.
+# Synthetic sample: FortiGate "show full-configuration" (weak). Not a secure template.
+config system global
+    set pre-login-banner disable
+    set post-login-banner disable
+    set log-single-cpu-high disable
+    set admin-lockout-threshold 10
+    set admin-lockout-duration 30
+    set gui-cdn-usage disable
+    set gui-display-hostname enable
+    set strong-crypto disable
+    set ssl-static-key-ciphers enable
+    set hostname "FortiGate-60F"
+    set admin-port 80
+    set admin-sport 443
+    set admin-telnet enable
+    set admintimeout 480
+    set admin-https-ssl-versions tlsv1-1 tlsv1-2
+    set ssl-min-proto-version TLSv1
+end
+config system zone
+    edit "LAN-ZONE"
+        set intrazone allow
+        set interface "lan"
+    next
+end
+config system interface
+    edit "wan1"
+        set role wan
+        set ip 203.0.113.3 255.255.255.248
+        set allowaccess ping https http ssh telnet
+    next
+end
+config system admin
+    edit "admin"
+        set accprofile "super_admin"
+        set trusthost1 0.0.0.0 0.0.0.0
+        set password ENC REDACTED
+    next
+end
+config system snmp sysinfo
+    set trap-free-memory-threshold 10
+    set trap-freeable-memory-threshold 25
+    set status enable
+end
+config system snmp community
+    edit 1
+        set status enable
+        set name "public"
+        config hosts
+            edit 1
+                set ip 0.0.0.0 0.0.0.0
+            next
+        end
+    next
+end
+config firewall policy
+    edit 1
+        set name "any-any"
+        set srcintf "lan"
+        set dstintf "wan1"
+        set status enable
+        set utm-status disable
+        set action accept
+        set srcaddr "all"
+        set dstaddr "all"
+        set schedule "always"
+        set service "ALL"
+        set logtraffic disable
+        set nat enable
+    next
+end
+
+config system auto-install
+    set auto-install-config enable
+    set auto-install-image enable
+end
+
+config system ha
+    set mode standalone
+    set group-id 0
+end
+
+config system snmp user
+    edit "lab-user"
+        set status enable
+        set queries enable
+        set notify-hosts 0.0.0.0
+    next
+end
+
+config log setting
+    set fwpolicy-implicit-log disable
+    set fwpolicy6-implicit-log disable
+end
+
+config vpn ssl settings
+    set status enable
+    set servercert Fortinet_Factory
+    set ssl-min-proto-ver tls1-0
+    set ssl-max-proto-ver tls1-2
+    set algorithm low
+end
+
+config system autoupdate schedule
+    set status disable
+    set frequency weekly
+end
+
+config antivirus settings
+    set machine-learning-detection disable
+    set grayware disable
+end
+
+config system dns
+    set primary 192.0.2.53
+end
+config system ntp
+    set ntpsync disable
+end
+config system fortiguard
+    set sandbox-inline-scan disable
+end
+config log syslogd setting
+    set status disable
+    set mode udp
+    set enc-algorithm disable
+end
+config log fortianalyzer setting
+    set status disable
+    set reliable disable
+    set enc-algorithm disable
+end

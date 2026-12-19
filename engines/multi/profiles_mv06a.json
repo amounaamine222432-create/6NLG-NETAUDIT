@@ -1,0 +1,112 @@
+{
+  "fortigate-compliant": {
+    "original": {
+      "mode": "LAB_MV06A",
+      "basis": "synthetic_fixture_inventory",
+      "sha256": "617ac0c63581783bd61c446e54e3077834f251bd67a7a69dea94523b0936e850",
+      "scopes": [
+        "admins",
+        "hostname",
+        "log-settings",
+        "policy",
+        "profiles",
+        "snmp",
+        "vpn"
+      ]
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "mv06a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      }
+    }
+  },
+  "fortigate-noncompliant": {
+    "original": {
+      "mode": "LAB_MV06A",
+      "basis": "synthetic_fixture_inventory",
+      "sha256": "e9840a255927fc6b2cb91617753d163257f93373ecbb8a40e2ef3e5f2cb50b4f",
+      "scopes": [
+        "admins",
+        "hostname",
+        "log-settings",
+        "policy",
+        "profiles",
+        "snmp",
+        "vpn"
+      ]
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "mv06a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      }
+    }
+  }
+}

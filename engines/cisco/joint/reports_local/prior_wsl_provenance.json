@@ -1,0 +1,26 @@
+{
+  "scope": "Archived WSL results checked against new gate; not a fresh run",
+  "sources": [
+    {
+      "archive": "NETAUDIT_P6_A_PLUS_COMPLETE_RESULTATS_p6aplus_final_20261215_220827_ejQPsO.tar.gz",
+      "sha256": "ad5a016fb8cd6d6214ea91b4a33e692a5ec9fa0a5c17a50e94a0ab9f22c1367b",
+      "summary": {
+        "status": "P6A_PLUS_330_SYNTHETIC_PASS",
+        "total": 330,
+        "matches": 330,
+        "triplet_rules": 110
+      }
+    },
+    {
+      "archive": "NETAUDIT_P6_B_CIS90_FIX_RESULTATS_p6b_20261215_224551_Y5o0b6.tar.gz",
+      "sha256": "02ffb3c2ba1116ec6092bb2b650d68d76e01b6f31bbbc01fe28b74b3bff1f88a",
+      "summary": {
+        "status": "P6B_CIS90_REPLAY_PASS",
+        "executed": 74,
+        "comparisons": 337,
+        "pair_matches_p2_wsl": 337,
+        "conditional_oracle_disagreements": 13
+      }
+    }
+  ]
+}

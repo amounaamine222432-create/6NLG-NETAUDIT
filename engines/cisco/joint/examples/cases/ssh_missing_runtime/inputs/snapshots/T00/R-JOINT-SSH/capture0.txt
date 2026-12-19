@@ -1,0 +1,5 @@
+version 15.4
+hostname R-JOINT-SSH
+ip ssh version 2
+!
+end

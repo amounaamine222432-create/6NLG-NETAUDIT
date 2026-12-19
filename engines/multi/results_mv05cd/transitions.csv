@@ -1,0 +1,57 @@
+sample,id,title,before,after,reason,scope,defaults,detail
+fortigate-compliant,TMA-FORTIGATE-1.2,Ensure intra-zone traffic is not always allowed,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,zones,,No zones configured
+fortigate-compliant,TMA-FORTIGATE-2.3.1,Ensure only SNMPv3 is enabled,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,snmp,,"Agent enabled, explicitly empty community block, v3 user present"
+fortigate-compliant,TMA-FORTIGATE-2.4.1,Remove default admin user and create one with other name,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,admins,,Renamed administrator present; default admin absent
+fortigate-compliant,TMA-FORTIGATE-2.4.5,Ensure only encrypted access channels are enabled,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,interfaces,,All enumerated IPv4 allowaccess values exclude HTTP/Telnet; IPv6 and runtime not assessed
+fortigate-compliant,TMA-FORTIGATE-4.3.2,Ensure DNS Filter logs all DNS queries and responses,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,dnsfilter,,All enumerated DNS filter profiles configure log-all-domain; application to policy not assessed
+fortigate-compliant,TMA-FORTIGATE-7.1.1,Enable Event Logging,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,eventfilter,log eventfilter/*,All documented eventfilter flags enabled; not evidence of delivery or retention
+fortigate-noncompliant,TMA-FORTIGATE-2.2.1,Ensure 'Password Policy' is enabled,UNKNOWN,FAIL,LAB_DOCUMENTED_DEFAULT,password-policy,system password-policy/status,Password policy disabled by documented default
+fortigate-noncompliant,TMA-FORTIGATE-7.1.1,Enable Event Logging,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,eventfilter,log eventfilter/*,All documented eventfilter flags enabled; not evidence of delivery or retention
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-3.9,Ensure only one loopback address is set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,interfaces,,
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.1,Ensure Common SNMP Community Strings are NOT used,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,snmp,,No SNMPv1/v2 community configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.2,Ensure SNMPv1/2 are set to Read Only,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,snmp,,No SNMPv1/v2 community configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.3,Ensure a client list is set for SNMPv1/v2 communities,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,snmp,,No SNMPv1/v2 community configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.5,Ensure SNMP Write Access is not set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,snmp,,No configured read-write or write-view
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.6,Ensure AES128 is set for all SNMPv3 users,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,snmp,,All local USM users have source-candidate algorithm; no assertion of key validity
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-5.7,Ensure SHA1 is set for SNMPv3 authentication,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,snmp,,All local USM users have source-candidate algorithm; no assertion of key validity
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.10,Ensure Unused DHCP Service is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,No configured DHCP server service
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.2.1,Ensure Web-Management is not Set to HTTP,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.3.1,Ensure XNM-Clear-Text Service is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.3.2,Ensure XNM-SSL Connection Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.3.3,Ensure XNM-SSL Rate Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.3.4,Ensure XNM-SSL SSLv3 Support is Not Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.1,Ensure REST is Not Set to HTTP,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.10,Ensure REST Service Address is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.2,Ensure REST is Set to HTTPS,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.3,Ensure REST is Set to use PKI Certificate for HTTPS,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.4,Ensure REST HTTPS is Set to use Mutual Authentication,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.5,Ensure REST HTTPS Cipher List is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.7,Ensure REST API Explorer is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.8,Ensure REST Allowed Sources is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.5.9,Ensure REST Connection Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,REST not configured
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.6,Ensure Telnet is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.7,Ensure Reverse Telnet is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.8,Ensure FTP Service is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.10.9,Ensure Finger Service is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.18,Ensure Time-Zone is Set to UTC,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system time-zone,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.2.3,Ensure NO Plain Text Archive Sites are configured,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,archive,,No archive destination configured; required archive rules stay open
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.6.13,Ensure SSH Key Authentication is not set for User Logins,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,login-inventory,,
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.6.3,Ensure Idle Timeout is set for all Login Classes,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,login-inventory,,
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.6.6,Ensure Predefined Login Classes are not used,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,login-inventory,,
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.7.4,Ensure NTP uses version 4,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,ntp,,
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.9.3,Ensure SSH Key Authentication is not set for Root Login,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,root-auth,,No configured root SSH key
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.6,Ensure AES128 is set for all SNMPv3 users,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,snmp,,No SNMPv3 USM user configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.7,Ensure SHA1 is set for SNMPv3 authentication,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,snmp,,No SNMPv3 USM user configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.3.2,Ensure XNM-SSL Connection Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.3.3,Ensure XNM-SSL Rate Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.3.4,Ensure XNM-SSL SSLv3 Support is Not Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,XNM-SSL not configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.4.1,Ensure NETCONF Rate Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,NETCONF not configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.4.2,Ensure NETCONF Connection Limit is Set,UNKNOWN,NA,LAB_CLOSED_STATIC_INVENTORY,services,,NETCONF not configured
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.7,Ensure Reverse Telnet is Not Set,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,services,,Forbidden configuration statement absent in attested inventory
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.18,Ensure Time-Zone is Set to UTC,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system time-zone,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.1.1,Ensure Max 3 Failed Login Attempts,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system login retry-options tries-before-disconnect,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.1.2,Ensure Max Login Backoff Threshold of 2,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system login retry-options backoff-threshold,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.1.3,Ensure Minimum Backoff Factor of 5,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system login retry-options backoff-factor,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.1.4,Ensure Minimum Session Time of at least 20 seconds,UNKNOWN,PASS,LAB_DOCUMENTED_DEFAULT,system-defaults,system login retry-options minimum-time,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.1.5,Ensure Lockout-period is set to at least 30 minutes,UNKNOWN,FAIL,LAB_DOCUMENTED_DEFAULT,system-defaults,system login retry-options lockout-period,Omitted singleton; documented Junos CLI default under LAB assumptions
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.9.3,Ensure SSH Key Authentication is not set for Root Login,UNKNOWN,PASS,LAB_CLOSED_STATIC_INVENTORY,root-auth,,No configured root SSH key

@@ -1,0 +1,2909 @@
+{
+  "schema_version": "netaudit-joint/1",
+  "catalog_count": 200,
+  "counts": {
+    "UNKNOWN": 197,
+    "MANUAL": 3
+  },
+  "cis_targets_expected": 1,
+  "cis_targets_executed": 0,
+  "controls": [
+    {
+      "id": "CIS-1.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Enable 'aaa new-model' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.9",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.10",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'aaa accounting network' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.1.11",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'aaa accounting system' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.8",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.9",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.10",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.2.11",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.3.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.3.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.4.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Enable 'service password-encryption' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.4.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'username secret' for all local users (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.8",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.9",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-1.5.10",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "family": "1",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'hostname' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'ip domain-name' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no cdp run' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no ip bootp server' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no service dhcp' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no ip identd' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no service pad' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'logging on' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'logging console critical' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set IP address for 'logging host' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'logging trap informational' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.2.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'logging source interface' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ntp authenticate' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.3.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Create a single 'interface loopback' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.4.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set AAA 'source-interface' (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.4.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-2.4.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "family": "2",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no ip source-route' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'no interface tunnel' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key chain' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key-string' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'af-interface default' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'authentication key-chain' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'authentication mode md5' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.1.9",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.3.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key chain' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.3.3",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'key-string' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.3.4",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.3.5",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.3.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "title": "Set 'neighbor password' (Automated)",
+      "family": "3",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "CIS-3.1.2",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "CIS-3.2.1",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "CIS-3.2.2",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "NDTS-1.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Identité unique",
+      "description": "identité canonique unique et non ambiguë",
+      "family": "Architecture",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R-JOINT-SSH"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "HOSTNAME_IDENTITY_NOT_CORROBORATED",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Exhaustivité inventaire",
+      "description": "ensemble attendu inclus dans observé complet",
+      "family": "Architecture",
+      "scope_type": "network",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Réciprocité liens",
+      "description": "ports locaux/distants réciproques pour le lien",
+      "family": "Architecture",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Liaisons attendues",
+      "description": "liens requis inclus dans graphe observé complet",
+      "family": "Architecture",
+      "scope_type": "network",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Frontières",
+      "description": "chaque frontière requise associée à une interface identifiée",
+      "family": "Architecture",
+      "scope_type": "boundary",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Rôles",
+      "description": "rôle observé appartient aux rôles permis pour équipement",
+      "family": "Architecture",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Équipements autorisés",
+      "description": "équipements observés inclus dans liste autorisée",
+      "family": "Architecture",
+      "scope_type": "network",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Interconnexions interdites",
+      "description": "intersection liens confirmés et interdits vide",
+      "family": "Architecture",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Affectation zones",
+      "description": "affectation observée appartient aux zones autorisées",
+      "family": "Architecture",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Architecture approuvée",
+      "description": "écart symétrique entre graphes inclus dans changements autorisés",
+      "family": "Architecture",
+      "scope_type": "network",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Unicité IP",
+      "description": "aucune adresse dupliquée hors exceptions explicites dans même domaine",
+      "family": "Interfaces",
+      "scope_type": "address_domain",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Sous-réseaux compatibles",
+      "description": "adresses mutuellement joignables selon type de lien et modèle IP",
+      "family": "Interfaces",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Masques",
+      "description": "masques satisfont contrainte de liaison",
+      "family": "Interfaces",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Chevauchements",
+      "description": "aucun chevauchement interdit hors exceptions",
+      "family": "Interfaces",
+      "scope_type": "address_domain",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Disponibilité interface",
+      "description": "état admin et oper UP selon politique",
+      "family": "Interfaces",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "État admin/oper",
+      "description": "couple observé appartient aux couples permis",
+      "family": "Interfaces",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Interfaces inutilisées",
+      "description": "admin down",
+      "family": "Interfaces",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "VLAN encapsulation",
+      "description": "encapsulation et VLAN compatibles aux extrémités",
+      "family": "Interfaces",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Loopback",
+      "description": "adresse rôle et état satisfont politique",
+      "family": "Interfaces",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Anti-spoofing global",
+      "description": "tous flux sources interdits rejetés par mécanismes effectifs",
+      "family": "Interfaces",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Route requise",
+      "description": "route active résolue couvre préfixe selon politique",
+      "family": "Routage",
+      "scope_type": "route",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Next-hop",
+      "description": "résolution récursive termine sur adjacency valide",
+      "family": "Routage",
+      "scope_type": "route",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Route défaut",
+      "description": "défaut présent si requis et next-hop autorisé",
+      "family": "Routage",
+      "scope_type": "route",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Boucles",
+      "description": "aucune branche accessible ne répète état de forwarding hors TTL",
+      "family": "Routage",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Black holes",
+      "description": "aucune branche requise ne se termine en abandon de routage interdit",
+      "family": "Routage",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Routes interdites",
+      "description": "aucune route installée correspondant à interdiction définie",
+      "family": "Routage",
+      "scope_type": "route",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Adjacence OSPF",
+      "description": "état dans ensemble attendu pour type réseau et rôles DR",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Réciprocité OSPF",
+      "description": "identités et interfaces compatibles des deux côtés",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Zones OSPF",
+      "description": "area IDs et options de zone compatibles selon type lien",
+      "family": "Routage",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Authentification routage",
+      "description": "mécanismes et clés effectives compatibles et permis sans divulgation",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Session BGP",
+      "description": "session Established et famille attendue opérationnelle",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "AS BGP",
+      "description": "AS effectifs compatibles avec politique et configuration des pairs",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.13",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Annonces de routage",
+      "description": "préfixes annoncés et acceptés inclus dans ensembles autorisés",
+      "family": "Routage",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.14",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Redistribution",
+      "description": "relations et préfixes redistribués respectent politique",
+      "family": "Routage",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.15",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Chemins imposés",
+      "description": "toutes branches pertinentes traversent waypoints dans ordre requis",
+      "family": "Routage",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Filtrage frontière",
+      "description": "filtre effectif appliqué au point requis",
+      "family": "ACL",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Références ACL",
+      "description": "objet référencé existe dans espace de noms correct",
+      "family": "ACL",
+      "scope_type": "acl_binding",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Direction ACL",
+      "description": "binding effectif égale direction requise",
+      "family": "ACL",
+      "scope_type": "acl_binding",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Autorisation excessive",
+      "description": "intersection ensemble accepté et interdit vide",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Règles masquées",
+      "description": "ensemble effectif de ACE couvre comportement requis",
+      "family": "ACL",
+      "scope_type": "ace",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Redondance ACL",
+      "description": "suppression ACE modifie sémantique pertinente ou exception autorisée",
+      "family": "ACL",
+      "scope_type": "ace",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Ordre ACE",
+      "description": "première ACE correspondante donne action attendue",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Action résiduelle",
+      "description": "action des paquets hors ACE explicites égale action prescrite",
+      "family": "ACL",
+      "scope_type": "acl",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Filtrage administration",
+      "description": "filtre local rejette sources admin interdites",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Anti-spoofing ACL",
+      "description": "ACL rejette sources interdites au point d'entrée",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Flux requis et ACL",
+      "description": "chaque branche requise respecte décisions ACL attendues",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Flux interdit et ACL",
+      "description": "aucune branche pertinente ne franchit tous les filtres concernés",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.13",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Aller-retour",
+      "description": "décisions aller et retour permettent réponse selon état protocolaire",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.14",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Logging ACL",
+      "description": "ACE effective possède mécanisme logging requis",
+      "family": "ACL",
+      "scope_type": "ace",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.15",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Filtrage distribué",
+      "description": "composition ordonnée des filtres satisfait politique",
+      "family": "ACL",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Rôles NAT",
+      "description": "rôles effectifs compatibles avec direction et modèle NAT requis",
+      "family": "NAT",
+      "scope_type": "interface",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Références NAT",
+      "description": "toutes références ACL pool interface route-map existent dans contexte",
+      "family": "NAT",
+      "scope_type": "nat_rule",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Collisions NAT",
+      "description": "aucun tuple externe simultanément applicable ne mappe vers destinations incompatibles",
+      "family": "NAT",
+      "scope_type": "nat_rule",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Pools NAT",
+      "description": "bornes valides et plage incluse dans allocation autorisée",
+      "family": "NAT",
+      "scope_type": "nat_pool",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Sélection NAT",
+      "description": "ensemble sélectionné respecte sources requises et interdites",
+      "family": "NAT",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Translation requise",
+      "description": "mapping réalisable pour flux selon ressources et profil",
+      "family": "NAT",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Exposition NAT",
+      "description": "aucun flux interdit atteint publication par modèle de forwarding",
+      "family": "NAT",
+      "scope_type": "publication",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Serveurs internes",
+      "description": "aucune translation ne permet accès interdit à actif",
+      "family": "NAT",
+      "scope_type": "asset",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Ordre NAT ACL",
+      "description": "décisions effectives aux stades pré/post translation conformes",
+      "family": "NAT",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Routage post NAT",
+      "description": "route post translation résolue vers destination attendue",
+      "family": "NAT",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "NAT VPN",
+      "description": "transformation effective satisfait politique et sélecteurs VPN",
+      "family": "NAT",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Ressources NAT",
+      "description": "mesures sur fenêtre respectent seuils et mappings autorisés",
+      "family": "NAT",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Identification zones",
+      "description": "toutes zones requises identifiées avec membres",
+      "family": "Segmentation",
+      "scope_type": "network",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation LAN Internet",
+      "description": "aucun flux externe interdit atteint LAN",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation DMZ LAN",
+      "description": "accessibilité entre zones satisfait matrice",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation gestion",
+      "description": "accessibilité gestion conforme",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation utilisateurs",
+      "description": "accessibilité entre segments conforme",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Actifs sensibles",
+      "description": "sources pouvant atteindre actif incluses dans autorisées et accès requis possibles",
+      "family": "Segmentation",
+      "scope_type": "asset",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation sites",
+      "description": "flux inter-sites conformes",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation VRF",
+      "description": "aucune importation ou accessibilité inter-VRF interdite",
+      "family": "Segmentation",
+      "scope_type": "vrf",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Matrice inter-zones",
+      "description": "accessibilité effective correspond aux flux requis et interdits",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Contournement",
+      "description": "aucune branche pertinente ne contourne point requis",
+      "family": "Segmentation",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Tunnel disponible",
+      "description": "état tunnel et session compatible avec mode exigé",
+      "family": "VPN",
+      "scope_type": "tunnel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Pairs VPN",
+      "description": "identité et endpoint appartiennent aux pairs permis",
+      "family": "VPN",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Négociation IKE",
+      "description": "intersection propositions permises et compatibles non vide et négociation conforme si exigée",
+      "family": "VPN",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Algorithmes VPN",
+      "description": "suite négociée appartient aux suites permises",
+      "family": "VPN",
+      "scope_type": "session",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Authentification VPN",
+      "description": "méthode et identité effectives autorisées",
+      "family": "VPN",
+      "scope_type": "peer",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "SA IPsec",
+      "description": "SA entrantes et sortantes nécessaires établies",
+      "family": "VPN",
+      "scope_type": "session",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Sélecteurs VPN",
+      "description": "sélecteurs négociés couvrent requis sans inclure interdits",
+      "family": "VPN",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Exemption NAT",
+      "description": "flux protégé reste non traduit au stade prescrit",
+      "family": "VPN",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Absence chemin clair",
+      "description": "aucune branche accessible ne transporte flux en clair dans zone protégée",
+      "family": "VPN",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Isolation VPN",
+      "description": "accessibilité à travers VPN conforme à politique",
+      "family": "VPN",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "SSH opérationnel",
+      "description": "service activé et paramètres effectifs conformes au profil exigé",
+      "family": "Services",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R-JOINT-SSH"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "20bbf8c513e68b1145cf48409693bf88900fdaa5390e04a798774e4907308c8f",
+                  "line": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Clé RSA effective",
+      "description": "modulus clé associée au service >= minimum défini",
+      "family": "Services",
+      "scope_type": "service",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Exposition administration",
+      "description": "aucune source interdite atteint service gestion",
+      "family": "Services",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "AAA distant",
+      "description": "preuve authentification effective sur serveur requis satisfait fenêtre et politique",
+      "family": "Services",
+      "scope_type": "service",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Fallback AAA",
+      "description": "chaîne de méthodes et conditions de secours conformes",
+      "family": "Services",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "SNMPv3",
+      "description": "utilisateurs requis présents et niveaux et algorithmes permis",
+      "family": "Services",
+      "scope_type": "user",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "NTP",
+      "description": "synchronisé sur source autorisée",
+      "family": "Services",
+      "scope_type": "device",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R-JOINT-SSH"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Syslog accessible",
+      "description": "niveau de preuve exigé démontre disponibilité destination",
+      "family": "Services",
+      "scope_type": "service",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Livraison journaux",
+      "description": "événements requis corrélés aux accusés du collecteur dans fenêtre",
+      "family": "Services",
+      "scope_type": "event",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Services interdits",
+      "description": "aucun service interdit accessible depuis sources concernées",
+      "family": "Services",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Liaisons de secours",
+      "description": "liaisons de secours présentes et dans état requis",
+      "family": "Redondance",
+      "scope_type": "link",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Chemins indépendants",
+      "description": "nombre chemins conformes indépendants >= seuil politique",
+      "family": "Redondance",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "SPOF",
+      "description": "aucune défaillance unitaire interdite ne coupe service critique",
+      "family": "Redondance",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Cohérence FHRP",
+      "description": "paramètres et rôles conformes au protocole et groupe",
+      "family": "Redondance",
+      "scope_type": "group",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Passerelle secours",
+      "description": "candidats de secours disponibles selon tracking et politique",
+      "family": "Redondance",
+      "scope_type": "group",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Connectivité après panne",
+      "description": "flux critique atteint destination dans état panne selon preuve exigée",
+      "family": "Redondance",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Filtrage après panne",
+      "description": "aucun flux interdit atteint destination dans scénario panne",
+      "family": "Redondance",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Services redondants",
+      "description": "nombre alternatives opérationnelles indépendantes >= seuil",
+      "family": "Redondance",
+      "scope_type": "service",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "b38dbeca09db8a12b63dc33363ba744c",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Autorisation config",
+      "description": "chaque delta config sémantique couvert par autorisation valide",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Transitions opérationnelles",
+      "description": "chaque transition observée appartient aux transitions permises",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Changements ACL",
+      "description": "delta sémantique ACL couvert par autorisation",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Changements NAT",
+      "description": "delta mapping ou sélection couvert par autorisation",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Changements routage",
+      "description": "delta routes et politiques couvert selon nature config ou opérationnelle",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Changements topologie",
+      "description": "delta liens confirmés couvert par autorisation",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Dégradation sécurité",
+      "description": "aucun nouveau flux interdit accessible entre snapshots",
+      "family": "Temporel",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Maintien flux critiques",
+      "description": "aucune perte non autorisée entre snapshots",
+      "family": "Temporel",
+      "scope_type": "flow",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Rollback",
+      "description": "propriétés de référence requises retrouvées après restauration",
+      "family": "Temporel",
+      "scope_type": "change",
+      "verdict": "UNKNOWN",
+      "details": []
+    },
+    {
+      "id": "NDTS-10.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "title": "Traçabilité",
+      "description": "identité date provenance et intégrité de snapshots vérifiables",
+      "family": "Temporel",
+      "scope_type": "snapshot",
+      "verdict": "UNKNOWN",
+      "details": []
+    }
+  ],
+  "limitations": [
+    "No global compliance percentage: heterogeneous scopes and unknown enumeration.",
+    "CIS strict verdict is authoritative for the joint rollup; conditional verdict retained separately.",
+    "NDTS native scope verdicts retained; temporal instance PASS does not imply global PASS.",
+    "Manual controls not evaluated."
+  ],
+  "execution_status": "JOINT_INCOMPLETE",
+  "origin": "SYNTHETIC_FIXTURE",
+  "case": "ssh_missing_config",
+  "as_of": "2026-12-15T10:05:00+01:00",
+  "failures": [
+    {
+      "target": [
+        "T00",
+        "R-JOINT-SSH"
+      ],
+      "reason": "MISSING_OR_AMBIGUOUS_CONFIG"
+    }
+  ],
+  "shared_capture_execution": false,
+  "capture_count": 2,
+  "input_contract_sha256": "6fe8ca59b0ea710b2bf7fcee374a31c8d9b336bd93adfca167b2cfbe60e52c05",
+  "input_policy_sha256": "5a24bdf10ac4f8854252e788cbd634e1ef0d98315b786fb7d46c91d778f7c22c",
+  "cis_execution_index": []
+}

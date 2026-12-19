@@ -1,0 +1,1363 @@
+{
+  "schema_version": "ndts-temporal/1",
+  "status": "TARGETED_TEMPORAL_AUDIT",
+  "rules_supported": [
+    "NDTS-10.1",
+    "NDTS-10.10",
+    "NDTS-10.2",
+    "NDTS-10.3",
+    "NDTS-10.4",
+    "NDTS-10.5",
+    "NDTS-10.6",
+    "NDTS-10.7",
+    "NDTS-10.8",
+    "NDTS-10.9"
+  ],
+  "instances": [
+    {
+      "rule_id": "NDTS-10.1",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "config"
+      ],
+      "verdict": "FAIL",
+      "reason": "TEMPORAL_PREDICATE_FAIL",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        }
+      ],
+      "facts": {
+        "before": [
+          "206978b9bd0ed1175272d7c7ad23d21d02cef150e4a97289179f3e0d99be3266"
+        ],
+        "after": [
+          "316eb4406f0f203dac2574e83396397ef0d0e4c4a50cf35d549e8960fc252b6a"
+        ],
+        "added": [
+          "316eb4406f0f203dac2574e83396397ef0d0e4c4a50cf35d549e8960fc252b6a"
+        ],
+        "removed": [
+          "206978b9bd0ed1175272d7c7ad23d21d02cef150e4a97289179f3e0d99be3266"
+        ],
+        "authorization_id": "CHG-2026-001"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "chaque delta config s\u00e9mantique couvert par autorisation valide"
+    },
+    {
+      "rule_id": "NDTS-10.2",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "interfaces"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+        }
+      ],
+      "facts": {
+        "before": [
+          "4c62646bf0cc4a7faa2791d1b19845e44514f3d720f966d5b79386a290ae9fe9",
+          "6a0c4d3127cbe56dacc61cae94434dd283b42597d653f4fdb32db96f16949202"
+        ],
+        "after": [
+          "4c62646bf0cc4a7faa2791d1b19845e44514f3d720f966d5b79386a290ae9fe9",
+          "6a0c4d3127cbe56dacc61cae94434dd283b42597d653f4fdb32db96f16949202"
+        ],
+        "added": [],
+        "removed": [],
+        "authorization_id": "CHG-2026-001"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "chaque transition observ\u00e9e appartient aux transitions permises"
+    },
+    {
+      "rule_id": "NDTS-10.3",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "EDGE"
+      ],
+      "verdict": "FAIL",
+      "reason": "TEMPORAL_PREDICATE_FAIL",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+        }
+      ],
+      "facts": {
+        "before": [
+          "8348504add89bb0efbf54901c8c6f7ce31a9a05554fd7a470eb7e8f9c231f472"
+        ],
+        "after": [
+          "cd339343b1c97270b7aa5dead9a4385d1926c7fd9901f25f52b085b205f1cb77"
+        ],
+        "added": [
+          "cd339343b1c97270b7aa5dead9a4385d1926c7fd9901f25f52b085b205f1cb77"
+        ],
+        "removed": [
+          "8348504add89bb0efbf54901c8c6f7ce31a9a05554fd7a470eb7e8f9c231f472"
+        ],
+        "authorization_id": "CHG-2026-001"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "delta s\u00e9mantique ACL couvert par autorisation"
+    },
+    {
+      "rule_id": "NDTS-10.4",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "nat"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        }
+      ],
+      "facts": {
+        "before": [],
+        "after": [],
+        "added": [],
+        "removed": [],
+        "authorization_id": "CHG-2026-001"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "delta mapping ou s\u00e9lection couvert par autorisation"
+    },
+    {
+      "rule_id": "NDTS-10.5",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "routes"
+      ],
+      "verdict": "UNKNOWN",
+      "reason": "TEMPORAL_UNRESOLVED:CONFIG_FEATURE_UNSUPPORTED:R1",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        }
+      ],
+      "facts": null,
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "delta routes et politiques couvert selon nature config ou op\u00e9rationnelle"
+    },
+    {
+      "rule_id": "NDTS-10.6",
+      "scope_type": "change",
+      "key": [
+        "network",
+        "topology"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+        }
+      ],
+      "facts": {
+        "before": [
+          "bb6857b3e95bab65bec6690a85526689a75c27c2ea525b6ada4366ad39a57d75"
+        ],
+        "after": [
+          "bb6857b3e95bab65bec6690a85526689a75c27c2ea525b6ada4366ad39a57d75"
+        ],
+        "added": [],
+        "removed": [],
+        "authorization_id": "CHG-2026-001"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "delta liens confirm\u00e9s couvert par autorisation"
+    },
+    {
+      "rule_id": "NDTS-10.7",
+      "scope_type": "flow",
+      "key": [
+        "R1",
+        "ssh-interdit"
+      ],
+      "verdict": "FAIL",
+      "reason": "TEMPORAL_PREDICATE_FAIL",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+        }
+      ],
+      "facts": {
+        "before_accessible": false,
+        "after_accessible": true,
+        "before_branches": [
+          {
+            "status": "DENY",
+            "path": [
+              "R1"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 22
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "deny",
+                "ace": 0,
+                "dst": "192.0.2.3",
+                "dport": 22
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ],
+        "after_branches": [
+          {
+            "status": "DELIVER",
+            "path": [
+              "R1",
+              "R2"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 22
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "permit",
+                "ace": 0,
+                "dst": "192.0.2.3",
+                "dport": 22
+              },
+              {
+                "device": "R2",
+                "port": "GigabitEthernet0/0",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 22
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ]
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "aucun nouveau flux interdit accessible entre snapshots"
+    },
+    {
+      "rule_id": "NDTS-10.8",
+      "scope_type": "flow",
+      "key": [
+        "R1",
+        "https-critique"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+        }
+      ],
+      "facts": {
+        "before_accessible": true,
+        "after_accessible": true,
+        "before_branches": [
+          {
+            "status": "DELIVER",
+            "path": [
+              "R1",
+              "R2"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "permit",
+                "ace": 1,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R2",
+                "port": "GigabitEthernet0/0",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ],
+        "after_branches": [
+          {
+            "status": "DELIVER",
+            "path": [
+              "R1",
+              "R2"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "permit",
+                "ace": 1,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R2",
+                "port": "GigabitEthernet0/0",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ]
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "aucune perte non autoris\u00e9e entre snapshots"
+    },
+    {
+      "rule_id": "NDTS-10.9",
+      "scope_type": "change",
+      "key": [
+        "R1",
+        "https-reference"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+        }
+      ],
+      "facts": {
+        "before_accessible": true,
+        "after_accessible": true,
+        "before_branches": [
+          {
+            "status": "DELIVER",
+            "path": [
+              "R1",
+              "R2"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "permit",
+                "ace": 1,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R2",
+                "port": "GigabitEthernet0/0",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ],
+        "after_branches": [
+          {
+            "status": "DELIVER",
+            "path": [
+              "R1",
+              "R2"
+            ],
+            "events": [
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/1",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R1",
+                "port": "GigabitEthernet0/0",
+                "stage": "out",
+                "acl": "EDGE",
+                "decision": "permit",
+                "ace": 1,
+                "dst": "192.0.2.3",
+                "dport": 443
+              },
+              {
+                "device": "R2",
+                "port": "GigabitEthernet0/0",
+                "stage": "in",
+                "acl": null,
+                "decision": "permit",
+                "ace": null,
+                "dst": "192.0.2.3",
+                "dport": 443
+              }
+            ],
+            "destination": "192.0.2.3",
+            "reason": null
+          }
+        ]
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "propri\u00e9t\u00e9s de r\u00e9f\u00e9rence requises retrouv\u00e9es apr\u00e8s restauration"
+    },
+    {
+      "rule_id": "NDTS-10.10",
+      "scope_type": "snapshot",
+      "key": [
+        "network",
+        "pair"
+      ],
+      "verdict": "PASS",
+      "reason": "TEMPORAL_PREDICATE_PASS",
+      "refs": [
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+        },
+        {
+          "snapshot": "T00",
+          "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+        },
+        {
+          "snapshot": "T01",
+          "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+        }
+      ],
+      "facts": {
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "capture_counts": [
+          15,
+          15
+        ],
+        "integrity": "VERIFIED_AT_BUNDLE_INGEST",
+        "chronology": "STRICT"
+      },
+      "evidence": {
+        "policy_sha256": "4ab1b80c720988d3d3acd9ba7d5343311b7a00dcbc709b0dde201cec2c145e2e",
+        "snapshots": [
+          "T00",
+          "T01"
+        ],
+        "windows": [
+          [
+            "2026-12-14T09:00:00+01:00",
+            "2026-12-14T09:00:00+01:00"
+          ],
+          [
+            "2026-12-15T10:00:00+01:00",
+            "2026-12-15T10:00:00+01:00"
+          ]
+        ],
+        "identity_serials_sha256": "7c74fc81a85e2d0d9a425673c76effcaf4ea1d605d662ea6bce356b250bda079"
+      },
+      "profile": "temporal_ipv4_attested_pair_v1",
+      "qualification": "BOUNDED_OFFLINE_ATTESTED_PAIR",
+      "predicate": "identit\u00e9 date provenance et int\u00e9grit\u00e9 de snapshots v\u00e9rifiables"
+    }
+  ],
+  "verdict_counts": {
+    "FAIL": 3,
+    "PASS": 6,
+    "UNKNOWN": 1
+  },
+  "unresolved_rules": []
+}

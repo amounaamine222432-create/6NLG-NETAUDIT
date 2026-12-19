@@ -1,0 +1,41 @@
+{
+  "3ec1f8bbbbe02eb748c0c06d2c79fdd41389f8214a36173375f25db9d86534cf": {
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "command": "show running-config",
+    "sha256": "bed7e5737dadcec82b48abd235dc28962aa8dae4be92073a269fe96b28e72eb4",
+    "captured_at": "2026-12-15T10:00:00+01:00",
+    "identity_attested": true,
+    "complete": true,
+    "snapshot_attested": true,
+    "scope": "0f3eb034d51336bb1e75e998e1dbc3a8",
+    "origin": "SYNTHETIC_FIXTURE",
+    "path": "snapshots/T00/R-JOINT-SSH/capture0.txt"
+  },
+  "45255f0ef11a894d2d712e4c7a87052b63ed339563daeab353bf32f88ec2b307": {
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "command": "show ip ssh",
+    "sha256": "fdee24a16b849c714e1843d3251f9cb883edd2314fb3482c3c45eeed742e6852",
+    "captured_at": "2026-12-15T10:00:00+01:00",
+    "identity_attested": true,
+    "complete": true,
+    "snapshot_attested": true,
+    "scope": "0f3eb034d51336bb1e75e998e1dbc3a8",
+    "origin": "SYNTHETIC_FIXTURE",
+    "path": "snapshots/T00/R-JOINT-SSH/capture1.txt"
+  },
+  "91b5bb170cd00b075f7b95513ee88390cc8b6140b69502cd742e8de5fb141f5a": {
+    "device": "R-JOINT-SSH",
+    "snapshot": "T00",
+    "command": "show inventory",
+    "sha256": "655bd27a6cc7274f16cb34258e29bf71a7d8f401a8de68adb7d8445c7bf4c720",
+    "captured_at": "2026-12-15T10:00:00+01:00",
+    "identity_attested": true,
+    "complete": true,
+    "snapshot_attested": true,
+    "scope": "0f3eb034d51336bb1e75e998e1dbc3a8",
+    "origin": "SYNTHETIC_FIXTURE",
+    "path": "snapshots/T00/R-JOINT-SSH/capture2.txt"
+  }
+}

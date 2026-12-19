@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>6NLG NetAudit · Code source</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/source_browser.css') }}">
+  <script src="{{ url_for('static', filename='js/source_browser.js') }}" defer></script>
+</head>
+<body>
+  <div class="source-shell">
+    <aside class="source-side">
+      <a class="back" href="{{ url_for('index') }}">← Retour au tableau de bord</a>
+      <div class="brand">◈ net<span>audit</span></div>
+      <p class="subtitle">6NLG / SUP'COM</p>
+      <h1>Code source</h1>
+      <p class="intro">Exploration en lecture seule des étapes Parsing, Normalisation et Audit CIS90.</p>
+      <input type="search" id="sourceSearch" placeholder="Rechercher un script…" aria-label="Rechercher un script">
+      <nav aria-label="Modules du projet">
+        {% set ns = namespace(group='') %}
+        {% for script in catalog %}
+          {% if ns.group != script.group %}
+            {% set ns.group = script.group %}
+            <h2>{{ script.group }}</h2>
+          {% endif %}
+          <a class="source-link {% if selected == script.path %}selected{% endif %}"
+             href="{{ url_for('code_source', file=script.path) }}"
+             data-source-name="{{ script.path | lower }}">{{ script.name }}<small>{{ script.path }}</small></a>
+        {% endfor %}
+      </nav>
+      {% if not catalog %}<p class="empty">Aucun script autorisé trouvé dans ce répertoire.</p>{% endif %}
+    </aside>
+    <main class="source-main">
+      <header class="source-top">
+        <div><span class="eyebrow">EXPLORATEUR TECHNIQUE · LECTURE SEULE</span>
+          <h2>{{ selected if selected else 'Aucun script sélectionné' }}</h2>
+        </div>
+        <button type="button" id="copySource" {% if not source %}disabled{% endif %}>Copier le code</button>
+      </header>
+      {% if warning %}<div class="notice" role="alert">{{ warning }}</div>{% endif %}
+      <div class="source-info"><span>Fichiers autorisés uniquement</span><span>Code affiché sans exécution ni modification</span></div>
+      <div class="code-frame"><pre><code id="sourceCode">{{ source }}</code></pre></div>
+      <p class="status" id="copyStatus" aria-live="polite"></p>
+    </main>
+  </div>
+</body>
+</html>

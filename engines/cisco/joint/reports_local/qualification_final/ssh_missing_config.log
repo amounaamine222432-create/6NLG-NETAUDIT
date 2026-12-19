@@ -1,0 +1,34 @@
+{
+  "schema_version": "netaudit-joint/1",
+  "catalog_count": 200,
+  "counts": {
+    "UNKNOWN": 197,
+    "MANUAL": 3
+  },
+  "cis_targets_expected": 1,
+  "cis_targets_executed": 0,
+  "limitations": [
+    "No global compliance percentage: heterogeneous scopes and unknown enumeration.",
+    "CIS strict verdict is authoritative for the joint rollup; conditional verdict retained separately.",
+    "NDTS native scope verdicts retained; temporal instance PASS does not imply global PASS.",
+    "Manual controls not evaluated."
+  ],
+  "execution_status": "JOINT_INCOMPLETE",
+  "origin": "SYNTHETIC_FIXTURE",
+  "case": "ssh_missing_config",
+  "as_of": "2026-12-15T10:05:00+01:00",
+  "failures": [
+    {
+      "target": [
+        "T00",
+        "R-JOINT-SSH"
+      ],
+      "reason": "MISSING_OR_AMBIGUOUS_CONFIG"
+    }
+  ],
+  "shared_capture_execution": false,
+  "capture_count": 2,
+  "input_contract_sha256": "6fe8ca59b0ea710b2bf7fcee374a31c8d9b336bd93adfca167b2cfbe60e52c05",
+  "input_policy_sha256": "5a24bdf10ac4f8854252e788cbd634e1ef0d98315b786fb7d46c91d778f7c22c",
+  "cis_execution_index": []
+}

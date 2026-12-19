@@ -1,0 +1,114 @@
+{
+  "status": "P6A_TARGETED_PASS",
+  "candidate_zip_sha256": "06a80b34ae0e088685545d96f4ce9415f72b82253b55c137cf123b7edd30fa23",
+  "manifest_verified_files": 104,
+  "oracles_sha256": "e5ec984ed244c03b05c6dc6f26f867f78796e38f1e9f3029f1ad44cd79ee7aa3",
+  "sections": {
+    "A1_nominal": {
+      "total": 330,
+      "matched": 330,
+      "rules": 110,
+      "expected_counts": {
+        "PASS": 110,
+        "FAIL": 110,
+        "UNKNOWN": 110
+      },
+      "mismatch_cases": []
+    },
+    "A2_metamorphic": {
+      "total": 550,
+      "matched": 550,
+      "rules": 110,
+      "expected_counts": {
+        "PASS": 110,
+        "FAIL": 110,
+        "UNKNOWN": 330
+      },
+      "mismatch_cases": []
+    },
+    "A2_catalog_challenges": {
+      "total": 12,
+      "matched": 12,
+      "rules": 11,
+      "expected_counts": {
+        "FAIL": 1,
+        "UNKNOWN": 10,
+        "PASS": 1
+      },
+      "mismatch_cases": []
+    },
+    "A3_raw_pipeline": {
+      "total": 105,
+      "matched": 105,
+      "rules": 35,
+      "expected_counts": {
+        "PASS": 35,
+        "FAIL": 35,
+        "UNKNOWN": 35
+      },
+      "mismatch_cases": []
+    }
+  },
+  "families": {
+    "NAT": {
+      "catalog_rules": 12,
+      "nominal_rules": 12,
+      "new_raw_pipeline_rules": 3
+    },
+    "Segmentation": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 1
+    },
+    "Interfaces": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 5
+    },
+    "Architecture": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 4
+    },
+    "Routage": {
+      "catalog_rules": 15,
+      "nominal_rules": 15,
+      "new_raw_pipeline_rules": 4
+    },
+    "Services": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 5
+    },
+    "Redondance": {
+      "catalog_rules": 8,
+      "nominal_rules": 8,
+      "new_raw_pipeline_rules": 1
+    },
+    "ACL": {
+      "catalog_rules": 15,
+      "nominal_rules": 15,
+      "new_raw_pipeline_rules": 6
+    },
+    "Temporel": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 4
+    },
+    "VPN": {
+      "catalog_rules": 10,
+      "nominal_rules": 10,
+      "new_raw_pipeline_rules": 2
+    }
+  },
+  "total_cases": 997,
+  "total_matches": 997,
+  "seconds": 6.879,
+  "limitations": [
+    "Synthetic inputs only. New cases authored against documented restricted schemas; no external independent reviewer.",
+    "Nominal evaluator qualification is not raw IOS pipeline qualification.",
+    "Catalog challenges intentionally go beyond narrow nominal profiles.",
+    "Raw pipeline subset only; collector measurements are synthetic.",
+    "No CIS90 replay or live collection."
+  ]
+}

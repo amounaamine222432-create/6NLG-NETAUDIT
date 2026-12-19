@@ -1,0 +1,17 @@
+test_10_complex_real_imports (tests.test_integration_offline.IntegrationOffline.test_10_complex_real_imports) ... ok
+test_actual_mode_no_lab_assumption (tests.test_integration_offline.IntegrationOffline.test_actual_mode_no_lab_assumption) ... ok
+test_cisco_engine (tests.test_integration_offline.IntegrationOffline.test_cisco_engine) ... ok
+test_exports_and_redaction (tests.test_integration_offline.IntegrationOffline.test_exports_and_redaction) ... ok
+test_partial_and_missing_include (tests.test_integration_offline.IntegrationOffline.test_partial_and_missing_include) ... ok
+test_render_templates (tests.test_integration_offline.IntegrationOffline.test_render_templates) ... ok
+test_zip_traversal_and_symlink (tests.test_integration_offline.IntegrationOffline.test_zip_traversal_and_symlink) ... ok
+test_cisco_original_pipeline (tests.test_web_integration.WebIntegration.test_cisco_original_pipeline) ... skipped 'Flask / TTP / TTP templates indisponibles.'
+test_pages (tests.test_web_integration.WebIntegration.test_pages) ... skipped 'Flask / TTP / TTP templates indisponibles.'
+test_proxy_chain_and_exports (tests.test_web_integration.WebIntegration.test_proxy_chain_and_exports) ... skipped 'Flask / TTP / TTP templates indisponibles.'
+test_reject_no_csrf (tests.test_web_integration.WebIntegration.test_reject_no_csrf) ... skipped 'Flask / TTP / TTP templates indisponibles.'
+
+----------------------------------------------------------------------
+Ran 11 tests in 13.753s
+
+OK (skipped=4)
+Import complexe: 53 / 53 oracles; 365 directives; 330 verdicts; {'PASS': 195, 'FAIL': 65, 'MANUAL': 60, 'N/A': 10}

@@ -1,0 +1,84 @@
+sample,id,title,reason
+fortigate-compliant,TMA-FORTIGATE-2.4.8,Virtual patching on the local-in management interface,VIRTUAL_PATCH_LICENSE_DATABASE_AND_SCOPE_REQUIRED
+fortigate-compliant,TMA-FORTIGATE-3.3,"Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",ISDB_OBJECTS_POLICY_ORDER_AND_EFFECTIVE_SCOPE_REQUIRED
+fortigate-noncompliant,TMA-FORTIGATE-2.4.6,Apply Local-in Policies,MISSING_OR_INCOMPLETE_EVIDENCE
+fortigate-noncompliant,TMA-FORTIGATE-2.4.8,Virtual patching on the local-in management interface,VIRTUAL_PATCH_LICENSE_DATABASE_AND_SCOPE_REQUIRED
+fortigate-noncompliant,TMA-FORTIGATE-2.5.2,"Ensure ""Monitor Interfaces"" for High Availability devices is enabled",POSITIVE_WITNESS_MISSING
+fortigate-noncompliant,TMA-FORTIGATE-2.5.3,Ensure HA Reserved Management Interface is configured,INCOMPLETE_CONJUNCTION
+fortigate-noncompliant,TMA-FORTIGATE-3.3,"Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",ISDB_OBJECTS_POLICY_ORDER_AND_EFFECTIVE_SCOPE_REQUIRED
+fortigate-noncompliant,TMA-FORTIGATE-4.2.3,Enable Outbreak Prevention Database,ABSENCE_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-4.3.2,Ensure DNS Filter logs all DNS queries and responses,PROFILE_INVENTORY_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-4.5.2,Block applications running on non-default ports,SCOPE_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-5.1.1,Enable Compromised Host Quarantine,AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-2.1,"Ensure ""Protect RE"" Firewall Filter is set for inbound traffic to the Routing Engine",FILTER_SEMANTICS_AND_MANUAL_CLASSIFICATION_REQUIRED
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-4.9.1,Ensure Secure Neighbor Discovery is configured,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.14,Ensure Configuration File Encryption is Set,POSITIVE_WITNESS_MISSING
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.23,Ensure Password is Set for PIC-Console-Authentication,HARDWARE_APPLICABILITY_AND_HASH_PRESENCE
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.3.2,Ensure Local Accounts can ONLY be used during loss of external AAA,AAA_FALLBACK_BEHAVIOR_NOT_ATTESTED
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.4.1,Ensure Authentication is configured for Diagnostic Ports,HARDWARE_APPLICABILITY_AND_HASH_PRESENCE
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.8.2,Ensure Share-Secret is set for External AAA Servers,SCOPE_NOT_ATTESTED
+juniper-junos-compliant,TMA-JUNIPER-JUNOS-6.9.1,Ensure a complex Root Password is Set,ROOT_PASSWORD_COMPLEXITY_NOT_INFERABLE_FROM_HASH
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-2.1,"Ensure ""Protect RE"" Firewall Filter is set for inbound traffic to the Routing Engine",FILTER_SEMANTICS_AND_MANUAL_CLASSIFICATION_REQUIRED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-3.10,Ensure inbound firewall filter is set for Loopback interface,FILTER_REFERENCE_NOT_RESOLVED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.10.1,Ensure ICMP Router Discovery is disabled,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.1.1,Ensure peer authentication is set to MD5 (BGP),SCOPE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.1.3,Ensure EBGP peers are set to use GTSM (BGP),GTSM_EFFECTIVE_PEER_TTL_REQUIRED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.3.1,Ensure OSPF authentication is set to MD5,SCOPE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.3.2,Ensure OSPF authentication is set to IPSEC SA with SHA,IPSEC_SA_REFERENCE_OR_PARAMETERS_REQUIRED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.5.1,Ensure RIP authentication is set to MD5 (RIP),SCOPE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-4.9.1,Ensure Secure Neighbor Discovery is configured,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.3,Ensure a client list is set for SNMPv1/v2 communities,SCOPE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.4,Ensure “Default Restrict” is set in all client lists,CLIENT_LIST_INVENTORY_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.8,Ensure interface restrictions are set for SNMP,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-5.9,Ensure SNMP is set to OOB management only,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.10,Ensure Unused DHCP Service is Not Set,DHCP_USAGE_POLICY_REQUIRED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.1.10,Ensure Only Suite B Key Exchange Methods are set for SSH,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.1.11,Ensure Strong Key Signing Algorithms are set for SSH,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.1.12,Ensure Only Suite B Based Key Signing Algorithms are set for SSH,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.1.8,Ensure Strong MACs are set for SSH,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.1.9,Ensure Strong Key Exchange Methods are set for SSH,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.2.2,Ensure Web-Management is Set to use HTTPS,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.2.3,Ensure Web-Management is Set to use PKI Certificate for HTTPS,CERTIFICATE_IDENTITY_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.10,Ensure REST Service Address is Set,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.2,Ensure REST is Set to HTTPS,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.3,Ensure REST is Set to use PKI Certificate for HTTPS,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.4,Ensure REST HTTPS is Set to use Mutual Authentication,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.5,Ensure REST HTTPS Cipher List is Set,REST_CIPHER_POLICY_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.8,Ensure REST Allowed Sources is Set,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.10.5.9,Ensure REST Connection Limit is Set,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.11.1,Ensure Auxiliary Port is Set to Disabled,MISSING_OR_CONFLICTING_EXPLICIT_VALUE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.11.2,Ensure Auxiliary Port is Set as Insecure If Used,MISSING_OR_CONFLICTING_EXPLICIT_VALUE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.11.3,Ensure Console Port is Set to Disabled,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.11.4,Ensure Console Port is Set as Insecure,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.11.5,Ensure Log-out-on-disconnect is Set for Console,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.12.3,Ensure Local Logging is Set for Firewall Events,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.12.4,Ensure Local Logging is Set for Authentication and Authorization Events,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.12.5,Ensure Local Logging is Set for Interactive-Commands,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.12.6,Ensure Local Logging is Set to Messages File,INCOMPLETE_CONJUNCTION
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.14,Ensure Configuration File Encryption is Set,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.16,Ensure Ping Record Route is Set to Disabled,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.17,Ensure Ping Timestamps are Set to Disabled,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.1.1,Ensure Accounting Destination is configured,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.1.2,Ensure Accounting of Logins,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.1.3,Ensure Accounting of Configuration Changes,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.20,Ensure Default Address Selection is Set,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.21,Ensure ICMP Redirects are Disabled for IPv4,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.22,Ensure ICMP Redirects are Disabled for IPv6,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.23,Ensure Password is Set for PIC-Console-Authentication,HARDWARE_APPLICABILITY_AND_HASH_PRESENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.3.1,Ensure external AAA is used,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.4.1,Ensure Authentication is configured for Diagnostic Ports,HARDWARE_APPLICABILITY_AND_HASH_PRESENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.5.1,Ensure ICMPv4 rate-limit is Set,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.5.2,Ensure ICMPv6 rate-limit is Set,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.5.3,Ensure ICMP Source-Quench is Set to Disabled,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.5.4,Ensure TCP SYN/FIN is Set to Drop,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.5.5,Ensure TCP RST is Set to Disabled,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.12,Ensure SHA512 is used to hash local passwords,MISSING_OR_CONFLICTING_EXPLICIT_VALUE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.3,Ensure Idle Timeout is set for all Login Classes,ABSENCE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.4,Ensure Custom Login Classes have Permissions Defined,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.5,Ensure all Custom Login Classes Forbid Shell Access,MISSING_OR_INCOMPLETE_EVIDENCE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.6,Ensure Predefined Login Classes are not used,USER_INVENTORY_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.8,Ensure login message is set,MISSING_OR_CONFLICTING_EXPLICIT_VALUE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.6.9,Ensure local passwords require multiple character sets,MISSING_OR_CONFLICTING_EXPLICIT_VALUE
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.7.7,Ensure Strong Authentication Methods are used for NTP Authentication,ABSENCE_NOT_ATTESTED
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.8.1,Ensure External AAA Server is set,POSITIVE_WITNESS_MISSING
+juniper-junos-noncompliant,TMA-JUNIPER-JUNOS-6.9.1,Ensure a complex Root Password is Set,ROOT_PASSWORD_COMPLEXITY_NOT_INFERABLE_FROM_HASH

@@ -1,0 +1,73 @@
+{
+  "fortigate-compliant": {
+    "actual_static": {
+      "PASS": 46,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 2
+    },
+    "evidence_scenarios": {
+      "empty": {
+        "UNKNOWN": 2
+      },
+      "positive": {
+        "PASS": 2
+      },
+      "negative": {
+        "FAIL": 2
+      },
+      "partial": {
+        "UNKNOWN": 2
+      },
+      "na": {
+        "PASS": 2
+      }
+    }
+  },
+  "fortigate-noncompliant": {
+    "actual_static": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "evidence_scenarios": {}
+  },
+  "juniper-junos-compliant": {
+    "actual_static": {
+      "MANUAL": 32,
+      "UNKNOWN": 8,
+      "PASS": 96,
+      "NA": 39,
+      "FAIL": 3
+    },
+    "evidence_scenarios": {
+      "empty": {
+        "UNKNOWN": 8
+      },
+      "positive": {
+        "PASS": 8
+      },
+      "negative": {
+        "FAIL": 8
+      },
+      "partial": {
+        "UNKNOWN": 8
+      },
+      "na": {
+        "PASS": 4,
+        "NA": 4
+      }
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "actual_static": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "evidence_scenarios": {}
+  }
+}

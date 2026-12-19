@@ -1,0 +1,724 @@
+test_ambiguous (test_mv03.Test.test_ambiguous) ... ok
+test_bad_structure (test_mv03.Test.test_bad_structure) ... ok
+test_cisco_rejected (test_mv03.Test.test_cisco_rejected) ... ok
+test_fortinet_dhcp (test_mv03.Test.test_fortinet_dhcp) ... ok
+test_fortinet_interface (test_mv03.Test.test_fortinet_interface) ... ok
+test_fortinet_nested (test_mv03.Test.test_fortinet_nested) ... ok
+test_fortinet_unset (test_mv03.Test.test_fortinet_unset) ... ok
+test_fortinet_vdom (test_mv03.Test.test_fortinet_vdom) ... ok
+test_fortinet_vpn (test_mv03.Test.test_fortinet_vpn) ... ok
+test_juniper_bgp (test_mv03.Test.test_juniper_bgp) ... ok
+test_juniper_conflict (test_mv03.Test.test_juniper_conflict) ... ok
+test_juniper_inactive (test_mv03.Test.test_juniper_inactive) ... ok
+test_juniper_ip (test_mv03.Test.test_juniper_ip) ... ok
+test_juniper_ospf (test_mv03.Test.test_juniper_ospf) ... ok
+test_juniper_route (test_mv03.Test.test_juniper_route) ... ok
+test_juniper_ssh (test_mv03.Test.test_juniper_ssh) ... ok
+test_no_fake_absence (test_mv03.Test.test_no_fake_absence) ... ok
+test_samples (test_mv03.Test.test_samples) ... ok
+test_secrets (test_mv03.Test.test_secrets) ... ok
+test_aux (test_mv04.TestMV04.test_aux) ... ok
+test_counts_schema (test_mv04.TestMV04.test_counts_schema) ... ok
+test_fortigate_conflict (test_mv04.TestMV04.test_fortigate_conflict) ... ok
+test_fortigate_timeout (test_mv04.TestMV04.test_fortigate_timeout) ... ok
+test_fortigate_unset (test_mv04.TestMV04.test_fortigate_unset) ... ok
+test_fortigate_vdom (test_mv04.TestMV04.test_fortigate_vdom) ... ok
+test_inheritance (test_mv04.TestMV04.test_inheritance) ... ok
+test_logging_map (test_mv04.TestMV04.test_logging_map) ... ok
+test_manual (test_mv04.TestMV04.test_manual) ... ok
+test_no_absence (test_mv04.TestMV04.test_no_absence) ... ok
+test_password_bad (test_mv04.TestMV04.test_password_bad) ... ok
+test_password_full (test_mv04.TestMV04.test_password_full) ... ok
+test_password_partial (test_mv04.TestMV04.test_password_partial) ... ok
+test_snmp_secret (test_mv04.TestMV04.test_snmp_secret) ... ok
+test_ssh_conflict (test_mv04.TestMV04.test_ssh_conflict) ... ok
+test_ssh_fail (test_mv04.TestMV04.test_ssh_fail) ... ok
+test_ssh_inactive (test_mv04.TestMV04.test_ssh_inactive) ... ok
+test_ssh_missing (test_mv04.TestMV04.test_ssh_missing) ... ok
+test_ssh_pass (test_mv04.TestMV04.test_ssh_pass) ... ok
+test_telnet_violation (test_mv04.TestMV04.test_telnet_violation) ... ok
+test_unsupported (test_mv04.TestMV04.test_unsupported) ... ok
+test_distinct_ntp (test_mv04plus.TestPlus.test_distinct_ntp) ... ok
+test_distinct_syslog (test_mv04plus.TestPlus.test_distinct_syslog) ... ok
+test_f_ha_conflict (test_mv04plus.TestPlus.test_f_ha_conflict) ... ok
+test_f_policy_context (test_mv04plus.TestPlus.test_f_policy_context) ... ok
+test_f_ports (test_mv04plus.TestPlus.test_f_ports) ... ok
+test_f_tls (test_mv04plus.TestPlus.test_f_tls) ... ok
+test_f_unset_conflict (test_mv04plus.TestPlus.test_f_unset_conflict) ... ok
+test_f_vdom (test_mv04plus.TestPlus.test_f_vdom) ... ok
+test_forbidden (test_mv04plus.TestPlus.test_forbidden) ... ok
+test_inactive (test_mv04plus.TestPlus.test_inactive) ... ok
+test_j_scalar (test_mv04plus.TestPlus.test_j_scalar) ... ok
+test_manual_counts (test_mv04plus.TestPlus.test_manual_counts) ... ok
+test_no_absence (test_mv04plus.TestPlus.test_no_absence) ... ok
+test_preserve_base (test_mv04plus.TestPlus.test_preserve_base) ... ok
+test_scope (test_mv04plus.TestPlus.test_scope) ... ok
+test_all_registered (test_mv04pp.TestPP.test_all_registered) ... ok
+test_description (test_mv04pp.TestPP.test_description) ... ok
+test_f_special (test_mv04pp.TestPP.test_f_special) ... ok
+test_j_bad (test_mv04pp.TestPP.test_j_bad) ... ok
+test_j_numeric (test_mv04pp.TestPP.test_j_numeric) ... ok
+test_j_present (test_mv04pp.TestPP.test_j_present) ... ok
+test_j_special (test_mv04pp.TestPP.test_j_special) ... ok
+test_preserve (test_mv04pp.TestPP.test_preserve) ... ok
+test_profiles (test_mv04pp.TestPP.test_profiles) ... ok
+test_scope (test_mv04pp.TestPP.test_scope) ... ok
+test_coverage (test_mv04final.TestFinal.test_coverage) ... ok
+test_f_profile (test_mv04final.TestFinal.test_f_profile) ... ok
+test_filter (test_mv04final.TestFinal.test_filter) ... ok
+test_hostkey (test_mv04final.TestFinal.test_hostkey) ... ok
+test_hostname (test_mv04final.TestFinal.test_hostname) ... ok
+test_lists (test_mv04final.TestFinal.test_lists) ... ok
+test_regression (test_mv04final.TestFinal.test_regression) ... ok
+test_scope (test_mv04final.TestFinal.test_scope) ... ok
+test_single (test_mv04final.TestFinal.test_single) ... ok
+test_attestation (test_mv04final2.TestFinal2.test_attestation) ... ok
+test_bgp_override (test_mv04final2.TestFinal2.test_bgp_override) ... ok
+test_counts (test_mv04final2.TestFinal2.test_counts) ... ok
+test_f_cases (test_mv04final2.TestFinal2.test_f_cases) ... ok
+test_f_correlation (test_mv04final2.TestFinal2.test_f_correlation) ... ok
+test_f_vdom (test_mv04final2.TestFinal2.test_f_vdom) ... ok
+test_j_inventory (test_mv04final2.TestFinal2.test_j_inventory) ... ok
+test_j_multiple_entities (test_mv04final2.TestFinal2.test_j_multiple_entities) ... ok
+test_oob_negative (test_mv04final2.TestFinal2.test_oob_negative) ... ok
+test_regression (test_mv04final2.TestFinal2.test_regression) ... ok
+test_active_key (test_mv04final3.TestFinal3.test_active_key) ... ok
+test_attestation (test_mv04final3.TestFinal3.test_attestation) ... ok
+test_coverage (test_mv04final3.TestFinal3.test_coverage) ... ok
+test_dhcp (test_mv04final3.TestFinal3.test_dhcp) ... ok
+test_diagnostics (test_mv04final3.TestFinal3.test_diagnostics) ... ok
+test_hardware (test_mv04final3.TestFinal3.test_hardware) ... ok
+test_protocol_absence (test_mv04final3.TestFinal3.test_protocol_absence) ... ok
+test_regression (test_mv04final3.TestFinal3.test_regression) ... ok
+test_routing_instance (test_mv04final3.TestFinal3.test_routing_instance) ... ok
+test_virtual_patch (test_mv04final3.TestFinal3.test_virtual_patch) ... ok
+test_fortinet (test_mv05ab.TestAB.test_fortinet) ... ok
+test_hash (test_mv05ab.TestAB.test_hash) ... ok
+test_inheritance (test_mv05ab.TestAB.test_inheritance) ... ok
+test_lab (test_mv05ab.TestAB.test_lab) ... ok
+test_no_scope (test_mv05ab.TestAB.test_no_scope) ... ok
+test_present (test_mv05ab.TestAB.test_present) ... ok
+test_preserve (test_mv05ab.TestAB.test_preserve) ... ok
+test_strict (test_mv05ab.TestAB.test_strict) ... ok
+test_cd_hash (test_mv05cd.TestCD.test_cd_hash) ... ok
+test_diagnostic_only_unchanged (test_mv05cd.TestCD.test_diagnostic_only_unchanged) ... ok
+test_f_accept_log_default (test_mv05cd.TestCD.test_f_accept_log_default) ... ok
+test_f_conflicting_value (test_mv05cd.TestCD.test_f_conflicting_value) ... ok
+test_f_disabled_snmp_user (test_mv05cd.TestCD.test_f_disabled_snmp_user) ... ok
+test_f_empty_v3 (test_mv05cd.TestCD.test_f_empty_v3) ... ok
+test_f_explicit_violation (test_mv05cd.TestCD.test_f_explicit_violation) ... ok
+test_f_insecure_ipv6 (test_mv05cd.TestCD.test_f_insecure_ipv6) ... ok
+test_f_missing_interface_allowaccess (test_mv05cd.TestCD.test_f_missing_interface_allowaccess) ... ok
+test_f_no_admin_inventory (test_mv05cd.TestCD.test_f_no_admin_inventory) ... ok
+test_f_password_default (test_mv05cd.TestCD.test_f_password_default) ... ok
+test_f_unset (test_mv05cd.TestCD.test_f_unset) ... ok
+test_f_vdom_gate (test_mv05cd.TestCD.test_f_vdom_gate) ... ok
+test_f_version_gate (test_mv05cd.TestCD.test_f_version_gate) ... ok
+test_f_zone_default (test_mv05cd.TestCD.test_f_zone_default) ... ok
+test_f_zone_empty (test_mv05cd.TestCD.test_f_zone_empty) ... ok
+test_hash (test_mv05cd.TestCD.test_hash) ... ok
+test_j_conflicting_default (test_mv05cd.TestCD.test_j_conflicting_default) ... ok
+test_j_deactivate (test_mv05cd.TestCD.test_j_deactivate) ... ok
+test_j_inheritance (test_mv05cd.TestCD.test_j_inheritance) ... ok
+test_j_missing_algorithm (test_mv05cd.TestCD.test_j_missing_algorithm) ... ok
+test_j_routing_instance (test_mv05cd.TestCD.test_j_routing_instance) ... ok
+test_j_version_gate (test_mv05cd.TestCD.test_j_version_gate) ... ok
+test_no_cd_scope (test_mv05cd.TestCD.test_no_cd_scope) ... ok
+test_preserve_known_and_ir (test_mv05cd.TestCD.test_preserve_known_and_ir) ... ok
+test_rest_applicability (test_mv05cd.TestCD.test_rest_applicability) ... ok
+test_retry_default_failure (test_mv05cd.TestCD.test_retry_default_failure) ... ok
+test_service_enabled (test_mv05cd.TestCD.test_service_enabled) ... ok
+test_snmp_community (test_mv05cd.TestCD.test_snmp_community) ... ok
+test_strict_exact (test_mv05cd.TestCD.test_strict_exact) ... ok
+test_timezone_default (test_mv05cd.TestCD.test_timezone_default) ... ok
+test_unknown_scope (test_mv05cd.TestCD.test_unknown_scope) ... ok
+test_wrong_vendor (test_mv05cd.TestCD.test_wrong_vendor) ... ok
+
+----------------------------------------------------------------------
+Ran 135 tests in 6.718s
+
+OK
+test_admin_without_trusthost (test_mv06a.TestMV06A.test_admin_without_trusthost) ... ok
+test_custom_service_group (test_mv06a.TestMV06A.test_custom_service_group) ... ok
+test_detector_security_level (test_mv06a.TestMV06A.test_detector_security_level) ... ok
+test_detector_true_ambiguity (test_mv06a.TestMV06A.test_detector_true_ambiguity) ... ok
+test_diagnostic_only (test_mv06a.TestMV06A.test_diagnostic_only) ... ok
+test_duplicate_field (test_mv06a.TestMV06A.test_duplicate_field) ... ok
+test_duplicate_header (test_mv06a.TestMV06A.test_duplicate_header) ... ok
+test_enriched_counts (test_mv06a.TestMV06A.test_enriched_counts) ... ok
+test_factory_hostname (test_mv06a.TestMV06A.test_factory_hostname) ... ok
+test_hostname_nominal (test_mv06a.TestMV06A.test_hostname_nominal) ... ok
+test_implicit_one_disabled (test_mv06a.TestMV06A.test_implicit_one_disabled) ... ok
+test_invalid_hash (test_mv06a.TestMV06A.test_invalid_hash) ... ok
+test_lab_historical_bytes (test_mv06a.TestMV06A.test_lab_historical_bytes) ... ok
+test_logs_enriched_pass (test_mv06a.TestMV06A.test_logs_enriched_pass) ... ok
+test_logs_missing_scope (test_mv06a.TestMV06A.test_logs_missing_scope) ... ok
+test_logs_same_default (test_mv06a.TestMV06A.test_logs_same_default) ... ok
+test_missing_policy_status (test_mv06a.TestMV06A.test_missing_policy_status) ... ok
+test_original_counts (test_mv06a.TestMV06A.test_original_counts) ... ok
+test_policy_services (test_mv06a.TestMV06A.test_policy_services) ... ok
+test_preserve_enriched_and_ir (test_mv06a.TestMV06A.test_preserve_enriched_and_ir) ... ok
+test_profile_group_unresolved (test_mv06a.TestMV06A.test_profile_group_unresolved) ... ok
+test_profiles_nominal (test_mv06a.TestMV06A.test_profiles_nominal) ... ok
+test_profiles_unbound (test_mv06a.TestMV06A.test_profiles_unbound) ... ok
+test_scope_absent (test_mv06a.TestMV06A.test_scope_absent) ... ok
+test_snmp_hosts (test_mv06a.TestMV06A.test_snmp_hosts) ... ok
+test_snmp_new_incomplete_user (test_mv06a.TestMV06A.test_snmp_new_incomplete_user) ... ok
+test_snmp_queries (test_mv06a.TestMV06A.test_snmp_queries) ... ok
+test_strict_historical_bytes (test_mv06a.TestMV06A.test_strict_historical_bytes) ... ok
+test_trusthost_valid (test_mv06a.TestMV06A.test_trusthost_valid) ... ok
+test_unresolved_profile_reference (test_mv06a.TestMV06A.test_unresolved_profile_reference) ... ok
+test_unset (test_mv06a.TestMV06A.test_unset) ... ok
+test_utm_disabled (test_mv06a.TestMV06A.test_utm_disabled) ... ok
+test_vdom_gate (test_mv06a.TestMV06A.test_vdom_gate) ... ok
+test_version_gate (test_mv06a.TestMV06A.test_version_gate) ... ok
+test_vpn_absence_not_na (test_mv06a.TestMV06A.test_vpn_absence_not_na) ... ok
+test_vpn_explicit_disable (test_mv06a.TestMV06A.test_vpn_explicit_disable) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.104s
+
+OK
+AB historical artifacts byte-identical: 16/16
+CD reproducibility artifacts byte-identical: 23/23
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "PASS": 23,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 27
+    },
+    "mv06a_same": {
+      "PASS": 25,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 24,
+      "FAIL": 1
+    },
+    "enriched_cd": {
+      "PASS": 34,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 16
+    },
+    "mv06a_enriched": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "mv06a_same": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "enriched_cd": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06a_enriched": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 97,
+      "PASS": 47,
+      "FAIL": 2
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 122,
+      "PASS": 3,
+      "FAIL": 21
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    }
+  }
+}
+MV06A artifacts byte-identical: 21/21
+test_aaa_redacted (test_mv06b.MV06B.test_aaa_redacted) ... ok
+test_aaa_source_address (test_mv06b.MV06B.test_aaa_source_address) ... ok
+test_all_web_listeners (test_mv06b.MV06B.test_all_web_listeners) ... ok
+test_archive (test_mv06b.MV06B.test_archive) ... ok
+test_bfd_present (test_mv06b.MV06B.test_bfd_present) ... ok
+test_bgp_present (test_mv06b.MV06B.test_bgp_present) ... ok
+test_cd_without_b (test_mv06b.MV06B.test_cd_without_b) ... ok
+test_deactivate (test_mv06b.MV06B.test_deactivate) ... ok
+test_duplicate_version (test_mv06b.MV06B.test_duplicate_version) ... ok
+test_echo_default (test_mv06b.MV06B.test_echo_default) ... ok
+test_echo_explicit (test_mv06b.MV06B.test_echo_explicit) ... ok
+test_existing_rows (test_mv06b.MV06B.test_existing_rows) ... ok
+test_fortinet (test_mv06b.MV06B.test_fortinet) ... ok
+test_inheritance (test_mv06b.MV06B.test_inheritance) ... ok
+test_interface_range (test_mv06b.MV06B.test_interface_range) ... ok
+test_ir_diagnostics (test_mv06b.MV06B.test_ir_diagnostics) ... ok
+test_no_scope (test_mv06b.MV06B.test_no_scope) ... ok
+test_no_vrrp (test_mv06b.MV06B.test_no_vrrp) ... ok
+test_ntp_conflicting_keys (test_mv06b.MV06B.test_ntp_conflicting_keys) ... ok
+test_ntp_link (test_mv06b.MV06B.test_ntp_link) ... ok
+test_ntp_missing_trust (test_mv06b.MV06B.test_ntp_missing_trust) ... ok
+test_ntp_weak_type (test_mv06b.MV06B.test_ntp_weak_type) ... ok
+test_oob_address (test_mv06b.MV06B.test_oob_address) ... ok
+test_oob_scope (test_mv06b.MV06B.test_oob_scope) ... ok
+test_proxy_configured (test_mv06b.MV06B.test_proxy_configured) ... ok
+test_proxy_default (test_mv06b.MV06B.test_proxy_default) ... ok
+test_shell_overrides (test_mv06b.MV06B.test_shell_overrides) ... ok
+test_ssh_mixed_syntax (test_mv06b.MV06B.test_ssh_mixed_syntax) ... ok
+test_ssh_new_syntax (test_mv06b.MV06B.test_ssh_new_syntax) ... ok
+test_strict_enriched (test_mv06b.MV06B.test_strict_enriched) ... ok
+test_strict_original (test_mv06b.MV06B.test_strict_original) ... ok
+test_syslog_count (test_mv06b.MV06B.test_syslog_count) ... ok
+test_version (test_mv06b.MV06B.test_version) ... ok
+test_vrrp_present (test_mv06b.MV06B.test_vrrp_present) ... ok
+test_wrong_hash (test_mv06b.MV06B.test_wrong_hash) ... ok
+test_wrong_mode (test_mv06b.MV06B.test_wrong_mode) ... ok
+test_wrong_scope (test_mv06b.MV06B.test_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.212s
+
+OK
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "PASS": 23,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 27
+    },
+    "mv06a_same": {
+      "PASS": 25,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 24,
+      "FAIL": 1
+    },
+    "enriched_cd": {
+      "PASS": 34,
+      "NA": 1,
+      "MANUAL": 13,
+      "UNKNOWN": 16
+    },
+    "mv06a_enriched": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "lab_cd": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "mv06a_same": {
+      "UNKNOWN": 39,
+      "FAIL": 11,
+      "MANUAL": 13,
+      "PASS": 1
+    },
+    "enriched_cd": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06a_enriched": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 97,
+      "PASS": 47,
+      "FAIL": 2
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 45,
+      "PASS": 68,
+      "NA": 31,
+      "FAIL": 2
+    },
+    "mv06b_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 19,
+      "PASS": 76,
+      "NA": 40,
+      "FAIL": 11
+    },
+    "enriched_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 37,
+      "PASS": 77,
+      "NA": 30,
+      "FAIL": 2
+    },
+    "mv06b_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 14,
+      "PASS": 90,
+      "NA": 39,
+      "FAIL": 3
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 122,
+      "PASS": 3,
+      "FAIL": 21
+    },
+    "lab_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    },
+    "mv06a_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 94,
+      "PASS": 11,
+      "FAIL": 22,
+      "NA": 19
+    },
+    "mv06b_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 70,
+      "NA": 30,
+      "PASS": 15,
+      "FAIL": 31
+    },
+    "enriched_cd": {
+      "MANUAL": 32,
+      "UNKNOWN": 87,
+      "PASS": 12,
+      "FAIL": 28,
+      "NA": 19
+    },
+    "mv06b_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    }
+  }
+}
+MV06B artifacts byte-identical: 17/17
+test_autoinstall_absent (test_mv06c.MV06C.test_autoinstall_absent) ... ok
+test_autoinstall_present (test_mv06c.MV06C.test_autoinstall_present) ... ok
+test_av_bad_inventory (test_mv06c.MV06C.test_av_bad_inventory) ... ok
+test_av_bad_ref (test_mv06c.MV06C.test_av_bad_ref) ... ok
+test_av_missing_protocol (test_mv06c.MV06C.test_av_missing_protocol) ... ok
+test_av_missing_ref (test_mv06c.MV06C.test_av_missing_ref) ... ok
+test_av_missing_scan (test_mv06c.MV06C.test_av_missing_scan) ... ok
+test_av_monitor (test_mv06c.MV06C.test_av_monitor) ... ok
+test_av_positive (test_mv06c.MV06C.test_av_positive) ... ok
+test_av_unbound_previous (test_mv06c.MV06C.test_av_unbound_previous) ... ok
+test_console_default (test_mv06c.MV06C.test_console_default) ... ok
+test_console_enriched (test_mv06c.MV06C.test_console_enriched) ... ok
+test_deactivate (test_mv06c.MV06C.test_deactivate) ... ok
+test_groups (test_mv06c.MV06C.test_groups) ... ok
+test_icmp_both (test_mv06c.MV06C.test_icmp_both) ... ok
+test_icmp_conflict (test_mv06c.MV06C.test_icmp_conflict) ... ok
+test_icmp_missing_bucket (test_mv06c.MV06C.test_icmp_missing_bucket) ... ok
+test_icmp_zero (test_mv06c.MV06C.test_icmp_zero) ... ok
+test_isdb_not_attested (test_mv06c.MV06C.test_isdb_not_attested) ... ok
+test_known_across_enrichment (test_mv06c.MV06C.test_known_across_enrichment) ... ok
+test_license_not_attested (test_mv06c.MV06C.test_license_not_attested) ... ok
+test_no_c (test_mv06c.MV06C.test_no_c) ... ok
+test_no_scope (test_mv06c.MV06C.test_no_scope) ... ok
+test_previous_verdicts (test_mv06c.MV06C.test_previous_verdicts) ... ok
+test_protect_re (test_mv06c.MV06C.test_protect_re) ... ok
+test_redacted_secrets (test_mv06c.MV06C.test_redacted_secrets) ... ok
+test_remote_absent (test_mv06c.MV06C.test_remote_absent) ... ok
+test_remote_class (test_mv06c.MV06C.test_remote_class) ... ok
+test_remote_invalid (test_mv06c.MV06C.test_remote_invalid) ... ok
+test_remote_undefined (test_mv06c.MV06C.test_remote_undefined) ... ok
+test_stitch_bad_action (test_mv06c.MV06C.test_stitch_bad_action) ... ok
+test_stitch_bad_event (test_mv06c.MV06C.test_stitch_bad_event) ... ok
+test_stitch_empty_edit (test_mv06c.MV06C.test_stitch_empty_edit) ... ok
+test_stitch_missing_ref (test_mv06c.MV06C.test_stitch_missing_ref) ... ok
+test_stitch_positive (test_mv06c.MV06C.test_stitch_positive) ... ok
+test_strict (test_mv06c.MV06C.test_strict) ... ok
+test_version (test_mv06c.MV06C.test_version) ... ok
+test_wrong_hash (test_mv06c.MV06C.test_wrong_hash) ... ok
+test_wrong_mode (test_mv06c.MV06C.test_wrong_mode) ... ok
+test_wrong_scope (test_mv06c.MV06C.test_wrong_scope) ... ok
+test_wrong_vendor (test_mv06c.MV06C.test_wrong_vendor) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 3.336s
+
+OK
+{
+  "fortigate-compliant": {
+    "strict": {
+      "PASS": 29,
+      "UNKNOWN": 22,
+      "MANUAL": 13
+    },
+    "baseline": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "mv06c_same": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "enriched_baseline": {
+      "PASS": 44,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 4
+    },
+    "mv06c_enriched": {
+      "PASS": 46,
+      "NA": 3,
+      "MANUAL": 13,
+      "UNKNOWN": 2
+    }
+  },
+  "fortigate-noncompliant": {
+    "strict": {
+      "PASS": 1,
+      "FAIL": 39,
+      "MANUAL": 13,
+      "UNKNOWN": 11
+    },
+    "baseline": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06c_same": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "enriched_baseline": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    },
+    "mv06c_enriched": {
+      "PASS": 2,
+      "FAIL": 40,
+      "MANUAL": 13,
+      "UNKNOWN": 9
+    }
+  },
+  "juniper-junos-compliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 88,
+      "PASS": 56,
+      "FAIL": 2
+    },
+    "baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 14,
+      "PASS": 90,
+      "NA": 39,
+      "FAIL": 3
+    },
+    "mv06c_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 10,
+      "PASS": 91,
+      "NA": 39,
+      "FAIL": 6
+    },
+    "enriched_baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 12,
+      "PASS": 92,
+      "NA": 39,
+      "FAIL": 3
+    },
+    "mv06c_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 8,
+      "PASS": 96,
+      "NA": 39,
+      "FAIL": 3
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "strict": {
+      "MANUAL": 32,
+      "UNKNOWN": 115,
+      "PASS": 4,
+      "FAIL": 27
+    },
+    "baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "mv06c_same": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "enriched_baseline": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    },
+    "mv06c_enriched": {
+      "MANUAL": 32,
+      "UNKNOWN": 64,
+      "NA": 30,
+      "PASS": 16,
+      "FAIL": 36
+    }
+  }
+}
+MV06C artifacts byte-identical: 27/27
+test_app_unknown (test_mv06d.MV06D.test_app_unknown) ... ok
+test_bool_number (test_mv06d.MV06D.test_bool_number) ... ok
+test_bool_str (test_mv06d.MV06D.test_bool_str) ... ok
+test_consistency_aaa_local (test_mv06d.MV06D.test_consistency_aaa_local) ... ok
+test_consistency_fortinet_actual (test_mv06d.MV06D.test_consistency_fortinet_actual) ... ok
+test_consistency_ipv6 (test_mv06d.MV06D.test_consistency_ipv6) ... ok
+test_duplicate_evidence_id (test_mv06d.MV06D.test_duplicate_evidence_id) ... ok
+test_duplicate_json_key (test_mv06d.MV06D.test_duplicate_json_key) ... ok
+test_duplicate_rule (test_mv06d.MV06D.test_duplicate_rule) ... ok
+test_empty (test_mv06d.MV06D.test_empty) ... ok
+test_extra_fact (test_mv06d.MV06D.test_extra_fact) ... ok
+test_false_check (test_mv06d.MV06D.test_false_check) ... ok
+test_fortinet_all_modes (test_mv06d.MV06D.test_fortinet_all_modes) ... ok
+test_incomplete_gate (test_mv06d.MV06D.test_incomplete_gate) ... ok
+test_init_and_seal (test_mv06d.MV06D.test_init_and_seal) ... ok
+test_invalid_date (test_mv06d.MV06D.test_invalid_date) ... ok
+test_invalid_external_hash (test_mv06d.MV06D.test_invalid_external_hash) ... ok
+test_missing_fact (test_mv06d.MV06D.test_missing_fact) ... ok
+test_missing_rule (test_mv06d.MV06D.test_missing_rule) ... ok
+test_na (test_mv06d.MV06D.test_na) ... ok
+test_na_conflict (test_mv06d.MV06D.test_na_conflict) ... ok
+test_negative (test_mv06d.MV06D.test_negative) ... ok
+test_null_check (test_mv06d.MV06D.test_null_check) ... ok
+test_partial (test_mv06d.MV06D.test_partial) ... ok
+test_path_traversal (test_mv06d.MV06D.test_path_traversal) ... ok
+test_positive_juniper (test_mv06d.MV06D.test_positive_juniper) ... ok
+test_preserve_known (test_mv06d.MV06D.test_preserve_known) ... ok
+test_qualification (test_mv06d.MV06D.test_qualification) ... ok
+test_review_before_collection (test_mv06d.MV06D.test_review_before_collection) ... ok
+test_review_encryption_contradiction (test_mv06d.MV06D.test_review_encryption_contradiction) ... ok
+test_review_future (test_mv06d.MV06D.test_review_future) ... ok
+test_review_mode_label_and_actual (test_mv06d.MV06D.test_review_mode_label_and_actual) ... ok
+test_review_mode_no_lab_profiles (test_mv06d.MV06D.test_review_mode_no_lab_profiles) ... ok
+test_review_requires_external_hash (test_mv06d.MV06D.test_review_requires_external_hash) ... ok
+test_review_stale (test_mv06d.MV06D.test_review_stale) ... ok
+test_review_synthetic_identity_rejected (test_mv06d.MV06D.test_review_synthetic_identity_rejected) ... ok
+test_seal_invalid_restores (test_mv06d.MV06D.test_seal_invalid_restores) ... ok
+test_static_unchanged (test_mv06d.MV06D.test_static_unchanged) ... ok
+test_tampered_observation (test_mv06d.MV06D.test_tampered_observation) ... ok
+test_unknown_rule (test_mv06d.MV06D.test_unknown_rule) ... ok
+test_wrong_config_hash (test_mv06d.MV06D.test_wrong_config_hash) ... ok
+test_wrong_device (test_mv06d.MV06D.test_wrong_device) ... ok
+test_wrong_mode (test_mv06d.MV06D.test_wrong_mode) ... ok
+test_wrong_vendor (test_mv06d.MV06D.test_wrong_vendor) ... ok
+test_wrong_vendor_rule (test_mv06d.MV06D.test_wrong_vendor_rule) ... ok
+test_wrong_version (test_mv06d.MV06D.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 3.018s
+
+OK
+
+MV06D artifacts byte-identical: 16/16 (replay séparé)

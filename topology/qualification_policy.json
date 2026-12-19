@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "scope": "CISCO_TRIANGLE_ONLY",
+  "management_subnet": "192.0.2.0/24",
+  "urpf_policy": "Synthetic triangle, exclusively internal links; no required uRPF interface. Review before generalization.",
+  "devices": {
+    "R1": {
+      "config_sha256": "fbe800b5ddbfc248e69f9fd41c352f8d4b2a56c6c69c97c05412c729ce07a0ab",
+      "profile_sha256": "1331e3d531a767d0ad45e46093be4efbfed506fa30f4765f3814c8d20ff20461",
+      "show_cdp_sha256": "c4d6a966ed0add75241a5f4030c75a68e245975a524a83fe8cb4b44df7f0e5f1",
+      "aux_inventory_complete": true,
+      "aux_hardware_present": false
+    },
+    "R2": {
+      "config_sha256": "dc3e28b829010198bbae204bc92cf1b46ad362fdc101cabf8c517cf0f6a28436",
+      "profile_sha256": "8c2eae02500bca9c1e1b42e4ed8fdcfa3ec1da85807171a9d69c20515eab3b93",
+      "show_cdp_sha256": "c4d6a966ed0add75241a5f4030c75a68e245975a524a83fe8cb4b44df7f0e5f1",
+      "aux_inventory_complete": true,
+      "aux_hardware_present": false
+    },
+    "R3": {
+      "config_sha256": "d1f17efdfb637be1bf8080952916097c76c68fa4d9fd288b42fb8ff29b8cf9bf",
+      "profile_sha256": "bfc47079e399ee851d5c8875e663d654e8b9df0ece23ac41183ef68ffb2dfced",
+      "show_cdp_sha256": "c4d6a966ed0add75241a5f4030c75a68e245975a524a83fe8cb4b44df7f0e5f1",
+      "aux_inventory_complete": true,
+      "aux_hardware_present": false
+    }
+  }
+}

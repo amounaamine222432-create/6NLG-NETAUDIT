@@ -1,0 +1,5 @@
+sample,vendor,PASS,FAIL,NA,UNKNOWN,MANUAL,total,status
+fortigate-compliant,fortinet,46,0,3,2,13,64,PASS_SOFTWARE_FIXTURE
+fortigate-noncompliant,fortinet,2,40,0,9,13,64,PASS_SOFTWARE_FIXTURE
+juniper-junos-compliant,juniper,96,3,39,8,32,178,PASS_SOFTWARE_FIXTURE
+juniper-junos-noncompliant,juniper,16,36,30,64,32,178,PASS_SOFTWARE_FIXTURE

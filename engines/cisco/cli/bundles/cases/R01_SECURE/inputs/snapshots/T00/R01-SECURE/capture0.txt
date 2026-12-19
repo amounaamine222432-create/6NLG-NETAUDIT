@@ -1,0 +1,69 @@
+version 15.4
+hostname R01-SECURE
+!
+aaa new-model
+aaa authentication login default local
+aaa authorization exec default local
+aaa accounting exec default start-stop group tacacs+
+!
+service password-encryption
+service timestamps debug datetime msec
+service timestamps log datetime msec
+!
+security passwords min-length 12
+!
+ip domain-name netaudit.example
+ip ssh version 2
+ip ssh time-out 60
+ip ssh authentication-retries 2
+!
+no ip http server
+no ip http secure-server
+no ip source-route
+no service tcp-small-servers
+no service udp-small-servers
+no service finger
+no ip bootp server
+no service pad
+!
+logging buffered 16384 informational
+logging host 192.0.2.100
+logging trap informational
+!
+ntp server 192.0.2.101
+!
+banner motd ^CUnauthorized access prohibited^C
+!
+ip access-list standard MGMT-ACL
+ permit 192.0.2.0 0.0.0.255
+ deny any log
+!
+interface GigabitEthernet0/0
+ description MANAGEMENT
+ ip address 192.0.2.1 255.255.255.0
+ no ip redirects
+ no ip proxy-arp
+ no ip unreachables
+ no shutdown
+!
+interface GigabitEthernet0/1
+ description WAN
+ ip address 198.51.100.1 255.255.255.252
+ no ip redirects
+ no ip proxy-arp
+ no shutdown
+!
+interface Loopback0
+ ip address 10.255.0.1 255.255.255.255
+!
+line console 0
+ exec-timeout 5 0
+ login authentication default
+!
+line vty 0 4
+ access-class MGMT-ACL in
+ exec-timeout 5 0
+ login authentication default
+ transport input ssh
+!
+end

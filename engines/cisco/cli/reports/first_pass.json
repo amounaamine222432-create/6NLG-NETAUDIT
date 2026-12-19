@@ -1,0 +1,148 @@
+{
+  "status": "CLI_FINDINGS",
+  "local_only": true,
+  "results": [
+    {
+      "case": "R01_SECURE",
+      "status": "FAIL",
+      "checks": [
+        {
+          "rule": "NDTS-8.1",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "NDTS-2.5",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "NDTS-8.7",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "counts": {
+        "UNKNOWN": 197,
+        "MANUAL": 3
+      },
+      "capture_count": 7
+    },
+    {
+      "case": "R02_INSECURE",
+      "status": "FAIL",
+      "checks": [
+        {
+          "rule": "NDTS-8.1",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "NDTS-2.5",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        }
+      ],
+      "counts": {
+        "UNKNOWN": 196,
+        "MANUAL": 3,
+        "FAIL": 1
+      },
+      "capture_count": 5
+    },
+    {
+      "case": "R03_MIXED",
+      "status": "FAIL",
+      "checks": [
+        {
+          "rule": "NDTS-8.1",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        },
+        {
+          "rule": "NDTS-2.5",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "NDTS-2.7",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        }
+      ],
+      "counts": {
+        "UNKNOWN": 197,
+        "MANUAL": 3
+      },
+      "capture_count": 5
+    },
+    {
+      "case": "R01_DRIFT",
+      "status": "FAIL",
+      "checks": [
+        {
+          "rule": "NDTS-8.1",
+          "expected": "FAIL",
+          "actual": "FAIL",
+          "match": true
+        },
+        {
+          "rule": "NDTS-2.5",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "NDTS-8.7",
+          "expected": "PASS",
+          "actual": "PASS",
+          "match": true
+        }
+      ],
+      "counts": {
+        "UNKNOWN": 196,
+        "MANUAL": 3,
+        "FAIL": 1
+      },
+      "capture_count": 7
+    },
+    {
+      "case": "R03_MISSING_SHOW",
+      "status": "FAIL",
+      "checks": [
+        {
+          "rule": "NDTS-8.1",
+          "expected": "UNKNOWN",
+          "actual": "UNKNOWN",
+          "match": true
+        },
+        {
+          "rule": "NDTS-2.5",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        },
+        {
+          "rule": "NDTS-2.7",
+          "expected": "PASS",
+          "actual": "UNKNOWN",
+          "match": false
+        }
+      ],
+      "counts": {
+        "UNKNOWN": 197,
+        "MANUAL": 3
+      },
+      "capture_count": 4
+    }
+  ],
+  "oracle_sha256": "2890802790762efa3bc55ed35e61d3ef1e2737666f17eb413c646577ccc3a9ec"
+}

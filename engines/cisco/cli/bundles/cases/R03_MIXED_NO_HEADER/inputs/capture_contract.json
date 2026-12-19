@@ -1,0 +1,72 @@
+{
+  "schema_version": "netcapture/1",
+  "origin": "SYNTHETIC_FIXTURE",
+  "inventory_profile": "single_chassis_record_per_device",
+  "complete_device_rosters": {
+    "T00": [
+      "R03-MIXED"
+    ]
+  },
+  "captures": [
+    {
+      "path": "snapshots/T00/R03-MIXED/capture0.txt",
+      "device": "R03-MIXED",
+      "snapshot": "T00",
+      "command": "show running-config",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "93892547787b266ca9821c185a9c568d2c53665a3e452cfbabd547ab454820d7",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R03-MIXED/capture1.txt",
+      "device": "R03-MIXED",
+      "snapshot": "T00",
+      "command": "show inventory",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "3cab5bcaacf77da54676099e851b3481209f726259be1747bcef3028fc0dcf25",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R03-MIXED/capture2.txt",
+      "device": "R03-MIXED",
+      "snapshot": "T00",
+      "command": "show ip interface brief",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "0bc31c5ed58d48e1faf4ae0b2478ed455b32e2fb82f78c06cd405cce48ec0f13",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R03-MIXED/capture3.txt",
+      "device": "R03-MIXED",
+      "snapshot": "T00",
+      "command": "show logging",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "11e3447c80c225d103424e9e6a1255ed2d8424776487f40f8738a8065449c6c8",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R03-MIXED/capture4.txt",
+      "device": "R03-MIXED",
+      "snapshot": "T00",
+      "command": "show ip ssh",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "8b5796a6a31c233227a929d675b0980067597dd372e428e0149ed8df92c75808",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    }
+  ]
+}

@@ -1,0 +1,1459 @@
+{
+  "cases": 131,
+  "covered": 54,
+  "matches": 117,
+  "mismatches": [
+    {
+      "case": 115,
+      "vendor": "nginx",
+      "rule": "2.4.1",
+      "config": "http { server { } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 117,
+      "vendor": "nginx",
+      "rule": "5.1.2",
+      "config": "http { server { location / { proxy_pass http://backend; limit_except GET PUT { deny all; } } } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 118,
+      "vendor": "nginx",
+      "rule": "5.2.4",
+      "config": "http { limit_conn_zone $binary_remote_addr zone=lab:10m; server { location / { proxy_pass http://backend; limit_conn_dry_run on; limit_conn lab 10; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 119,
+      "vendor": "nginx",
+      "rule": "5.2.5",
+      "config": "http { limit_req_zone $binary_remote_addr zone=lab:10m rate=5r/s; server { location / { proxy_pass http://backend; limit_req_dry_run on; limit_req zone=lab; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 120,
+      "vendor": "nginx",
+      "rule": "3.4",
+      "config": "http { server { location / { proxy_pass http://backend; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Real-IP fake; proxy_set_header X-Forwarded-For $remote_addr; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 121,
+      "vendor": "squid",
+      "rule": "SQ-04",
+      "config": "acl users proxy_auth REQUIRED\nhttp_access allow users\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_ACL_TYPES:users",
+      "match": false
+    },
+    {
+      "case": 122,
+      "vendor": "squid",
+      "rule": "SQ-05",
+      "config": "acl users proxy_auth REQUIRED\nhttp_access allow users\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_ACL_TYPES:users",
+      "match": false
+    },
+    {
+      "case": 123,
+      "vendor": "nginx",
+      "rule": "4.1.2",
+      "config": "http { server { listen 443 ssl; ssl_reject_handshake on; } }",
+      "expected": "N/A",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": false
+    },
+    {
+      "case": 124,
+      "vendor": "nginx",
+      "rule": "4.1.4",
+      "config": "http { server { location / { proxy_pass $backend; } } }",
+      "expected": "UNKNOWN",
+      "actual": "N/A",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "match": false
+    },
+    {
+      "case": 125,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 127.0.0.1:8080; return 444; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_LISTENER_BINDINGS",
+      "match": false
+    },
+    {
+      "case": 126,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 127.0.0.1:8080; location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_LISTENER_BINDINGS",
+      "match": false
+    },
+    {
+      "case": 127,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 443 ssl; ssl_reject_handshake on; return 444; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 128,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 443 ssl; return 444; } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 131,
+      "vendor": "nginx",
+      "rule": "5.2.3",
+      "config": "http { server { large_client_header_buffers 4 8192; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": false
+    }
+  ],
+  "results": [
+    {
+      "case": 1,
+      "vendor": "squid",
+      "rule": "SQ-01",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NO_EXPLICIT_ALLOW_ALL",
+      "match": true
+    },
+    {
+      "case": 2,
+      "vendor": "squid",
+      "rule": "SQ-01",
+      "config": "http_access allow all\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_ALLOW_ALL_PRESENT",
+      "match": true
+    },
+    {
+      "case": 3,
+      "vendor": "squid",
+      "rule": "SQ-02",
+      "config": "http_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "FINAL_DENY_ALL_REQUIRED",
+      "match": true
+    },
+    {
+      "case": 4,
+      "vendor": "squid",
+      "rule": "SQ-02",
+      "config": "http_access allow staff\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "FINAL_DENY_ALL_REQUIRED",
+      "match": true
+    },
+    {
+      "case": 5,
+      "vendor": "squid",
+      "rule": "SQ-03",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "POSITIVE_ACL_GUARD_ON_EACH_EXPLICIT_ALLOW",
+      "match": true
+    },
+    {
+      "case": 6,
+      "vendor": "squid",
+      "rule": "SQ-03",
+      "config": "http_access allow all\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "POSITIVE_ACL_GUARD_ON_EACH_EXPLICIT_ALLOW",
+      "match": true
+    },
+    {
+      "case": 7,
+      "vendor": "squid",
+      "rule": "SQ-04",
+      "config": "acl staff src 192.0.2.0/24\nacl blocked src 192.0.2.128/25\nhttp_access deny blocked\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "FINITE_STATIC_PREDICATE_PARTITION",
+      "match": true
+    },
+    {
+      "case": 8,
+      "vendor": "squid",
+      "rule": "SQ-04",
+      "config": "acl staff src 192.0.2.0/24\nacl blocked src 192.0.2.128/25\nhttp_access allow staff\nhttp_access deny blocked\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "FINITE_STATIC_PREDICATE_PARTITION",
+      "match": true
+    },
+    {
+      "case": 9,
+      "vendor": "squid",
+      "rule": "SQ-05",
+      "config": "acl staff src 192.0.2.0/24\nacl blocked src 192.0.2.128/25\nhttp_access deny blocked\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "FINITE_STATIC_PREDICATE_PARTITION",
+      "match": true
+    },
+    {
+      "case": 10,
+      "vendor": "squid",
+      "rule": "SQ-05",
+      "config": "acl staff src 192.0.2.0/24\nacl blocked src 192.0.2.128/25\nhttp_access allow staff\nhttp_access deny blocked\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "FINITE_STATIC_PREDICATE_PARTITION",
+      "match": true
+    },
+    {
+      "case": 11,
+      "vendor": "squid",
+      "rule": "SQ-06",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access deny !safe\nhttp_access deny tunnel !ssl\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 12,
+      "vendor": "squid",
+      "rule": "SQ-06",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 13,
+      "vendor": "squid",
+      "rule": "SQ-07",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access deny !safe\nhttp_access deny tunnel !ssl\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 14,
+      "vendor": "squid",
+      "rule": "SQ-07",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 15,
+      "vendor": "squid",
+      "rule": "SQ-08",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access deny !safe\nhttp_access deny tunnel !ssl\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 16,
+      "vendor": "squid",
+      "rule": "SQ-08",
+      "config": "acl staff src 192.0.2.0/24\nacl safe port 80 443\nacl ssl port 443\nacl tunnel method CONNECT\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EARLY_EXPLICIT_PORT_GUARD_POLICY",
+      "match": true
+    },
+    {
+      "case": 17,
+      "vendor": "squid",
+      "rule": "SQ-09",
+      "config": "acl users proxy_auth REQUIRED\nhttp_access allow users\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "POSITIVE_ACL_GUARD_ON_EACH_EXPLICIT_ALLOW",
+      "match": true
+    },
+    {
+      "case": 18,
+      "vendor": "squid",
+      "rule": "SQ-09",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "POSITIVE_ACL_GUARD_ON_EACH_EXPLICIT_ALLOW",
+      "match": true
+    },
+    {
+      "case": 19,
+      "vendor": "squid",
+      "rule": "SQ-10",
+      "config": "access_log stdio:/tmp/access.log",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXPLICIT_LOG_DESTINATION_CHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 20,
+      "vendor": "squid",
+      "rule": "SQ-10",
+      "config": "access_log none",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_LOG_DESTINATION_CHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 21,
+      "vendor": "squid",
+      "rule": "SQ-12",
+      "config": "http_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXACT_DUPLICATE_CHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 22,
+      "vendor": "squid",
+      "rule": "SQ-12",
+      "config": "http_access deny all\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXACT_DUPLICATE_CHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 23,
+      "vendor": "squid",
+      "rule": "SQ-13",
+      "config": "http_port 127.0.0.1:3128",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "LAB_LOOPBACK_BIND_POLICY",
+      "match": true
+    },
+    {
+      "case": 24,
+      "vendor": "squid",
+      "rule": "SQ-13",
+      "config": "http_port 3128",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "LAB_LOOPBACK_BIND_POLICY",
+      "match": true
+    },
+    {
+      "case": 25,
+      "vendor": "squid",
+      "rule": "SQ-14",
+      "config": "http_access deny manager\nacl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXPLICIT_EARLY_MANAGER_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 26,
+      "vendor": "squid",
+      "rule": "SQ-14",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_EARLY_MANAGER_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 27,
+      "vendor": "squid",
+      "rule": "SQ-15",
+      "config": "acl blocked dstdomain .blocked.example\nhttp_access deny blocked\nacl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXACT_EXPLICIT_DESTINATION_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 28,
+      "vendor": "squid",
+      "rule": "SQ-15",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXACT_EXPLICIT_DESTINATION_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 29,
+      "vendor": "squid",
+      "rule": "SQ-16",
+      "config": "acl local dst 127.0.0.0/8 169.254.0.0/16 ::1/128\nhttp_access deny local\nacl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXACT_EXPLICIT_DESTINATION_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 30,
+      "vendor": "squid",
+      "rule": "SQ-16",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXACT_EXPLICIT_DESTINATION_DENY_POLICY",
+      "match": true
+    },
+    {
+      "case": 31,
+      "vendor": "squid",
+      "rule": "SQ-17",
+      "config": "tls_outgoing_options min-version=1.2",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXPLICIT_TLS_BYPASS_INDICATORS_ONLY",
+      "match": true
+    },
+    {
+      "case": 32,
+      "vendor": "squid",
+      "rule": "SQ-17",
+      "config": "tls_outgoing_options flags=DONT_VERIFY_PEER",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_TLS_BYPASS_INDICATORS_ONLY",
+      "match": true
+    },
+    {
+      "case": 33,
+      "vendor": "squid",
+      "rule": "SQ-18",
+      "config": "tls_outgoing_options min-version=1.2",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXPLICIT_MIN_TLS_VERSION_POLICY",
+      "match": true
+    },
+    {
+      "case": 34,
+      "vendor": "squid",
+      "rule": "SQ-18",
+      "config": "tls_outgoing_options min-version=1.0",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_MIN_TLS_VERSION_POLICY",
+      "match": true
+    },
+    {
+      "case": 35,
+      "vendor": "squid",
+      "rule": "SQ-19",
+      "config": "connect_timeout 60 seconds",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "EXPLICIT_CONNECT_TIMEOUT_POLICY",
+      "match": true
+    },
+    {
+      "case": 36,
+      "vendor": "squid",
+      "rule": "SQ-19",
+      "config": "connect_timeout 61 seconds",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "EXPLICIT_CONNECT_TIMEOUT_POLICY",
+      "match": true
+    },
+    {
+      "case": 37,
+      "vendor": "squid",
+      "rule": "SQ-20",
+      "config": "forwarded_for delete",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "LAB_REMOVE_X_FORWARDED_FOR_POLICY",
+      "match": true
+    },
+    {
+      "case": 38,
+      "vendor": "squid",
+      "rule": "SQ-20",
+      "config": "forwarded_for on",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "LAB_REMOVE_X_FORWARDED_FOR_POLICY",
+      "match": true
+    },
+    {
+      "case": 39,
+      "vendor": "squid",
+      "rule": "SQ-11",
+      "config": "acl staff src 192.0.2.0/24\nhttp_access allow staff\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "HTTP_ACCESS_REFERENCES_RESOLVED",
+      "match": true
+    },
+    {
+      "case": 40,
+      "vendor": "squid",
+      "rule": "SQ-11",
+      "config": "http_access allow nonexistent\nhttp_access deny all\n",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "UNRESOLVED_NAMES_REQUIRE_VERSION_CHECK",
+      "match": true
+    },
+    {
+      "case": 41,
+      "vendor": "nginx",
+      "rule": "2.1.1",
+      "config": "http { server { listen 80; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "LAB_DYNAMIC_MODULE_ALLOWLIST_ONLY",
+      "match": true
+    },
+    {
+      "case": 42,
+      "vendor": "nginx",
+      "rule": "2.1.1",
+      "config": "load_module modules/extra.so; http { server { listen 80; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "LAB_DYNAMIC_MODULE_ALLOWLIST_ONLY",
+      "match": true
+    },
+    {
+      "case": 43,
+      "vendor": "nginx",
+      "rule": "2.4.1",
+      "config": "http { server { listen 80; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 44,
+      "vendor": "nginx",
+      "rule": "2.4.1",
+      "config": "http { server { listen 9999; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 45,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 80; return 444; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 46,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 80; location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 47,
+      "vendor": "nginx",
+      "rule": "2.4.3",
+      "config": "http { server { keepalive_timeout 10s; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 48,
+      "vendor": "nginx",
+      "rule": "2.4.3",
+      "config": "http { server { keepalive_timeout 11s; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 49,
+      "vendor": "nginx",
+      "rule": "2.4.4",
+      "config": "http { server { send_timeout 10s; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 50,
+      "vendor": "nginx",
+      "rule": "2.4.4",
+      "config": "http { server { send_timeout 0; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 51,
+      "vendor": "nginx",
+      "rule": "2.5.1",
+      "config": "http { server { server_tokens off; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 52,
+      "vendor": "nginx",
+      "rule": "2.5.1",
+      "config": "http { server { server_tokens on; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 53,
+      "vendor": "nginx",
+      "rule": "2.5.3",
+      "config": "http { server { location ~ /\\. { return 404; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 54,
+      "vendor": "nginx",
+      "rule": "2.5.3",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 55,
+      "vendor": "nginx",
+      "rule": "2.5.4",
+      "config": "http { server { location / { proxy_pass http://backend; proxy_hide_header X-Powered-By; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 56,
+      "vendor": "nginx",
+      "rule": "2.5.4",
+      "config": "http { server { location / { proxy_pass http://backend; proxy_pass_header Server; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 57,
+      "vendor": "nginx",
+      "rule": "3.1",
+      "config": "http { log_format detail \"$remote_addr $remote_user $time_iso8601 $request $status $http_user_agent\"; access_log logs/a detail; server {} }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 58,
+      "vendor": "nginx",
+      "rule": "3.1",
+      "config": "http { server { access_log off; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 59,
+      "vendor": "nginx",
+      "rule": "3.2",
+      "config": "http { server { access_log logs/a; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 60,
+      "vendor": "nginx",
+      "rule": "3.2",
+      "config": "http { server { access_log off; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 61,
+      "vendor": "nginx",
+      "rule": "3.3",
+      "config": "http { server { error_log logs/e info; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 62,
+      "vendor": "nginx",
+      "rule": "3.3",
+      "config": "http { server { error_log /dev/null info; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 63,
+      "vendor": "nginx",
+      "rule": "3.4",
+      "config": "http { server { location / { proxy_pass http://backend; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Forwarded-For $remote_addr; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 64,
+      "vendor": "nginx",
+      "rule": "3.4",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 65,
+      "vendor": "nginx",
+      "rule": "4.1.1",
+      "config": "http { server { listen 80; return 301 https://$host$request_uri; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 66,
+      "vendor": "nginx",
+      "rule": "4.1.1",
+      "config": "http { server { listen 80; location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 67,
+      "vendor": "nginx",
+      "rule": "4.1.2",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem;  } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 68,
+      "vendor": "nginx",
+      "rule": "4.1.2",
+      "config": "http { server { listen 443 ssl; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 69,
+      "vendor": "nginx",
+      "rule": "4.1.4",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_protocols TLSv1.3; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 70,
+      "vendor": "nginx",
+      "rule": "4.1.4",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_protocols TLSv1.2; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 71,
+      "vendor": "nginx",
+      "rule": "4.1.7",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_stapling on; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 72,
+      "vendor": "nginx",
+      "rule": "4.1.7",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_stapling off; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 73,
+      "vendor": "nginx",
+      "rule": "4.1.8",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; add_header Strict-Transport-Security \"max-age=31536000\" always; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 74,
+      "vendor": "nginx",
+      "rule": "4.1.8",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem;  } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 75,
+      "vendor": "nginx",
+      "rule": "4.1.9",
+      "config": "http { server { location / { proxy_pass https://backend; proxy_ssl_certificate cert; proxy_ssl_certificate_key key; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 76,
+      "vendor": "nginx",
+      "rule": "4.1.9",
+      "config": "http { server { location / { proxy_pass https://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 77,
+      "vendor": "nginx",
+      "rule": "4.1.10",
+      "config": "http { server { location / { proxy_pass https://backend; proxy_ssl_verify on; proxy_ssl_trusted_certificate ca; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 78,
+      "vendor": "nginx",
+      "rule": "4.1.10",
+      "config": "http { server { location / { proxy_pass https://backend; proxy_ssl_verify off; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 79,
+      "vendor": "nginx",
+      "rule": "4.1.11",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_session_tickets on; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 80,
+      "vendor": "nginx",
+      "rule": "4.1.11",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem; ssl_session_tickets off; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 81,
+      "vendor": "nginx",
+      "rule": "5.1.1",
+      "config": "http { server { location / { proxy_pass http://backend; allow 192.0.2.0/24; deny all; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 82,
+      "vendor": "nginx",
+      "rule": "5.1.1",
+      "config": "http { server { location / { proxy_pass http://backend; allow all; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 83,
+      "vendor": "nginx",
+      "rule": "5.1.2",
+      "config": "http { server { location / { proxy_pass http://backend; limit_except GET POST { deny all; } } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 84,
+      "vendor": "nginx",
+      "rule": "5.1.2",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 85,
+      "vendor": "nginx",
+      "rule": "5.2.1",
+      "config": "http { server { client_header_timeout 10s; client_body_timeout 10s; send_timeout 10s; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 86,
+      "vendor": "nginx",
+      "rule": "5.2.1",
+      "config": "http { server { client_header_timeout 60s; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 87,
+      "vendor": "nginx",
+      "rule": "5.2.2",
+      "config": "http { server { client_max_body_size 10m; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 88,
+      "vendor": "nginx",
+      "rule": "5.2.2",
+      "config": "http { server { client_max_body_size 11m; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 89,
+      "vendor": "nginx",
+      "rule": "5.2.3",
+      "config": "http { server { large_client_header_buffers 4 8k; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 90,
+      "vendor": "nginx",
+      "rule": "5.2.3",
+      "config": "http { server { large_client_header_buffers 4 64k; } }",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 91,
+      "vendor": "nginx",
+      "rule": "5.2.4",
+      "config": "http { limit_conn_zone $binary_remote_addr zone=lab:10m; server { location / { proxy_pass http://backend; limit_conn lab 10; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 92,
+      "vendor": "nginx",
+      "rule": "5.2.4",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 93,
+      "vendor": "nginx",
+      "rule": "5.2.5",
+      "config": "http { limit_req_zone $binary_remote_addr zone=lab:10m rate=5r/s; server { location / { proxy_pass http://backend; limit_req zone=lab; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 94,
+      "vendor": "nginx",
+      "rule": "5.2.5",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 95,
+      "vendor": "nginx",
+      "rule": "EXT-01",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem;  } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 96,
+      "vendor": "nginx",
+      "rule": "EXT-01",
+      "config": "http { server { listen 80; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 97,
+      "vendor": "nginx",
+      "rule": "EXT-02",
+      "config": "http { server { autoindex off; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 98,
+      "vendor": "nginx",
+      "rule": "EXT-02",
+      "config": "http { server { autoindex on; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 99,
+      "vendor": "nginx",
+      "rule": "EXT-03",
+      "config": "http { server { location /admin/ { auth_basic admin; auth_basic_user_file users; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 100,
+      "vendor": "nginx",
+      "rule": "EXT-03",
+      "config": "http { server { location /admin/ {} } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 101,
+      "vendor": "nginx",
+      "rule": "EXT-04",
+      "config": "http { server { location /private/ { return 403; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 102,
+      "vendor": "nginx",
+      "rule": "EXT-04",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 103,
+      "vendor": "nginx",
+      "rule": "EXT-05",
+      "config": "http { server { add_header X-Content-Type-Options nosniff always; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 104,
+      "vendor": "nginx",
+      "rule": "EXT-05",
+      "config": "http { server { add_header X-Content-Type-Options wrong; } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 105,
+      "vendor": "nginx",
+      "rule": "EXT-06",
+      "config": "http { server { server_tokens off; location / { server_tokens off; } } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 106,
+      "vendor": "nginx",
+      "rule": "EXT-06",
+      "config": "http { server { server_tokens off; location / { server_tokens on; } } }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 107,
+      "vendor": "nginx",
+      "rule": "4.1.5",
+      "config": "http { server { listen 443 ssl; ssl_certificate cert.pem; ssl_certificate_key key.pem;  } }",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "CIPHER_EXPANSION_AND_TLS_LIBRARY_REQUIRED",
+      "match": true
+    },
+    {
+      "case": 108,
+      "vendor": "nginx",
+      "rule": "4.1.5",
+      "config": "http { server { listen 80; } }",
+      "expected": "N/A",
+      "actual": "N/A",
+      "reason": "NO_OBSERVED_TLS_SCOPE",
+      "match": true
+    },
+    {
+      "case": 109,
+      "vendor": "squid",
+      "rule": "SQ-01",
+      "config": "http_access deny all\n",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "LOCAL_OBSERVATION_ONLY",
+      "match": true
+    },
+    {
+      "case": 110,
+      "vendor": "nginx",
+      "rule": "2.5.1",
+      "config": "http { server { server_tokens off; } }",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 111,
+      "vendor": "nginx",
+      "rule": "2.5.1",
+      "config": "http { server {} }",
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 112,
+      "vendor": "nginx",
+      "rule": "2.5.1",
+      "config": "http { server_tokens off; server {} }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": true
+    },
+    {
+      "case": 113,
+      "vendor": "nginx",
+      "rule": "4.1.10",
+      "config": "http { server { location / { proxy_pass http://backend; } } }",
+      "expected": "N/A",
+      "actual": "N/A",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "match": true
+    },
+    {
+      "case": 114,
+      "vendor": "squid",
+      "rule": "SQ-11",
+      "config": "http_access deny all",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "HTTP_ACCESS_REFERENCES_RESOLVED",
+      "match": true
+    },
+    {
+      "case": 115,
+      "vendor": "nginx",
+      "rule": "2.4.1",
+      "config": "http { server { } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 116,
+      "vendor": "nginx",
+      "rule": "2.4.1",
+      "config": "http { server { listen 127.0.0.1:80; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 117,
+      "vendor": "nginx",
+      "rule": "5.1.2",
+      "config": "http { server { location / { proxy_pass http://backend; limit_except GET PUT { deny all; } } } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 118,
+      "vendor": "nginx",
+      "rule": "5.2.4",
+      "config": "http { limit_conn_zone $binary_remote_addr zone=lab:10m; server { location / { proxy_pass http://backend; limit_conn_dry_run on; limit_conn lab 10; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 119,
+      "vendor": "nginx",
+      "rule": "5.2.5",
+      "config": "http { limit_req_zone $binary_remote_addr zone=lab:10m rate=5r/s; server { location / { proxy_pass http://backend; limit_req_dry_run on; limit_req zone=lab; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 120,
+      "vendor": "nginx",
+      "rule": "3.4",
+      "config": "http { server { location / { proxy_pass http://backend; proxy_set_header X-Real-IP $remote_addr; proxy_set_header X-Real-IP fake; proxy_set_header X-Forwarded-For $remote_addr; } } }",
+      "expected": "FAIL",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 121,
+      "vendor": "squid",
+      "rule": "SQ-04",
+      "config": "acl users proxy_auth REQUIRED\nhttp_access allow users\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_ACL_TYPES:users",
+      "match": false
+    },
+    {
+      "case": 122,
+      "vendor": "squid",
+      "rule": "SQ-05",
+      "config": "acl users proxy_auth REQUIRED\nhttp_access allow users\nhttp_access deny all\n",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_ACL_TYPES:users",
+      "match": false
+    },
+    {
+      "case": 123,
+      "vendor": "nginx",
+      "rule": "4.1.2",
+      "config": "http { server { listen 443 ssl; ssl_reject_handshake on; } }",
+      "expected": "N/A",
+      "actual": "FAIL",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": false
+    },
+    {
+      "case": 124,
+      "vendor": "nginx",
+      "rule": "4.1.4",
+      "config": "http { server { location / { proxy_pass $backend; } } }",
+      "expected": "UNKNOWN",
+      "actual": "N/A",
+      "reason": "NO_OBSERVED_APPLICABLE_SCOPE",
+      "match": false
+    },
+    {
+      "case": 125,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 127.0.0.1:8080; return 444; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_LISTENER_BINDINGS",
+      "match": false
+    },
+    {
+      "case": 126,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 127.0.0.1:8080; location / { proxy_pass http://backend; } } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "UNSUPPORTED_LISTENER_BINDINGS",
+      "match": false
+    },
+    {
+      "case": 127,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 443 ssl; ssl_reject_handshake on; return 444; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 128,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 443 ssl; return 444; } }",
+      "expected": "FAIL",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": false
+    },
+    {
+      "case": 129,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 80; return 444; } server { listen 127.0.0.1:80; return 444; } }",
+      "expected": "UNKNOWN",
+      "actual": "UNKNOWN",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 130,
+      "vendor": "nginx",
+      "rule": "2.4.2",
+      "config": "http { server { listen 80; return 301 https://$host$request_uri; } server { listen 80 default_server; return 444; } }",
+      "expected": "PASS",
+      "actual": "PASS",
+      "reason": "NARROW_STATIC_SUBCHECK",
+      "match": true
+    },
+    {
+      "case": 131,
+      "vendor": "nginx",
+      "rule": "5.2.3",
+      "config": "http { server { large_client_header_buffers 4 8192; } }",
+      "expected": "PASS",
+      "actual": "UNKNOWN",
+      "reason": "STATIC_SUBCHECK_ONLY",
+      "match": false
+    }
+  ]
+}

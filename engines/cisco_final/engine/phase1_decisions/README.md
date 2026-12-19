@@ -1,0 +1,3 @@
+# Phase 1.4–1.7 — matrice de décisions proposée
+Registre additif, aucune activation. Le PDF est lié par SHA-256 au registre précédent. Les conditions FAIL héritées doivent être rapprochées des conditions PASS révisées avant implémentation. Les 12 lignes associées à des sources Cisco consultées ne sont pas 12 profils approuvés; les autres références CIS n'ont pas été ouvertes individuellement. La preuve de couverture et la politique de périmètre sont distinctes. Les seuils SSH et logging et cardinalité loopback exigent arbitrage. Ne pas utiliser cette matrice comme oracle indépendant ni comme moteur exécutable.
+Lancer python3 phase1_decisions/validate.py.

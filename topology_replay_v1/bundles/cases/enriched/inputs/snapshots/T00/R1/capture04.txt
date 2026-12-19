@@ -1,0 +1,6 @@
+GigabitEthernet0/0 is up, line protocol is up
+ Internet Address 10.0.12.1/30, Area 0
+ Process ID 1, Router ID 10.255.0.1, Network Type POINT_TO_POINT, Cost: 1
+GigabitEthernet0/1 is up, line protocol is up
+ Internet Address 10.0.13.1/30, Area 0
+ Process ID 1, Router ID 10.255.0.1, Network Type POINT_TO_POINT, Cost: 1

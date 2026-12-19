@@ -1,0 +1,1820 @@
+{
+  "RAW-1.1-PASS": {
+    "rule_id": "NDTS-1.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.1-FAIL": {
+    "rule_id": "NDTS-1.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.1-UNKNOWN": {
+    "rule_id": "NDTS-1.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.2-PASS": {
+    "rule_id": "NDTS-1.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.2-FAIL": {
+    "rule_id": "NDTS-1.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.2-UNKNOWN": {
+    "rule_id": "NDTS-1.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.4-PASS": {
+    "rule_id": "NDTS-1.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.4-FAIL": {
+    "rule_id": "NDTS-1.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.4-UNKNOWN": {
+    "rule_id": "NDTS-1.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.7-PASS": {
+    "rule_id": "NDTS-1.7",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.7-FAIL": {
+    "rule_id": "NDTS-1.7",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-1.7-UNKNOWN": {
+    "rule_id": "NDTS-1.7",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.2-PASS": {
+    "rule_id": "NDTS-2.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.2-FAIL": {
+    "rule_id": "NDTS-2.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.2-UNKNOWN": {
+    "rule_id": "NDTS-2.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.3-PASS": {
+    "rule_id": "NDTS-2.3",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.3-FAIL": {
+    "rule_id": "NDTS-2.3",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.3-UNKNOWN": {
+    "rule_id": "NDTS-2.3",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.5-PASS": {
+    "rule_id": "NDTS-2.5",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.5-FAIL": {
+    "rule_id": "NDTS-2.5",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.5-UNKNOWN": {
+    "rule_id": "NDTS-2.5",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.6-PASS": {
+    "rule_id": "NDTS-2.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.6-FAIL": {
+    "rule_id": "NDTS-2.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.6-UNKNOWN": {
+    "rule_id": "NDTS-2.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.9-PASS": {
+    "rule_id": "NDTS-2.9",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.9-FAIL": {
+    "rule_id": "NDTS-2.9",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-2.9-UNKNOWN": {
+    "rule_id": "NDTS-2.9",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.1-PASS": {
+    "rule_id": "NDTS-3.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.1-FAIL": {
+    "rule_id": "NDTS-3.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.1-UNKNOWN": {
+    "rule_id": "NDTS-3.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.2-PASS": {
+    "rule_id": "NDTS-3.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.2-FAIL": {
+    "rule_id": "NDTS-3.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.2-UNKNOWN": {
+    "rule_id": "NDTS-3.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.3-PASS": {
+    "rule_id": "NDTS-3.3",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.3-FAIL": {
+    "rule_id": "NDTS-3.3",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.3-UNKNOWN": {
+    "rule_id": "NDTS-3.3",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.11-PASS": {
+    "rule_id": "NDTS-3.11",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.11-FAIL": {
+    "rule_id": "NDTS-3.11",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-3.11-UNKNOWN": {
+    "rule_id": "NDTS-3.11",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.2-PASS": {
+    "rule_id": "NDTS-4.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.2-FAIL": {
+    "rule_id": "NDTS-4.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.2-UNKNOWN": {
+    "rule_id": "NDTS-4.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.3-PASS": {
+    "rule_id": "NDTS-4.3",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.3-FAIL": {
+    "rule_id": "NDTS-4.3",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.3-UNKNOWN": {
+    "rule_id": "NDTS-4.3",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.4-PASS": {
+    "rule_id": "NDTS-4.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.4-FAIL": {
+    "rule_id": "NDTS-4.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.4-UNKNOWN": {
+    "rule_id": "NDTS-4.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.5-PASS": {
+    "rule_id": "NDTS-4.5",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.5-FAIL": {
+    "rule_id": "NDTS-4.5",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.5-UNKNOWN": {
+    "rule_id": "NDTS-4.5",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.7-PASS": {
+    "rule_id": "NDTS-4.7",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.7-FAIL": {
+    "rule_id": "NDTS-4.7",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.7-UNKNOWN": {
+    "rule_id": "NDTS-4.7",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.8-PASS": {
+    "rule_id": "NDTS-4.8",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.8-FAIL": {
+    "rule_id": "NDTS-4.8",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-4.8-UNKNOWN": {
+    "rule_id": "NDTS-4.8",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.2-PASS": {
+    "rule_id": "NDTS-5.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.2-FAIL": {
+    "rule_id": "NDTS-5.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.2-UNKNOWN": {
+    "rule_id": "NDTS-5.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.3-PASS": {
+    "rule_id": "NDTS-5.3",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.3-FAIL": {
+    "rule_id": "NDTS-5.3",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.3-UNKNOWN": {
+    "rule_id": "NDTS-5.3",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.4-PASS": {
+    "rule_id": "NDTS-5.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.4-FAIL": {
+    "rule_id": "NDTS-5.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-5.4-UNKNOWN": {
+    "rule_id": "NDTS-5.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-6.1-PASS": {
+    "rule_id": "NDTS-6.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-6.1-FAIL": {
+    "rule_id": "NDTS-6.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-6.1-UNKNOWN": {
+    "rule_id": "NDTS-6.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.1-PASS": {
+    "rule_id": "NDTS-7.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.1-FAIL": {
+    "rule_id": "NDTS-7.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.1-UNKNOWN": {
+    "rule_id": "NDTS-7.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.6-PASS": {
+    "rule_id": "NDTS-7.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.6-FAIL": {
+    "rule_id": "NDTS-7.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-7.6-UNKNOWN": {
+    "rule_id": "NDTS-7.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.1-PASS": {
+    "rule_id": "NDTS-8.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.1-FAIL": {
+    "rule_id": "NDTS-8.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.1-UNKNOWN": {
+    "rule_id": "NDTS-8.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.7-PASS": {
+    "rule_id": "NDTS-8.7",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.7-FAIL": {
+    "rule_id": "NDTS-8.7",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.7-UNKNOWN": {
+    "rule_id": "NDTS-8.7",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.4-PASS": {
+    "rule_id": "NDTS-8.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.4-FAIL": {
+    "rule_id": "NDTS-8.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.4-UNKNOWN": {
+    "rule_id": "NDTS-8.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.8-PASS": {
+    "rule_id": "NDTS-8.8",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.8-FAIL": {
+    "rule_id": "NDTS-8.8",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.8-UNKNOWN": {
+    "rule_id": "NDTS-8.8",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.9-PASS": {
+    "rule_id": "NDTS-8.9",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.9-FAIL": {
+    "rule_id": "NDTS-8.9",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-8.9-UNKNOWN": {
+    "rule_id": "NDTS-8.9",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-9.1-PASS": {
+    "rule_id": "NDTS-9.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-9.1-FAIL": {
+    "rule_id": "NDTS-9.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-9.1-UNKNOWN": {
+    "rule_id": "NDTS-9.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.1-PASS": {
+    "rule_id": "NDTS-10.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.1-FAIL": {
+    "rule_id": "NDTS-10.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.1-UNKNOWN": {
+    "rule_id": "NDTS-10.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.2-PASS": {
+    "rule_id": "NDTS-10.2",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.2-FAIL": {
+    "rule_id": "NDTS-10.2",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.2-UNKNOWN": {
+    "rule_id": "NDTS-10.2",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.4-PASS": {
+    "rule_id": "NDTS-10.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.4-FAIL": {
+    "rule_id": "NDTS-10.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.4-UNKNOWN": {
+    "rule_id": "NDTS-10.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.10-PASS": {
+    "rule_id": "NDTS-10.10",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.10-FAIL": {
+    "rule_id": "NDTS-10.10",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "RAW-10.10-UNKNOWN": {
+    "rule_id": "NDTS-10.10",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.3-PASS": {
+    "rule_id": "NDTS-1.3",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.3-FAIL": {
+    "rule_id": "NDTS-1.3",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.3-UNKNOWN": {
+    "rule_id": "NDTS-1.3",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.8-PASS": {
+    "rule_id": "NDTS-1.8",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.8-FAIL": {
+    "rule_id": "NDTS-1.8",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-1.8-UNKNOWN": {
+    "rule_id": "NDTS-1.8",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.9-PASS": {
+    "rule_id": "NDTS-3.9",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.9-FAIL": {
+    "rule_id": "NDTS-3.9",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.9-UNKNOWN": {
+    "rule_id": "NDTS-3.9",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-2.7-PASS": {
+    "rule_id": "NDTS-2.7",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-2.7-FAIL": {
+    "rule_id": "NDTS-2.7",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-2.7-UNKNOWN": {
+    "rule_id": "NDTS-2.7",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.6-PASS": {
+    "rule_id": "NDTS-3.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.6-FAIL": {
+    "rule_id": "NDTS-3.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "EXTRA-3.6-UNKNOWN": {
+    "rule_id": "NDTS-3.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.5-PASS": {
+    "rule_id": "NDTS-1.5",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.5-FAIL": {
+    "rule_id": "NDTS-1.5",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.5-UNKNOWN": {
+    "rule_id": "NDTS-1.5",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.6-PASS": {
+    "rule_id": "NDTS-1.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.6-FAIL": {
+    "rule_id": "NDTS-1.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.6-UNKNOWN": {
+    "rule_id": "NDTS-1.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.10-PASS": {
+    "rule_id": "NDTS-1.10",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.10-FAIL": {
+    "rule_id": "NDTS-1.10",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-1.10-UNKNOWN": {
+    "rule_id": "NDTS-1.10",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.1-PASS": {
+    "rule_id": "NDTS-2.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.1-FAIL": {
+    "rule_id": "NDTS-2.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.1-UNKNOWN": {
+    "rule_id": "NDTS-2.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.4-PASS": {
+    "rule_id": "NDTS-2.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.4-FAIL": {
+    "rule_id": "NDTS-2.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-2.4-UNKNOWN": {
+    "rule_id": "NDTS-2.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.5-PASS": {
+    "rule_id": "NDTS-8.5",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.5-FAIL": {
+    "rule_id": "NDTS-8.5",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.5-UNKNOWN": {
+    "rule_id": "NDTS-8.5",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.6-PASS": {
+    "rule_id": "NDTS-8.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.6-FAIL": {
+    "rule_id": "NDTS-8.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-8.6-UNKNOWN": {
+    "rule_id": "NDTS-8.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-7.7-PASS": {
+    "rule_id": "NDTS-7.7",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-7.7-FAIL": {
+    "rule_id": "NDTS-7.7",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-7.7-UNKNOWN": {
+    "rule_id": "NDTS-7.7",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-9.4-PASS": {
+    "rule_id": "NDTS-9.4",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-9.4-FAIL": {
+    "rule_id": "NDTS-9.4",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "NEW-9.4-UNKNOWN": {
+    "rule_id": "NDTS-9.4",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.6-PASS": {
+    "rule_id": "NDTS-4.6",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.6-FAIL": {
+    "rule_id": "NDTS-4.6",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.6-UNKNOWN": {
+    "rule_id": "NDTS-4.6",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.14-PASS": {
+    "rule_id": "NDTS-4.14",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.14-FAIL": {
+    "rule_id": "NDTS-4.14",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-4.14-UNKNOWN": {
+    "rule_id": "NDTS-4.14",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.1-PASS": {
+    "rule_id": "NDTS-5.1",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.1-FAIL": {
+    "rule_id": "NDTS-5.1",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.1-UNKNOWN": {
+    "rule_id": "NDTS-5.1",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.5-PASS": {
+    "rule_id": "NDTS-5.5",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.5-FAIL": {
+    "rule_id": "NDTS-5.5",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-5.5-UNKNOWN": {
+    "rule_id": "NDTS-5.5",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-2.10-PASS": {
+    "rule_id": "NDTS-2.10",
+    "expected": "PASS",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-2.10-FAIL": {
+    "rule_id": "NDTS-2.10",
+    "expected": "FAIL",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "ADD-2.10-UNKNOWN": {
+    "rule_id": "NDTS-2.10",
+    "expected": "UNKNOWN",
+    "design": "PREVIOUS_HOLDOUT"
+  },
+  "FINAL-1.9-PASS": {
+    "rule_id": "NDTS-1.9",
+    "expected": "PASS",
+    "rationale": "Interface belongs to allowed internal zone.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-1.9-FAIL": {
+    "rule_id": "NDTS-1.9",
+    "expected": "FAIL",
+    "rationale": "Interface belongs to a forbidden zone.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-1.9-UNKNOWN": {
+    "rule_id": "NDTS-1.9",
+    "expected": "UNKNOWN",
+    "rationale": "No zone membership observed.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-2.8-PASS": {
+    "rule_id": "NDTS-2.8",
+    "expected": "PASS",
+    "rationale": "Both tagged subinterfaces share the configured VLAN.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-2.8-FAIL": {
+    "rule_id": "NDTS-2.8",
+    "expected": "FAIL",
+    "rationale": "Remote encapsulation tag differs.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-2.8-UNKNOWN": {
+    "rule_id": "NDTS-2.8",
+    "expected": "UNKNOWN",
+    "rationale": "Native VLAN interpretation outside the supported profile.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.4-PASS": {
+    "rule_id": "NDTS-3.4",
+    "expected": "PASS",
+    "rationale": "Recursive path reaches destination without revisiting a router.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.4-FAIL": {
+    "rule_id": "NDTS-3.4",
+    "expected": "FAIL",
+    "rationale": "Forwarding path revisits source router.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.4-UNKNOWN": {
+    "rule_id": "NDTS-3.4",
+    "expected": "UNKNOWN",
+    "rationale": "Recursive route cycle prevents a resolved path.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.5-PASS": {
+    "rule_id": "NDTS-3.5",
+    "expected": "PASS",
+    "rationale": "Destination reached on modeled path.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.5-FAIL": {
+    "rule_id": "NDTS-3.5",
+    "expected": "FAIL",
+    "rationale": "Destination route missing from complete forwarding tables.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.5-UNKNOWN": {
+    "rule_id": "NDTS-3.5",
+    "expected": "UNKNOWN",
+    "rationale": "A forwarding loop prevents a definitive blackhole claim.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.7-PASS": {
+    "rule_id": "NDTS-3.7",
+    "expected": "PASS",
+    "rationale": "Point-to-point adjacency is FULL.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.7-FAIL": {
+    "rule_id": "NDTS-3.7",
+    "expected": "FAIL",
+    "rationale": "Point-to-point adjacency remains INIT.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.7-UNKNOWN": {
+    "rule_id": "NDTS-3.7",
+    "expected": "UNKNOWN",
+    "rationale": "Broadcast adjacency is outside the bounded profile.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.8-PASS": {
+    "rule_id": "NDTS-3.8",
+    "expected": "PASS",
+    "rationale": "Both router IDs and peer addresses corroborate adjacency.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.8-FAIL": {
+    "rule_id": "NDTS-3.8",
+    "expected": "FAIL",
+    "rationale": "Peer router ID contradicts reciprocal observation.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.8-UNKNOWN": {
+    "rule_id": "NDTS-3.8",
+    "expected": "UNKNOWN",
+    "rationale": "Remote neighbor table missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.10-PASS": {
+    "rule_id": "NDTS-3.10",
+    "expected": "PASS",
+    "rationale": "Both peers have observed message-digest authentication and FULL adjacency.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.10-FAIL": {
+    "rule_id": "NDTS-3.10",
+    "expected": "FAIL",
+    "rationale": "Both peers explicitly have no authentication.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.10-UNKNOWN": {
+    "rule_id": "NDTS-3.10",
+    "expected": "UNKNOWN",
+    "rationale": "Non-FULL adjacency leaves active authentication unproven.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.12-PASS": {
+    "rule_id": "NDTS-3.12",
+    "expected": "PASS",
+    "rationale": "Both configured and observed AS numbers match permitted pair.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.12-FAIL": {
+    "rule_id": "NDTS-3.12",
+    "expected": "FAIL",
+    "rationale": "Observed remote AS differs from configured value.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.12-UNKNOWN": {
+    "rule_id": "NDTS-3.12",
+    "expected": "UNKNOWN",
+    "rationale": "IPv4 AFI qualification missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.13-PASS": {
+    "rule_id": "NDTS-3.13",
+    "expected": "PASS",
+    "rationale": "Advertised and received prefixes satisfy explicit sets.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.13-FAIL": {
+    "rule_id": "NDTS-3.13",
+    "expected": "FAIL",
+    "rationale": "Unapproved advertised prefix observed.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.13-UNKNOWN": {
+    "rule_id": "NDTS-3.13",
+    "expected": "UNKNOWN",
+    "rationale": "Accepted-prefix table missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.14-PASS": {
+    "rule_id": "NDTS-3.14",
+    "expected": "PASS",
+    "rationale": "Configured static-to-OSPF route and remote OSPF route corroborate permitted export.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.14-FAIL": {
+    "rule_id": "NDTS-3.14",
+    "expected": "FAIL",
+    "rationale": "Observed redistribution not approved.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.14-UNKNOWN": {
+    "rule_id": "NDTS-3.14",
+    "expected": "UNKNOWN",
+    "rationale": "Remote table does not corroborate exported prefix.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.15-PASS": {
+    "rule_id": "NDTS-3.15",
+    "expected": "PASS",
+    "rationale": "All resolved forwarding branches cross required router.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.15-FAIL": {
+    "rule_id": "NDTS-3.15",
+    "expected": "FAIL",
+    "rationale": "One ECMP branch bypasses required router.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-3.15-UNKNOWN": {
+    "rule_id": "NDTS-3.15",
+    "expected": "UNKNOWN",
+    "rationale": "RIB/CEF mismatch prevents exhaustive waypoint proof.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.1-PASS": {
+    "rule_id": "NDTS-4.1",
+    "expected": "PASS",
+    "rationale": "Required boundary ACL binding verified, protected service denied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.1-FAIL": {
+    "rule_id": "NDTS-4.1",
+    "expected": "FAIL",
+    "rationale": "Different observed ACL bound to boundary.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.1-UNKNOWN": {
+    "rule_id": "NDTS-4.1",
+    "expected": "UNKNOWN",
+    "rationale": "Operational ACL attachment evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.10-PASS": {
+    "rule_id": "NDTS-4.10",
+    "expected": "PASS",
+    "rationale": "Required boundary ACL binding verified, protected service denied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.10-FAIL": {
+    "rule_id": "NDTS-4.10",
+    "expected": "FAIL",
+    "rationale": "Bound ACL explicitly permits the forbidden TCP service.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.10-UNKNOWN": {
+    "rule_id": "NDTS-4.10",
+    "expected": "UNKNOWN",
+    "rationale": "Operational ACL attachment evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.9-PASS": {
+    "rule_id": "NDTS-4.9",
+    "expected": "PASS",
+    "rationale": "Local management traffic denied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.9-FAIL": {
+    "rule_id": "NDTS-4.9",
+    "expected": "FAIL",
+    "rationale": "Local management traffic allowed despite deny policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.9-UNKNOWN": {
+    "rule_id": "NDTS-4.9",
+    "expected": "UNKNOWN",
+    "rationale": "Local management capture incomplete.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.11-PASS": {
+    "rule_id": "NDTS-4.11",
+    "expected": "PASS",
+    "rationale": "Explicit required/forbidden packet policy satisfied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.11-FAIL": {
+    "rule_id": "NDTS-4.11",
+    "expected": "FAIL",
+    "rationale": "Observed forwarding contradicts required/forbidden packet action.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.11-UNKNOWN": {
+    "rule_id": "NDTS-4.11",
+    "expected": "UNKNOWN",
+    "rationale": "Remote interface evidence unavailable; packet path not qualified.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.12-PASS": {
+    "rule_id": "NDTS-4.12",
+    "expected": "PASS",
+    "rationale": "Explicit required/forbidden packet policy satisfied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.12-FAIL": {
+    "rule_id": "NDTS-4.12",
+    "expected": "FAIL",
+    "rationale": "Observed forwarding contradicts required/forbidden packet action.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.12-UNKNOWN": {
+    "rule_id": "NDTS-4.12",
+    "expected": "UNKNOWN",
+    "rationale": "Remote interface evidence unavailable; packet path not qualified.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.15-PASS": {
+    "rule_id": "NDTS-4.15",
+    "expected": "PASS",
+    "rationale": "Explicit required/forbidden packet policy satisfied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.15-FAIL": {
+    "rule_id": "NDTS-4.15",
+    "expected": "FAIL",
+    "rationale": "Observed forwarding contradicts required/forbidden packet action.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.15-UNKNOWN": {
+    "rule_id": "NDTS-4.15",
+    "expected": "UNKNOWN",
+    "rationale": "Remote interface evidence unavailable; packet path not qualified.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.13-PASS": {
+    "rule_id": "NDTS-4.13",
+    "expected": "PASS",
+    "rationale": "Both stateless UDP directions delivered.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.13-FAIL": {
+    "rule_id": "NDTS-4.13",
+    "expected": "FAIL",
+    "rationale": "At least one required UDP direction denied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-4.13-UNKNOWN": {
+    "rule_id": "NDTS-4.13",
+    "expected": "UNKNOWN",
+    "rationale": "TCP stateful semantics outside stateless UDP profile.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.6-PASS": {
+    "rule_id": "NDTS-5.6",
+    "expected": "PASS",
+    "rationale": "Approved dynamic address pool has an eligible free address.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.6-FAIL": {
+    "rule_id": "NDTS-5.6",
+    "expected": "FAIL",
+    "rationale": "One-address pool exhausted by other source.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.6-UNKNOWN": {
+    "rule_id": "NDTS-5.6",
+    "expected": "UNKNOWN",
+    "rationale": "Operational translation statistics missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.7-PASS": {
+    "rule_id": "NDTS-5.7",
+    "expected": "PASS",
+    "rationale": "Approved published service reachable; prohibited published service filtered.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.7-FAIL": {
+    "rule_id": "NDTS-5.7",
+    "expected": "FAIL",
+    "rationale": "Prohibited flow is delivered through static translation.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.7-UNKNOWN": {
+    "rule_id": "NDTS-5.7",
+    "expected": "UNKNOWN",
+    "rationale": "Interface evidence missing for packet path.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.8-PASS": {
+    "rule_id": "NDTS-5.8",
+    "expected": "PASS",
+    "rationale": "Prohibited access to attested private asset denied.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.8-FAIL": {
+    "rule_id": "NDTS-5.8",
+    "expected": "FAIL",
+    "rationale": "Prohibited access to asset reaches destination.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.8-UNKNOWN": {
+    "rule_id": "NDTS-5.8",
+    "expected": "UNKNOWN",
+    "rationale": "Asset serial does not match observed inventory.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.9-PASS": {
+    "rule_id": "NDTS-5.9",
+    "expected": "PASS",
+    "rationale": "Translated packet follows approved route and action.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.9-FAIL": {
+    "rule_id": "NDTS-5.9",
+    "expected": "FAIL",
+    "rationale": "Post-translation filtering contradicts policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.9-UNKNOWN": {
+    "rule_id": "NDTS-5.9",
+    "expected": "UNKNOWN",
+    "rationale": "Remote interface evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.10-PASS": {
+    "rule_id": "NDTS-5.10",
+    "expected": "PASS",
+    "rationale": "Translated packet follows approved route and action.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.10-FAIL": {
+    "rule_id": "NDTS-5.10",
+    "expected": "FAIL",
+    "rationale": "Translated destination contradicts approved endpoint.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.10-UNKNOWN": {
+    "rule_id": "NDTS-5.10",
+    "expected": "UNKNOWN",
+    "rationale": "Remote interface evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.11-PASS": {
+    "rule_id": "NDTS-5.11",
+    "expected": "PASS",
+    "rationale": "Post-NAT source fits observed active IPsec selectors.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.11-FAIL": {
+    "rule_id": "NDTS-5.11",
+    "expected": "FAIL",
+    "rationale": "Active IPsec selector excludes translated source.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.11-UNKNOWN": {
+    "rule_id": "NDTS-5.11",
+    "expected": "UNKNOWN",
+    "rationale": "IPsec SA observation missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.12-PASS": {
+    "rule_id": "NDTS-5.12",
+    "expected": "PASS",
+    "rationale": "Sampled utilization is below approved budget and mappings allowed.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.12-FAIL": {
+    "rule_id": "NDTS-5.12",
+    "expected": "FAIL",
+    "rationale": "Sampled mapping exceeds approved budget.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-5.12-UNKNOWN": {
+    "rule_id": "NDTS-5.12",
+    "expected": "UNKNOWN",
+    "rationale": "Second timestamped sample missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.2-PASS": {
+    "rule_id": "NDTS-6.2",
+    "expected": "PASS",
+    "rationale": "Finite zone policy matches modeled flow dispositions.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.2-FAIL": {
+    "rule_id": "NDTS-6.2",
+    "expected": "FAIL",
+    "rationale": "At least one finite matrix row contradicts approved policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.2-UNKNOWN": {
+    "rule_id": "NDTS-6.2",
+    "expected": "UNKNOWN",
+    "rationale": "Source-zone label not corroborated by binding.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.3-PASS": {
+    "rule_id": "NDTS-6.3",
+    "expected": "PASS",
+    "rationale": "Finite zone policy matches modeled flow dispositions.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.3-FAIL": {
+    "rule_id": "NDTS-6.3",
+    "expected": "FAIL",
+    "rationale": "At least one finite matrix row contradicts approved policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.3-UNKNOWN": {
+    "rule_id": "NDTS-6.3",
+    "expected": "UNKNOWN",
+    "rationale": "Source-zone label not corroborated by binding.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.4-PASS": {
+    "rule_id": "NDTS-6.4",
+    "expected": "PASS",
+    "rationale": "Finite zone policy matches modeled flow dispositions.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.4-FAIL": {
+    "rule_id": "NDTS-6.4",
+    "expected": "FAIL",
+    "rationale": "At least one finite matrix row contradicts approved policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.4-UNKNOWN": {
+    "rule_id": "NDTS-6.4",
+    "expected": "UNKNOWN",
+    "rationale": "Source-zone label not corroborated by binding.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.9-PASS": {
+    "rule_id": "NDTS-6.9",
+    "expected": "PASS",
+    "rationale": "Finite zone policy matches modeled flow dispositions.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.9-FAIL": {
+    "rule_id": "NDTS-6.9",
+    "expected": "FAIL",
+    "rationale": "At least one finite matrix row contradicts approved policy.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.9-UNKNOWN": {
+    "rule_id": "NDTS-6.9",
+    "expected": "UNKNOWN",
+    "rationale": "Source-zone label not corroborated by binding.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.5-PASS": {
+    "rule_id": "NDTS-6.5",
+    "expected": "PASS",
+    "rationale": "All finite explicitly scoped policy flows match.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.5-FAIL": {
+    "rule_id": "NDTS-6.5",
+    "expected": "FAIL",
+    "rationale": "Unauthorized flow reaches target.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.5-UNKNOWN": {
+    "rule_id": "NDTS-6.5",
+    "expected": "UNKNOWN",
+    "rationale": "Policy scope, asset identity, or VPN requirement cannot be corroborated.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.6-PASS": {
+    "rule_id": "NDTS-6.6",
+    "expected": "PASS",
+    "rationale": "All finite explicitly scoped policy flows match.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.6-FAIL": {
+    "rule_id": "NDTS-6.6",
+    "expected": "FAIL",
+    "rationale": "Unauthorized flow reaches target.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.6-UNKNOWN": {
+    "rule_id": "NDTS-6.6",
+    "expected": "UNKNOWN",
+    "rationale": "Policy scope, asset identity, or VPN requirement cannot be corroborated.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.7-PASS": {
+    "rule_id": "NDTS-6.7",
+    "expected": "PASS",
+    "rationale": "All finite explicitly scoped policy flows match.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.7-FAIL": {
+    "rule_id": "NDTS-6.7",
+    "expected": "FAIL",
+    "rationale": "Unauthorized flow reaches target.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.7-UNKNOWN": {
+    "rule_id": "NDTS-6.7",
+    "expected": "UNKNOWN",
+    "rationale": "Policy scope, asset identity, or VPN requirement cannot be corroborated.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.8-PASS": {
+    "rule_id": "NDTS-6.8",
+    "expected": "PASS",
+    "rationale": "Distinct routing domains do not import forbidden prefix.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.8-FAIL": {
+    "rule_id": "NDTS-6.8",
+    "expected": "FAIL",
+    "rationale": "Explicit global-to-VRF leaked route observed.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.8-UNKNOWN": {
+    "rule_id": "NDTS-6.8",
+    "expected": "UNKNOWN",
+    "rationale": "VRF forwarding table missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.10-PASS": {
+    "rule_id": "NDTS-6.10",
+    "expected": "PASS",
+    "rationale": "Packet crosses required forwarding waypoint.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.10-FAIL": {
+    "rule_id": "NDTS-6.10",
+    "expected": "FAIL",
+    "rationale": "Required inspection router is known but bypassed by delivered packet.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-6.10-UNKNOWN": {
+    "rule_id": "NDTS-6.10",
+    "expected": "UNKNOWN",
+    "rationale": "Unqualified forwarding path cannot establish waypoint traversal.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.2-PASS": {
+    "rule_id": "NDTS-7.2",
+    "expected": "PASS",
+    "rationale": "Authenticated peer identity belongs to allowlist.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.2-FAIL": {
+    "rule_id": "NDTS-7.2",
+    "expected": "FAIL",
+    "rationale": "Authenticated identity is outside allowlist.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.2-UNKNOWN": {
+    "rule_id": "NDTS-7.2",
+    "expected": "UNKNOWN",
+    "rationale": "Collector session identity proof missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.3-PASS": {
+    "rule_id": "NDTS-7.3",
+    "expected": "PASS",
+    "rationale": "Both peers offer compatible approved proposals.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.3-FAIL": {
+    "rule_id": "NDTS-7.3",
+    "expected": "FAIL",
+    "rationale": "Peer proposals do not intersect in approved suite.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.3-UNKNOWN": {
+    "rule_id": "NDTS-7.3",
+    "expected": "UNKNOWN",
+    "rationale": "Remote proposal evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.4-PASS": {
+    "rule_id": "NDTS-7.4",
+    "expected": "PASS",
+    "rationale": "Observed negotiated suite is approved.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.4-FAIL": {
+    "rule_id": "NDTS-7.4",
+    "expected": "FAIL",
+    "rationale": "Observed negotiated suite forbidden.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.4-UNKNOWN": {
+    "rule_id": "NDTS-7.4",
+    "expected": "UNKNOWN",
+    "rationale": "Negotiated suite evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.5-PASS": {
+    "rule_id": "NDTS-7.5",
+    "expected": "PASS",
+    "rationale": "Observed peer authentication method is approved.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.5-FAIL": {
+    "rule_id": "NDTS-7.5",
+    "expected": "FAIL",
+    "rationale": "Observed authentication method forbidden.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.5-UNKNOWN": {
+    "rule_id": "NDTS-7.5",
+    "expected": "UNKNOWN",
+    "rationale": "Authenticated-session proof missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.8-PASS": {
+    "rule_id": "NDTS-7.8",
+    "expected": "PASS",
+    "rationale": "Synthetic before/after crypto flow retains approved selectors.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.8-FAIL": {
+    "rule_id": "NDTS-7.8",
+    "expected": "FAIL",
+    "rationale": "Observed synthetic flow violates NAT exemption.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.8-UNKNOWN": {
+    "rule_id": "NDTS-7.8",
+    "expected": "UNKNOWN",
+    "rationale": "Flow proof missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.9-PASS": {
+    "rule_id": "NDTS-7.9",
+    "expected": "PASS",
+    "rationale": "Synthetic protected path uses corroborated ESP.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.9-FAIL": {
+    "rule_id": "NDTS-7.9",
+    "expected": "FAIL",
+    "rationale": "Cleartext appears on protected boundary.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.9-UNKNOWN": {
+    "rule_id": "NDTS-7.9",
+    "expected": "UNKNOWN",
+    "rationale": "Wire-flow proof missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.10-PASS": {
+    "rule_id": "NDTS-7.10",
+    "expected": "PASS",
+    "rationale": "Synthetic forbidden remote flow is blocked.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.10-FAIL": {
+    "rule_id": "NDTS-7.10",
+    "expected": "FAIL",
+    "rationale": "Forbidden remote flow received.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-7.10-UNKNOWN": {
+    "rule_id": "NDTS-7.10",
+    "expected": "UNKNOWN",
+    "rationale": "Finite branch proof missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.2-PASS": {
+    "rule_id": "NDTS-8.2",
+    "expected": "PASS",
+    "rationale": "Observed RSA public key has required modulus and SSH association.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.2-FAIL": {
+    "rule_id": "NDTS-8.2",
+    "expected": "FAIL",
+    "rationale": "Observed associated RSA modulus too short.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.2-UNKNOWN": {
+    "rule_id": "NDTS-8.2",
+    "expected": "UNKNOWN",
+    "rationale": "Key association not established.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.3-PASS": {
+    "rule_id": "NDTS-8.3",
+    "expected": "PASS",
+    "rationale": "Prohibited administration port blocked.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.3-FAIL": {
+    "rule_id": "NDTS-8.3",
+    "expected": "FAIL",
+    "rationale": "Prohibited administration service reachable.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.3-UNKNOWN": {
+    "rule_id": "NDTS-8.3",
+    "expected": "UNKNOWN",
+    "rationale": "Listening-socket evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.10-PASS": {
+    "rule_id": "NDTS-8.10",
+    "expected": "PASS",
+    "rationale": "Prohibited service unreachable on tested packet.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.10-FAIL": {
+    "rule_id": "NDTS-8.10",
+    "expected": "FAIL",
+    "rationale": "Prohibited listening service reachable.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-8.10-UNKNOWN": {
+    "rule_id": "NDTS-8.10",
+    "expected": "UNKNOWN",
+    "rationale": "Listening-socket evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.2-PASS": {
+    "rule_id": "NDTS-9.2",
+    "expected": "PASS",
+    "rationale": "At least two link-independent paths meet minimum.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.2-FAIL": {
+    "rule_id": "NDTS-9.2",
+    "expected": "FAIL",
+    "rationale": "Only one path when two required.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.2-UNKNOWN": {
+    "rule_id": "NDTS-9.2",
+    "expected": "UNKNOWN",
+    "rationale": "Remote forwarding table missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.3-PASS": {
+    "rule_id": "NDTS-9.3",
+    "expected": "PASS",
+    "rationale": "All enumerated single-link failures have delivered required probe.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.3-FAIL": {
+    "rule_id": "NDTS-9.3",
+    "expected": "FAIL",
+    "rationale": "One required probe dropped following link failure.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.3-UNKNOWN": {
+    "rule_id": "NDTS-9.3",
+    "expected": "UNKNOWN",
+    "rationale": "Synthetic failure-probe observations missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.5-PASS": {
+    "rule_id": "NDTS-9.5",
+    "expected": "PASS",
+    "rationale": "Required HSRP tracked object is Up.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.5-FAIL": {
+    "rule_id": "NDTS-9.5",
+    "expected": "FAIL",
+    "rationale": "Tracked object explicitly Down.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.5-UNKNOWN": {
+    "rule_id": "NDTS-9.5",
+    "expected": "UNKNOWN",
+    "rationale": "Track-state observation missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.6-PASS": {
+    "rule_id": "NDTS-9.6",
+    "expected": "PASS",
+    "rationale": "Required flow delivered on alternate path after designated failure.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.6-FAIL": {
+    "rule_id": "NDTS-9.6",
+    "expected": "FAIL",
+    "rationale": "Required flow dropped after failure.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.6-UNKNOWN": {
+    "rule_id": "NDTS-9.6",
+    "expected": "UNKNOWN",
+    "rationale": "Post-failure probe evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.7-PASS": {
+    "rule_id": "NDTS-9.7",
+    "expected": "PASS",
+    "rationale": "Forbidden flow remains filtered after failure.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.7-FAIL": {
+    "rule_id": "NDTS-9.7",
+    "expected": "FAIL",
+    "rationale": "Forbidden flow delivered after failure.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.7-UNKNOWN": {
+    "rule_id": "NDTS-9.7",
+    "expected": "UNKNOWN",
+    "rationale": "Post-failure filter probe missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.8-PASS": {
+    "rule_id": "NDTS-9.8",
+    "expected": "PASS",
+    "rationale": "Two servers in distinct approved domains respond.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.8-FAIL": {
+    "rule_id": "NDTS-9.8",
+    "expected": "FAIL",
+    "rationale": "One of the required servers returns error.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-9.8-UNKNOWN": {
+    "rule_id": "NDTS-9.8",
+    "expected": "UNKNOWN",
+    "rationale": "Probe set incomplete.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.3-PASS": {
+    "rule_id": "NDTS-10.3",
+    "expected": "PASS",
+    "rationale": "ACL behavior unchanged between qualified snapshots.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.3-FAIL": {
+    "rule_id": "NDTS-10.3",
+    "expected": "FAIL",
+    "rationale": "Unauthorized ACL change observed.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.3-UNKNOWN": {
+    "rule_id": "NDTS-10.3",
+    "expected": "UNKNOWN",
+    "rationale": "One snapshot has incomplete ACL evidence.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.5-PASS": {
+    "rule_id": "NDTS-10.5",
+    "expected": "PASS",
+    "rationale": "Forwarding/routing unchanged between snapshots.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.5-FAIL": {
+    "rule_id": "NDTS-10.5",
+    "expected": "FAIL",
+    "rationale": "Unauthorized new route appears.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.5-UNKNOWN": {
+    "rule_id": "NDTS-10.5",
+    "expected": "UNKNOWN",
+    "rationale": "One FIB capture missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.6-PASS": {
+    "rule_id": "NDTS-10.6",
+    "expected": "PASS",
+    "rationale": "Reciprocal topology unchanged.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.6-FAIL": {
+    "rule_id": "NDTS-10.6",
+    "expected": "FAIL",
+    "rationale": "Unauthorized reciprocal link endpoint change.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.6-UNKNOWN": {
+    "rule_id": "NDTS-10.6",
+    "expected": "UNKNOWN",
+    "rationale": "Second snapshot missing one neighbor capture.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.7-PASS": {
+    "rule_id": "NDTS-10.7",
+    "expected": "PASS",
+    "rationale": "Forbidden flow remains blocked.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.7-FAIL": {
+    "rule_id": "NDTS-10.7",
+    "expected": "FAIL",
+    "rationale": "Previously blocked flow becomes reachable.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.7-UNKNOWN": {
+    "rule_id": "NDTS-10.7",
+    "expected": "UNKNOWN",
+    "rationale": "Post-change path cannot be established.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.8-PASS": {
+    "rule_id": "NDTS-10.8",
+    "expected": "PASS",
+    "rationale": "Critical flow remains reachable.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.8-FAIL": {
+    "rule_id": "NDTS-10.8",
+    "expected": "FAIL",
+    "rationale": "Critical flow lost after change.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.8-UNKNOWN": {
+    "rule_id": "NDTS-10.8",
+    "expected": "UNKNOWN",
+    "rationale": "Post-change interface evidence missing.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.9-PASS": {
+    "rule_id": "NDTS-10.9",
+    "expected": "PASS",
+    "rationale": "Required reference property restored.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.9-FAIL": {
+    "rule_id": "NDTS-10.9",
+    "expected": "FAIL",
+    "rationale": "Required reference property not restored.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  },
+  "FINAL-10.9-UNKNOWN": {
+    "rule_id": "NDTS-10.9",
+    "expected": "UNKNOWN",
+    "rationale": "Reference reachability unknown.",
+    "design": "TEMPLATE_DERIVED_VARIANT"
+  }
+}

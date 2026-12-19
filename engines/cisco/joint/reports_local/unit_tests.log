@@ -1,0 +1,36 @@
+test_aggregate_empty (test_joint.JointTest.test_aggregate_empty) ... ok
+test_aggregate_failure (test_joint.JointTest.test_aggregate_failure) ... ok
+test_aggregate_na (test_joint.JointTest.test_aggregate_na) ... ok
+test_aggregate_no_instance (test_joint.JointTest.test_aggregate_no_instance) ... ok
+test_aggregate_pass (test_joint.JointTest.test_aggregate_pass) ... ok
+test_aggregate_unknown (test_joint.JointTest.test_aggregate_unknown) ... ok
+test_catalog_duplicate (test_joint.JointTest.test_catalog_duplicate) ... ok
+test_cis_count_mismatch (test_joint.JointTest.test_cis_count_mismatch) ... ok
+test_cis_duplicate_targets (test_joint.JointTest.test_cis_duplicate_targets) ... ok
+test_cis_missing_control (test_joint.JointTest.test_cis_missing_control) ... ok
+test_cis_unlabelled_conditional (test_joint.JointTest.test_cis_unlabelled_conditional) ... ok
+test_cis_wrong_scope (test_joint.JointTest.test_cis_wrong_scope) ... ok
+test_counts (test_joint.JointTest.test_counts) ... ok
+test_duplicate_json_keys (test_joint.JointTest.test_duplicate_json_keys) ... ok
+test_invalid_verdict (test_joint.JointTest.test_invalid_verdict) ... ok
+test_manual_no_details (test_joint.JointTest.test_manual_no_details) ... ok
+test_missing_target_prevents_pass (test_joint.JointTest.test_missing_target_prevents_pass) ... ok
+test_ndts_dangling_reference (test_joint.JointTest.test_ndts_dangling_reference) ... ok
+test_ndts_duplicate_rule (test_joint.JointTest.test_ndts_duplicate_rule) ... ok
+test_ndts_missing_rule (test_joint.JointTest.test_ndts_missing_rule) ... ok
+test_ndts_scope_not_promoted (test_joint.JointTest.test_ndts_scope_not_promoted) ... ok
+test_ndts_wrong_snapshot (test_joint.JointTest.test_ndts_wrong_snapshot) ... ok
+test_no_cis_config (test_joint.JointTest.test_no_cis_config) ... ok
+test_path_escape (test_joint.JointTest.test_path_escape) ... ok
+test_temporal_absent (test_joint.JointTest.test_temporal_absent) ... ok
+test_temporal_dangling (test_joint.JointTest.test_temporal_dangling) ... ok
+test_temporal_duplicate (test_joint.JointTest.test_temporal_duplicate) ... ok
+test_temporal_failure (test_joint.JointTest.test_temporal_failure) ... ok
+test_temporal_pass_instance_not_global (test_joint.JointTest.test_temporal_pass_instance_not_global) ... ok
+test_unattested_pass_not_promoted (test_joint.JointTest.test_unattested_pass_not_promoted) ... ok
+test_zip_escape (test_joint.JointTest.test_zip_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.144s
+
+OK

@@ -1,0 +1,450 @@
+{
+  "juniper-junos-compliant": {
+    "original": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      },
+      "c": {
+        "vendor": "juniper",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "488136af5f533de056d68c02677b786ce60c4acc6c1552ab03d1e432040c4df8",
+        "scopes": [
+          "aaa",
+          "console",
+          "icmp",
+          "system"
+        ]
+      }
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      },
+      "c": {
+        "vendor": "juniper",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+        "scopes": [
+          "aaa",
+          "console",
+          "icmp",
+          "system"
+        ]
+      }
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "original": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      },
+      "c": {
+        "vendor": "juniper",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "scopes": [
+          "aaa",
+          "console",
+          "icmp",
+          "system"
+        ]
+      }
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "vendor": "juniper",
+        "complete_scopes": [
+          "archive",
+          "interfaces",
+          "login-inventory",
+          "ntp",
+          "root-auth",
+          "services",
+          "snmp",
+          "system-defaults"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+          "vendor": "juniper",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": [
+            "routing",
+            "login"
+          ]
+        }
+      },
+      "b": {
+        "mode": "LAB_MV06B",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "scopes": [
+          "aaa",
+          "archive",
+          "interfaces",
+          "login",
+          "ntp",
+          "oob",
+          "routing",
+          "services",
+          "snmp",
+          "syslog",
+          "system"
+        ],
+        "oob_interfaces": [
+          "fxp0.0"
+        ]
+      },
+      "c": {
+        "vendor": "juniper",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "1943db615d7bf1b3b5d05e85c252bc893deac550dce56f821f5dc135d3f0254e",
+        "scopes": [
+          "aaa",
+          "console",
+          "icmp",
+          "system"
+        ]
+      }
+    }
+  },
+  "fortigate-compliant": {
+    "original": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      },
+      "c": {
+        "vendor": "fortinet",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "923259465ba3db9b5d70b8ba4e715dc143c9743160d9ad1b5090109044417e8f",
+        "scopes": [
+          "automation",
+          "av"
+        ]
+      }
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      },
+      "c": {
+        "vendor": "fortinet",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+        "scopes": [
+          "automation",
+          "av"
+        ]
+      }
+    }
+  },
+  "fortigate-noncompliant": {
+    "original": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      },
+      "c": {
+        "vendor": "fortinet",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "scopes": [
+          "automation",
+          "av"
+        ]
+      }
+    },
+    "enriched": {
+      "cd": {
+        "mode": "LAB_CD",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "vendor": "fortinet",
+        "complete_scopes": [
+          "admins",
+          "dnsfilter",
+          "eventfilter",
+          "firewall-policies",
+          "interfaces",
+          "password-policy",
+          "snmp",
+          "zones"
+        ],
+        "ab": {
+          "mode": "LAB",
+          "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+          "vendor": "fortinet",
+          "basis": "synthetic_fixture_inventory",
+          "complete_scopes": []
+        }
+      },
+      "a": {
+        "mode": "LAB_MV06A",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "scopes": [
+          "admins",
+          "hostname",
+          "log-settings",
+          "policy",
+          "profiles",
+          "snmp",
+          "vpn"
+        ]
+      },
+      "c": {
+        "vendor": "fortinet",
+        "mode": "LAB_MV06C",
+        "basis": "synthetic_fixture_inventory",
+        "sha256": "a5b91dbee07ef2ce6ece184e9ec6e2acd10c84bbbe34884b734dd4ceb3c09514",
+        "scopes": [
+          "automation",
+          "av"
+        ]
+      }
+    }
+  }
+}

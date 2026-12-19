@@ -1,0 +1,3 @@
+show crypto key mypubkey rsa
+Key name: R-TEST-01.netaudit.lab
+Key size: 2048 bits

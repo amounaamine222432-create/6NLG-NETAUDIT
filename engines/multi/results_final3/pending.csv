@@ -1,0 +1,5 @@
+id,title,status,source,reference
+TMA-FORTIGATE-3.3,"Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",DIAGNOSTIC_ONLY,catalogues/fortigate/tma_fortigate_3_3.yaml,"CIS FortiGate 7.4.x Benchmark v1.0.1 - 3.3 Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB"
+TMA-JUNIPER-JUNOS-2.1,"Ensure ""Protect RE"" Firewall Filter is set for inbound traffic to the Routing Engine",DIAGNOSTIC_ONLY,catalogues/juniper-junos/tma_juniper_junos_2_1.yaml,"CIS Juniper OS Benchmark v2.1.0 - 2.1 Ensure ""Protect RE"" Firewall Filter is set for inbound traffic to the Routing Engine"
+TMA-JUNIPER-JUNOS-4.1.3,Ensure EBGP peers are set to use GTSM (BGP),DIAGNOSTIC_ONLY,catalogues/juniper-junos/tma_juniper_junos_4_1_3.yaml,CIS Juniper OS Benchmark v2.1.0 - 4.1.3 Ensure EBGP peers are set to use GTSM
+TMA-JUNIPER-JUNOS-6.9.1,Ensure a complex Root Password is Set,DIAGNOSTIC_ONLY,catalogues/juniper-junos/tma_juniper_junos_6_9_1.yaml,CIS Juniper OS Benchmark v2.1.0 - 6.9.1 Ensure a complex Root Password is Set

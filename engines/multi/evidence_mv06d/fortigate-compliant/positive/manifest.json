@@ -1,0 +1,13 @@
+{
+  "schema": "netaudit.evidence.v1",
+  "mode": "LAB_SYNTHETIC",
+  "vendor": "fortinet",
+  "software_version": "7.4.3",
+  "device_id": "lab-fortigate-compliant",
+  "config_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+  "collected_at": "2026-12-16T18:00:00Z",
+  "reviewed_at": "2026-12-16T18:01:00Z",
+  "reviewer_id": "lab-synthetic",
+  "observations_file": "observations.json",
+  "observations_sha256": "d6885adffd492909beaecd076eaf0a55e5c296e98d2a6168afc22c288be2976e"
+}

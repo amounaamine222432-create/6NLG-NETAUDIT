@@ -1,0 +1,24 @@
+test_ambiguous (test_mv03.Test.test_ambiguous) ... ok
+test_bad_structure (test_mv03.Test.test_bad_structure) ... ok
+test_cisco_rejected (test_mv03.Test.test_cisco_rejected) ... ok
+test_fortinet_dhcp (test_mv03.Test.test_fortinet_dhcp) ... ok
+test_fortinet_interface (test_mv03.Test.test_fortinet_interface) ... ok
+test_fortinet_nested (test_mv03.Test.test_fortinet_nested) ... ok
+test_fortinet_unset (test_mv03.Test.test_fortinet_unset) ... ok
+test_fortinet_vdom (test_mv03.Test.test_fortinet_vdom) ... ok
+test_fortinet_vpn (test_mv03.Test.test_fortinet_vpn) ... ok
+test_juniper_bgp (test_mv03.Test.test_juniper_bgp) ... ok
+test_juniper_conflict (test_mv03.Test.test_juniper_conflict) ... ok
+test_juniper_inactive (test_mv03.Test.test_juniper_inactive) ... ok
+test_juniper_ip (test_mv03.Test.test_juniper_ip) ... ok
+test_juniper_ospf (test_mv03.Test.test_juniper_ospf) ... ok
+test_juniper_route (test_mv03.Test.test_juniper_route) ... ok
+test_juniper_ssh (test_mv03.Test.test_juniper_ssh) ... ok
+test_no_fake_absence (test_mv03.Test.test_no_fake_absence) ... ok
+test_samples (test_mv03.Test.test_samples) ... ok
+test_secrets (test_mv03.Test.test_secrets) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.915s
+
+OK

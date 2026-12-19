@@ -1,0 +1,88 @@
+{
+  "fortigate-compliant": {
+    "counts": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "before": {
+      "PASS": 9,
+      "UNKNOWN": 42,
+      "MANUAL": 13
+    },
+    "unknown_reasons": {
+      "ABSENCE_NOT_ATTESTED": 11,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 4,
+      "EVALUATOR_NOT_IMPLEMENTED": 11,
+      "INCOMPLETE_CONJUNCTION": 7
+    },
+    "implemented": 40
+  },
+  "fortigate-noncompliant": {
+    "counts": {
+      "UNKNOWN": 42,
+      "FAIL": 9,
+      "MANUAL": 13
+    },
+    "before": {
+      "UNKNOWN": 49,
+      "MANUAL": 13,
+      "FAIL": 2
+    },
+    "unknown_reasons": {
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 9,
+      "EVALUATOR_NOT_IMPLEMENTED": 11,
+      "INCOMPLETE_CONJUNCTION": 16,
+      "ABSENCE_NOT_ATTESTED": 5,
+      "POSITIVE_WITNESS_MISSING": 1
+    },
+    "implemented": 40
+  },
+  "juniper-junos-compliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 111,
+      "PASS": 35
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 139,
+      "PASS": 7
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 83,
+      "LOOPBACK_INVENTORY_NOT_ATTESTED": 1,
+      "SNMP_INVENTORY_NOT_ATTESTED": 3,
+      "POSITIVE_WITNESS_MISSING": 9,
+      "ABSENCE_NOT_ATTESTED": 11,
+      "SYSLOG_HOST_WITNESS_MISSING": 1,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1,
+      "NTP_INVENTORY_NOT_ATTESTED": 1
+    },
+    "implemented": 63
+  },
+  "juniper-junos-noncompliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 128,
+      "PASS": 2,
+      "FAIL": 16
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 139,
+      "FAIL": 7
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 83,
+      "POSITIVE_WITNESS_MISSING": 24,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 15,
+      "ABSENCE_NOT_ATTESTED": 2,
+      "SYSLOG_HOST_WITNESS_MISSING": 2,
+      "INCOMPLETE_CONJUNCTION": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1
+    },
+    "implemented": 63
+  }
+}

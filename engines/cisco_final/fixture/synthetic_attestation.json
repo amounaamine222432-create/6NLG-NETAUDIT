@@ -1,0 +1,25 @@
+{
+  "snapshot_sha256": "b416f4744c559cff2f38b37b40fdc7b58af804a5224e0ec342df4e8e8d0a277c",
+  "reviewer": "SYNTHETIC_LAB_PROFILE_NOT_INDEPENDENTLY_VERIFIED",
+  "evidence_reference": "lab_policy.json + synthetic SHOW fixtures; conditional only",
+  "verified_inventory": [],
+  "verified_scope": {
+    "tty": false,
+    "snmp_disabled": true,
+    "aaa_remote": false,
+    "tftp": false,
+    "urpf": true
+  },
+  "approved_exceptions": [
+    "1.1.5",
+    "1.2.8",
+    "1.5.5",
+    "1.5.6",
+    "1.5.7",
+    "1.5.8",
+    "1.5.9",
+    "1.5.10",
+    "2.4.2",
+    "2.4.4"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "native_strict": {
+    "FAIL": 1,
+    "NOT_APPLICABLE": 0,
+    "PASS": 33,
+    "UNKNOWN": 53
+  },
+  "native_conditional": {
+    "FAIL": 10,
+    "NOT_APPLICABLE": 15,
+    "PASS": 49,
+    "UNKNOWN": 13
+  },
+  "synthetic_native": {
+    "FAIL": 1,
+    "NOT_APPLICABLE": 10,
+    "PASS": 34,
+    "UNKNOWN": 42
+  },
+  "target_remaining": 0,
+  "target_total": 14,
+  "warning": "Synthetic scope and operational data; supplemental report is not native or independently verified compliance."
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "cis_id": "1.1.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.5",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.6",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.8",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.9",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.10",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.1.11",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.1",
+    "priority": "HIGH",
+    "issue": "Privilège local implicite versus commande explicite",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.2",
+    "priority": "HIGH",
+    "issue": "Défaut transport selon ligne/version",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.5",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.6",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.8",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.9",
+    "priority": "HIGH",
+    "issue": "Distinction avec 1.2.10",
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.10",
+    "priority": "HIGH",
+    "issue": "Distinction avec 1.2.9 et preuve show line",
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.2.11",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.3.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.3.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.3.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.4.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.4.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.4.3",
+    "priority": "HIGH",
+    "issue": "Couverture des utilisateurs et collection vide",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.1",
+    "priority": "HIGH",
+    "issue": "État agent versus nécessité métier",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.5",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.6",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.8",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.9",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "1.5.10",
+    "priority": "HIGH",
+    "issue": "Inventaire SNMPv3 invisible dans running-config; taille AES",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.1.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.1.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.1.3",
+    "priority": "HIGH",
+    "issue": "Preuve RSA opérationnelle",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.1.4",
+    "priority": "HIGH",
+    "issue": null,
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.1.5",
+    "priority": "HIGH",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.1.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.2",
+    "priority": "HIGH",
+    "issue": "Exceptions de plateforme CDP",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.5",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.6",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.1.8",
+    "priority": "HIGH",
+    "issue": "Portée PAD",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.1",
+    "priority": "HIGH",
+    "issue": "Divergence CIS/Cisco logging on",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.2",
+    "priority": "HIGH",
+    "issue": "Taille versus activation du tampon",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.3",
+    "priority": "HIGH",
+    "issue": null,
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.5",
+    "priority": "HIGH",
+    "issue": "Divergence CIS/Cisco et seuil exact 6 versus 7",
+    "status": "CISCO_RECHECKED_SCOPE_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.6",
+    "priority": "HIGH",
+    "issue": "Format horodatage implicite",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.2.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.3.1.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.3.1.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.3.1.3",
+    "priority": "HIGH",
+    "issue": "Couverture des clés de confiance",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.3.1.4",
+    "priority": "HIGH",
+    "issue": "Dépendance aux clés de confiance versus critère CIS",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.3.2",
+    "priority": "HIGH",
+    "issue": "PASS structurel versus preuve opérationnelle",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.4.1",
+    "priority": "HIGH",
+    "issue": "Sens de Loopback unique",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.4.2",
+    "priority": "HIGH",
+    "issue": "Type Loopback et couverture AAA",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.4.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "2.4.4",
+    "priority": "HIGH",
+    "issue": "Exception TFTP et preuve usage",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.1.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.1.3",
+    "priority": "HIGH",
+    "issue": "Exception métier Tunnel distincte du CIS",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.1.4",
+    "priority": "HIGH",
+    "issue": "Périmètre uRPF et mode rx/any",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.5",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.6",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.7",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.8",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.1.9",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.2.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.2.2",
+    "priority": "HIGH",
+    "issue": "Couverture des interfaces OSPF",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.3.1",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.3.2",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.3.3",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.3.4",
+    "priority": "NORMAL",
+    "issue": null,
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.3.5",
+    "priority": "HIGH",
+    "issue": "Mode text versus activation RIP",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  },
+  {
+    "cis_id": "3.3.4.1",
+    "priority": "HIGH",
+    "issue": "Portée des peer-groups BGP",
+    "status": "PRIOR_SOURCE_REVIEW_PENDING",
+    "required": "Vérifier procédure CIS originale, source Cisco, plateforme/release et portée; approuver séparément."
+  }
+]

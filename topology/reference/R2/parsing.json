@@ -1,0 +1,2096 @@
+{
+  "nodes": {
+    "1": {
+      "line": 1,
+      "text": "version 15.4",
+      "indent": 0,
+      "parent": null,
+      "root": 1,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "2": {
+      "line": 2,
+      "text": "hostname R2",
+      "indent": 0,
+      "parent": null,
+      "root": 2,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "4": {
+      "line": 4,
+      "text": "aaa new-model",
+      "indent": 0,
+      "parent": null,
+      "root": 4,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "5": {
+      "line": 5,
+      "text": "aaa authentication login default local",
+      "indent": 0,
+      "parent": null,
+      "root": 5,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "6": {
+      "line": 6,
+      "text": "aaa authentication enable default enable",
+      "indent": 0,
+      "parent": null,
+      "root": 6,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "7": {
+      "line": 7,
+      "text": "aaa authorization exec default local",
+      "indent": 0,
+      "parent": null,
+      "root": 7,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "8": {
+      "line": 8,
+      "text": "service password-encryption",
+      "indent": 0,
+      "parent": null,
+      "root": 8,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "9": {
+      "line": 9,
+      "text": "security passwords min-length 12",
+      "indent": 0,
+      "parent": null,
+      "root": 9,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "10": {
+      "line": 10,
+      "text": "service timestamps debug datetime msec",
+      "indent": 0,
+      "parent": null,
+      "root": 10,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "11": {
+      "line": 11,
+      "text": "service timestamps log datetime msec",
+      "indent": 0,
+      "parent": null,
+      "root": 11,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "12": {
+      "line": 12,
+      "text": "ip domain-name netaudit.example",
+      "indent": 0,
+      "parent": null,
+      "root": 12,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "13": {
+      "line": 13,
+      "text": "ip ssh version 2",
+      "indent": 0,
+      "parent": null,
+      "root": 13,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "14": {
+      "line": 14,
+      "text": "ip ssh time-out 60",
+      "indent": 0,
+      "parent": null,
+      "root": 14,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "15": {
+      "line": 15,
+      "text": "ip ssh authentication-retries 2",
+      "indent": 0,
+      "parent": null,
+      "root": 15,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "16": {
+      "line": 16,
+      "text": "no ip http server",
+      "indent": 0,
+      "parent": null,
+      "root": 16,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "17": {
+      "line": 17,
+      "text": "no ip http secure-server",
+      "indent": 0,
+      "parent": null,
+      "root": 17,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "18": {
+      "line": 18,
+      "text": "no ip source-route",
+      "indent": 0,
+      "parent": null,
+      "root": 18,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "19": {
+      "line": 19,
+      "text": "no service tcp-small-servers",
+      "indent": 0,
+      "parent": null,
+      "root": 19,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "20": {
+      "line": 20,
+      "text": "no service udp-small-servers",
+      "indent": 0,
+      "parent": null,
+      "root": 20,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "21": {
+      "line": 21,
+      "text": "no service finger",
+      "indent": 0,
+      "parent": null,
+      "root": 21,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "22": {
+      "line": 22,
+      "text": "no ip bootp server",
+      "indent": 0,
+      "parent": null,
+      "root": 22,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "23": {
+      "line": 23,
+      "text": "no service pad",
+      "indent": 0,
+      "parent": null,
+      "root": 23,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "24": {
+      "line": 24,
+      "text": "logging buffered 16384 informational",
+      "indent": 0,
+      "parent": null,
+      "root": 24,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "25": {
+      "line": 25,
+      "text": "logging host 192.0.2.100",
+      "indent": 0,
+      "parent": null,
+      "root": 25,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "26": {
+      "line": 26,
+      "text": "logging trap informational",
+      "indent": 0,
+      "parent": null,
+      "root": 26,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "27": {
+      "line": 27,
+      "text": "logging on",
+      "indent": 0,
+      "parent": null,
+      "root": 27,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "28": {
+      "line": 28,
+      "text": "logging console critical",
+      "indent": 0,
+      "parent": null,
+      "root": 28,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "29": {
+      "line": 29,
+      "text": "logging source-interface Loopback0",
+      "indent": 0,
+      "parent": null,
+      "root": 29,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "30": {
+      "line": 30,
+      "text": "ntp source Loopback0",
+      "indent": 0,
+      "parent": null,
+      "root": 30,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "31": {
+      "line": 31,
+      "text": "no snmp-server",
+      "indent": 0,
+      "parent": null,
+      "root": 31,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "32": {
+      "line": 32,
+      "text": "service tcp-keepalives-in",
+      "indent": 0,
+      "parent": null,
+      "root": 32,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "33": {
+      "line": 33,
+      "text": "service tcp-keepalives-out",
+      "indent": 0,
+      "parent": null,
+      "root": 33,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "34": {
+      "line": 34,
+      "text": "no service dhcp",
+      "indent": 0,
+      "parent": null,
+      "root": 34,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "35": {
+      "line": 35,
+      "text": "no ip identd",
+      "indent": 0,
+      "parent": null,
+      "root": 35,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "36": {
+      "line": 36,
+      "text": "username lab-audit privilege 1 secret 0 __ADMIN_SECRET_PRESENT__",
+      "indent": 0,
+      "parent": null,
+      "root": 36,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "37": {
+      "line": 37,
+      "text": "ntp server 192.0.2.101",
+      "indent": 0,
+      "parent": null,
+      "root": 37,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "39": {
+      "line": 39,
+      "text": "ip access-list standard MGMT",
+      "indent": 0,
+      "parent": null,
+      "root": 39,
+      "family": "acl_standard",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        40,
+        41
+      ],
+      "text_present": null
+    },
+    "40": {
+      "line": 40,
+      "text": "10 permit 192.0.2.0 0.0.0.255",
+      "indent": 1,
+      "parent": 39,
+      "root": 39,
+      "family": "acl_standard",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "41": {
+      "line": 41,
+      "text": "20 deny any log",
+      "indent": 1,
+      "parent": 39,
+      "root": 39,
+      "family": "acl_standard",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "43": {
+      "line": 43,
+      "text": "ip access-list extended EDGE",
+      "indent": 0,
+      "parent": null,
+      "root": 43,
+      "family": "acl_extended",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        44,
+        45
+      ],
+      "text_present": null
+    },
+    "44": {
+      "line": 44,
+      "text": "10 deny tcp any any eq 22",
+      "indent": 1,
+      "parent": 43,
+      "root": 43,
+      "family": "acl_extended",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "45": {
+      "line": 45,
+      "text": "20 permit ip any any",
+      "indent": 1,
+      "parent": 43,
+      "root": 43,
+      "family": "acl_extended",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "47": {
+      "line": 47,
+      "text": "interface GigabitEthernet0/0",
+      "indent": 0,
+      "parent": null,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "text_present": null
+    },
+    "48": {
+      "line": 48,
+      "text": "description LINK-R1",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "49": {
+      "line": 49,
+      "text": "ip address 10.0.12.2 255.255.255.252",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "50": {
+      "line": 50,
+      "text": "no ip redirects",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "51": {
+      "line": 51,
+      "text": "no ip proxy-arp",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "52": {
+      "line": 52,
+      "text": "no ip unreachables",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "53": {
+      "line": 53,
+      "text": "ip ospf network point-to-point",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "54": {
+      "line": 54,
+      "text": "ip ospf 1 area 0",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "55": {
+      "line": 55,
+      "text": "ip access-group EDGE in",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "56": {
+      "line": 56,
+      "text": "no shutdown",
+      "indent": 1,
+      "parent": 47,
+      "root": 47,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "58": {
+      "line": 58,
+      "text": "interface GigabitEthernet0/1",
+      "indent": 0,
+      "parent": null,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "text_present": null
+    },
+    "59": {
+      "line": 59,
+      "text": "description LINK-R3",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "60": {
+      "line": 60,
+      "text": "ip address 10.0.23.1 255.255.255.252",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "61": {
+      "line": 61,
+      "text": "no ip redirects",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "62": {
+      "line": 62,
+      "text": "no ip proxy-arp",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "63": {
+      "line": 63,
+      "text": "no ip unreachables",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "64": {
+      "line": 64,
+      "text": "ip ospf network point-to-point",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "65": {
+      "line": 65,
+      "text": "ip ospf 1 area 0",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "66": {
+      "line": 66,
+      "text": "ip access-group EDGE in",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "67": {
+      "line": 67,
+      "text": "no shutdown",
+      "indent": 1,
+      "parent": 58,
+      "root": 58,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "69": {
+      "line": 69,
+      "text": "interface Loopback0",
+      "indent": 0,
+      "parent": null,
+      "root": 69,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        70,
+        71
+      ],
+      "text_present": null
+    },
+    "70": {
+      "line": 70,
+      "text": "ip address 10.255.0.2 255.255.255.255",
+      "indent": 1,
+      "parent": 69,
+      "root": 69,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "71": {
+      "line": 71,
+      "text": "ip ospf 1 area 0",
+      "indent": 1,
+      "parent": 69,
+      "root": 69,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "73": {
+      "line": 73,
+      "text": "interface GigabitEthernet1/0",
+      "indent": 0,
+      "parent": null,
+      "root": 73,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        74,
+        75
+      ],
+      "text_present": null
+    },
+    "74": {
+      "line": 74,
+      "text": "no ip address",
+      "indent": 1,
+      "parent": 73,
+      "root": 73,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "75": {
+      "line": 75,
+      "text": "shutdown",
+      "indent": 1,
+      "parent": 73,
+      "root": 73,
+      "family": "interfaces",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "77": {
+      "line": 77,
+      "text": "router ospf 1",
+      "indent": 0,
+      "parent": null,
+      "root": 77,
+      "family": "ospf",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        78,
+        79
+      ],
+      "text_present": null
+    },
+    "78": {
+      "line": 78,
+      "text": "router-id 10.255.0.2",
+      "indent": 1,
+      "parent": 77,
+      "root": 77,
+      "family": "ospf",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "79": {
+      "line": 79,
+      "text": "passive-interface Loopback0",
+      "indent": 1,
+      "parent": 77,
+      "root": 77,
+      "family": "ospf",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "81": {
+      "line": 81,
+      "text": "line console 0",
+      "indent": 0,
+      "parent": null,
+      "root": 81,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        82,
+        83
+      ],
+      "text_present": null
+    },
+    "82": {
+      "line": 82,
+      "text": "exec-timeout 5 0",
+      "indent": 1,
+      "parent": 81,
+      "root": 81,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "83": {
+      "line": 83,
+      "text": "login authentication default",
+      "indent": 1,
+      "parent": 81,
+      "root": 81,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "85": {
+      "line": 85,
+      "text": "line vty 0 4",
+      "indent": 0,
+      "parent": null,
+      "root": 85,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "text_present": null
+    },
+    "86": {
+      "line": 86,
+      "text": "access-class MGMT in",
+      "indent": 1,
+      "parent": 85,
+      "root": 85,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "87": {
+      "line": 87,
+      "text": "exec-timeout 5 0",
+      "indent": 1,
+      "parent": 85,
+      "root": 85,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "88": {
+      "line": 88,
+      "text": "login authentication default",
+      "indent": 1,
+      "parent": 85,
+      "root": 85,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "89": {
+      "line": 89,
+      "text": "transport input ssh",
+      "indent": 1,
+      "parent": 85,
+      "root": 85,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "91": {
+      "line": 91,
+      "text": "line vty 5 15",
+      "indent": 0,
+      "parent": null,
+      "root": 91,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [
+        92,
+        93,
+        94,
+        95
+      ],
+      "text_present": null
+    },
+    "92": {
+      "line": 92,
+      "text": "access-class MGMT in",
+      "indent": 1,
+      "parent": 91,
+      "root": 91,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "93": {
+      "line": 93,
+      "text": "exec-timeout 5 0",
+      "indent": 1,
+      "parent": 91,
+      "root": 91,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "94": {
+      "line": 94,
+      "text": "login authentication default",
+      "indent": 1,
+      "parent": 91,
+      "root": 91,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "95": {
+      "line": 95,
+      "text": "transport input ssh",
+      "indent": 1,
+      "parent": 91,
+      "root": 91,
+      "family": "services",
+      "kind": "command",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    },
+    "97": {
+      "line": 97,
+      "text": "end",
+      "indent": 0,
+      "parent": null,
+      "root": 97,
+      "family": "other",
+      "kind": "footer",
+      "end_line": null,
+      "children": [],
+      "text_present": null
+    }
+  },
+  "records": {
+    "4": {
+      "rule": "services_aaa_on",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 4,
+      "root_line": 4,
+      "family": "services",
+      "context_lines": []
+    },
+    "5": {
+      "rule": "admin_authentication_login",
+      "values": {
+        "name": "default",
+        "methods": "local"
+      },
+      "source_line": 5,
+      "root_line": 5,
+      "family": "services",
+      "context_lines": []
+    },
+    "6": {
+      "rule": "admin_authentication_enable",
+      "values": {
+        "name": "default",
+        "methods": "enable"
+      },
+      "source_line": 6,
+      "root_line": 6,
+      "family": "services",
+      "context_lines": []
+    },
+    "7": {
+      "rule": "admin_authorization_exec",
+      "values": {
+        "name": "default",
+        "methods": "local"
+      },
+      "source_line": 7,
+      "root_line": 7,
+      "family": "services",
+      "context_lines": []
+    },
+    "36": {
+      "rule": "services_user",
+      "values": {
+        "username": "lab-audit",
+        "privilege": 1,
+        "credential_type": "secret",
+        "credential_format": "0"
+      },
+      "source_line": 36,
+      "root_line": 36,
+      "family": "services",
+      "context_lines": []
+    },
+    "8": {
+      "rule": "services_password_encryption_on",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 8,
+      "root_line": 8,
+      "family": "services",
+      "context_lines": []
+    },
+    "9": {
+      "rule": "catalogue_password_minimum",
+      "values": {
+        "length": 12
+      },
+      "source_line": 9,
+      "root_line": 9,
+      "family": "services",
+      "context_lines": []
+    },
+    "13": {
+      "rule": "services_ssh_version",
+      "values": {
+        "version": "2"
+      },
+      "source_line": 13,
+      "root_line": 13,
+      "family": "services",
+      "context_lines": []
+    },
+    "16": {
+      "rule": "services_http_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 16,
+      "root_line": 16,
+      "family": "services",
+      "context_lines": []
+    },
+    "17": {
+      "rule": "services_https_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 17,
+      "root_line": 17,
+      "family": "services",
+      "context_lines": []
+    },
+    "81": {
+      "rule": "services_line",
+      "values": {
+        "name": "console 0"
+      },
+      "source_line": 81,
+      "root_line": 81,
+      "family": "services",
+      "context_lines": []
+    },
+    "85": {
+      "rule": "services_line",
+      "values": {
+        "name": "vty 0 4"
+      },
+      "source_line": 85,
+      "root_line": 85,
+      "family": "services",
+      "context_lines": []
+    },
+    "91": {
+      "rule": "services_line",
+      "values": {
+        "name": "vty 5 15"
+      },
+      "source_line": 91,
+      "root_line": 91,
+      "family": "services",
+      "context_lines": []
+    },
+    "89": {
+      "rule": "services_transport",
+      "values": {
+        "transports": "ssh"
+      },
+      "source_line": 89,
+      "root_line": 85,
+      "family": "services",
+      "context_lines": [
+        85
+      ]
+    },
+    "95": {
+      "rule": "services_transport",
+      "values": {
+        "transports": "ssh"
+      },
+      "source_line": 95,
+      "root_line": 91,
+      "family": "services",
+      "context_lines": [
+        91
+      ]
+    },
+    "82": {
+      "rule": "services_timeout",
+      "values": {
+        "minutes": 5,
+        "seconds": 0
+      },
+      "source_line": 82,
+      "root_line": 81,
+      "family": "services",
+      "context_lines": [
+        81
+      ]
+    },
+    "87": {
+      "rule": "services_timeout",
+      "values": {
+        "minutes": 5,
+        "seconds": 0
+      },
+      "source_line": 87,
+      "root_line": 85,
+      "family": "services",
+      "context_lines": [
+        85
+      ]
+    },
+    "93": {
+      "rule": "services_timeout",
+      "values": {
+        "minutes": 5,
+        "seconds": 0
+      },
+      "source_line": 93,
+      "root_line": 91,
+      "family": "services",
+      "context_lines": [
+        91
+      ]
+    },
+    "86": {
+      "rule": "services_access_class",
+      "values": {
+        "acl": "MGMT",
+        "direction": "in"
+      },
+      "source_line": 86,
+      "root_line": 85,
+      "family": "services",
+      "context_lines": [
+        85
+      ]
+    },
+    "92": {
+      "rule": "services_access_class",
+      "values": {
+        "acl": "MGMT",
+        "direction": "in"
+      },
+      "source_line": 92,
+      "root_line": 91,
+      "family": "services",
+      "context_lines": [
+        91
+      ]
+    },
+    "83": {
+      "rule": "services_login",
+      "values": {
+        "method": "authentication default"
+      },
+      "source_line": 83,
+      "root_line": 81,
+      "family": "services",
+      "context_lines": [
+        81
+      ]
+    },
+    "88": {
+      "rule": "services_login",
+      "values": {
+        "method": "authentication default"
+      },
+      "source_line": 88,
+      "root_line": 85,
+      "family": "services",
+      "context_lines": [
+        85
+      ]
+    },
+    "94": {
+      "rule": "services_login",
+      "values": {
+        "method": "authentication default"
+      },
+      "source_line": 94,
+      "root_line": 91,
+      "family": "services",
+      "context_lines": [
+        91
+      ]
+    },
+    "14": {
+      "rule": "admin_ssh_timeout",
+      "values": {
+        "seconds": 60
+      },
+      "source_line": 14,
+      "root_line": 14,
+      "family": "services",
+      "context_lines": []
+    },
+    "15": {
+      "rule": "admin_ssh_retries",
+      "values": {
+        "retries": 2
+      },
+      "source_line": 15,
+      "root_line": 15,
+      "family": "services",
+      "context_lines": []
+    },
+    "12": {
+      "rule": "services_domain",
+      "values": {
+        "domain": "netaudit.example"
+      },
+      "source_line": 12,
+      "root_line": 12,
+      "family": "services",
+      "context_lines": []
+    },
+    "25": {
+      "rule": "services_logging",
+      "values": {
+        "address": "192.0.2.100"
+      },
+      "source_line": 25,
+      "root_line": 25,
+      "family": "services",
+      "context_lines": []
+    },
+    "26": {
+      "rule": "services_logging_trap",
+      "values": {
+        "severity": "informational"
+      },
+      "source_line": 26,
+      "root_line": 26,
+      "family": "services",
+      "context_lines": []
+    },
+    "29": {
+      "rule": "services_logging_source",
+      "values": {
+        "interface": "Loopback0"
+      },
+      "source_line": 29,
+      "root_line": 29,
+      "family": "services",
+      "context_lines": []
+    },
+    "10": {
+      "rule": "services_timestamp",
+      "values": {
+        "category": "debug",
+        "format": "datetime",
+        "options": "msec"
+      },
+      "source_line": 10,
+      "root_line": 10,
+      "family": "services",
+      "context_lines": []
+    },
+    "11": {
+      "rule": "services_timestamp",
+      "values": {
+        "category": "log",
+        "format": "datetime",
+        "options": "msec"
+      },
+      "source_line": 11,
+      "root_line": 11,
+      "family": "services",
+      "context_lines": []
+    },
+    "27": {
+      "rule": "services_logging_on",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 27,
+      "root_line": 27,
+      "family": "services",
+      "context_lines": []
+    },
+    "24": {
+      "rule": "services_logging_buffered_severity",
+      "values": {
+        "size": 16384,
+        "severity": "informational"
+      },
+      "source_line": 24,
+      "root_line": 24,
+      "family": "services",
+      "context_lines": []
+    },
+    "28": {
+      "rule": "services_console_severity",
+      "values": {
+        "severity": "critical",
+        "enabled": true
+      },
+      "source_line": 28,
+      "root_line": 28,
+      "family": "services",
+      "context_lines": []
+    },
+    "18": {
+      "rule": "services_source_route_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 18,
+      "root_line": 18,
+      "family": "services",
+      "context_lines": []
+    },
+    "37": {
+      "rule": "services_ntp",
+      "values": {
+        "address": "192.0.2.101"
+      },
+      "source_line": 37,
+      "root_line": 37,
+      "family": "services",
+      "context_lines": []
+    },
+    "30": {
+      "rule": "services_ntp_source",
+      "values": {
+        "source": "Loopback0"
+      },
+      "source_line": 30,
+      "root_line": 30,
+      "family": "services",
+      "context_lines": []
+    },
+    "31": {
+      "rule": "admin_snmp_disable",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 31,
+      "root_line": 31,
+      "family": "services",
+      "context_lines": []
+    },
+    "2": {
+      "rule": "services_hostname",
+      "values": {
+        "hostname": "R2"
+      },
+      "source_line": 2,
+      "root_line": 2,
+      "family": "services",
+      "context_lines": []
+    },
+    "22": {
+      "rule": "services_global_bootp_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 22,
+      "root_line": 22,
+      "family": "services",
+      "context_lines": []
+    },
+    "34": {
+      "rule": "services_global_dhcp_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 34,
+      "root_line": 34,
+      "family": "services",
+      "context_lines": []
+    },
+    "35": {
+      "rule": "services_global_identd_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 35,
+      "root_line": 35,
+      "family": "services",
+      "context_lines": []
+    },
+    "32": {
+      "rule": "services_global_keepalives_in_on",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 32,
+      "root_line": 32,
+      "family": "services",
+      "context_lines": []
+    },
+    "33": {
+      "rule": "services_global_keepalives_out_on",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 33,
+      "root_line": 33,
+      "family": "services",
+      "context_lines": []
+    },
+    "23": {
+      "rule": "services_global_pad_off",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 23,
+      "root_line": 23,
+      "family": "services",
+      "context_lines": []
+    },
+    "1": {
+      "rule": "services_version",
+      "values": {
+        "version": "15.4"
+      },
+      "source_line": 1,
+      "root_line": 1,
+      "family": "services",
+      "context_lines": []
+    },
+    "40": {
+      "rule": "acl_standard_0_1_0_0_0",
+      "values": {
+        "sequence": 10,
+        "action": "permit",
+        "source": "192.0.2.0 0.0.0.255"
+      },
+      "source_line": 40,
+      "root_line": 39,
+      "family": "acl_standard",
+      "context_lines": [
+        39
+      ]
+    },
+    "41": {
+      "rule": "acl_standard_0_1_0_0_1",
+      "values": {
+        "sequence": 20,
+        "action": "deny",
+        "source": "any",
+        "options": "log"
+      },
+      "source_line": 41,
+      "root_line": 39,
+      "family": "acl_standard",
+      "context_lines": [
+        39
+      ]
+    },
+    "39": {
+      "rule": "acl_header_std",
+      "values": {
+        "name": "MGMT"
+      },
+      "source_line": 39,
+      "root_line": 39,
+      "family": "acl_standard",
+      "context_lines": []
+    },
+    "45": {
+      "rule": "acl_extended_0_1_0_0_0",
+      "values": {
+        "sequence": 20,
+        "action": "permit",
+        "protocol": "ip",
+        "source": "any",
+        "destination": "any"
+      },
+      "source_line": 45,
+      "root_line": 43,
+      "family": "acl_extended",
+      "context_lines": [
+        43
+      ]
+    },
+    "44": {
+      "rule": "acl_extended_0_1_0_1_0",
+      "values": {
+        "sequence": 10,
+        "action": "deny",
+        "protocol": "tcp",
+        "source": "any",
+        "destination": "any",
+        "destination_port": "eq 22"
+      },
+      "source_line": 44,
+      "root_line": 43,
+      "family": "acl_extended",
+      "context_lines": [
+        43
+      ]
+    },
+    "43": {
+      "rule": "acl_header_ext",
+      "values": {
+        "name": "EDGE"
+      },
+      "source_line": 43,
+      "root_line": 43,
+      "family": "acl_extended",
+      "context_lines": []
+    },
+    "47": {
+      "rule": "if_header",
+      "values": {
+        "name": "GigabitEthernet0/0"
+      },
+      "source_line": 47,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": []
+    },
+    "58": {
+      "rule": "if_header",
+      "values": {
+        "name": "GigabitEthernet0/1"
+      },
+      "source_line": 58,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": []
+    },
+    "69": {
+      "rule": "if_header",
+      "values": {
+        "name": "Loopback0"
+      },
+      "source_line": 69,
+      "root_line": 69,
+      "family": "interfaces",
+      "context_lines": []
+    },
+    "73": {
+      "rule": "if_header",
+      "values": {
+        "name": "GigabitEthernet1/0"
+      },
+      "source_line": 73,
+      "root_line": 73,
+      "family": "interfaces",
+      "context_lines": []
+    },
+    "48": {
+      "rule": "if_description",
+      "values": {
+        "value": "LINK-R1"
+      },
+      "source_line": 48,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "59": {
+      "rule": "if_description",
+      "values": {
+        "value": "LINK-R3"
+      },
+      "source_line": 59,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "75": {
+      "rule": "if_shutdown",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 75,
+      "root_line": 73,
+      "family": "interfaces",
+      "context_lines": [
+        73
+      ]
+    },
+    "56": {
+      "rule": "if_no_shutdown",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 56,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "67": {
+      "rule": "if_no_shutdown",
+      "values": {
+        "enabled": true
+      },
+      "source_line": 67,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "49": {
+      "rule": "if_ipv4",
+      "values": {
+        "address": "10.0.12.2",
+        "mask": "255.255.255.252"
+      },
+      "source_line": 49,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "60": {
+      "rule": "if_ipv4",
+      "values": {
+        "address": "10.0.23.1",
+        "mask": "255.255.255.252"
+      },
+      "source_line": 60,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "70": {
+      "rule": "if_ipv4",
+      "values": {
+        "address": "10.255.0.2",
+        "mask": "255.255.255.255"
+      },
+      "source_line": 70,
+      "root_line": 69,
+      "family": "interfaces",
+      "context_lines": [
+        69
+      ]
+    },
+    "74": {
+      "rule": "if_no_ipv4",
+      "values": {
+        "empty": true
+      },
+      "source_line": 74,
+      "root_line": 73,
+      "family": "interfaces",
+      "context_lines": [
+        73
+      ]
+    },
+    "55": {
+      "rule": "if_acl4",
+      "values": {
+        "acl": "EDGE",
+        "direction": "in"
+      },
+      "source_line": 55,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "66": {
+      "rule": "if_acl4",
+      "values": {
+        "acl": "EDGE",
+        "direction": "in"
+      },
+      "source_line": 66,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "54": {
+      "rule": "if_ospf2",
+      "values": {
+        "process": "1",
+        "area": "0"
+      },
+      "source_line": 54,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "65": {
+      "rule": "if_ospf2",
+      "values": {
+        "process": "1",
+        "area": "0"
+      },
+      "source_line": 65,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "71": {
+      "rule": "if_ospf2",
+      "values": {
+        "process": "1",
+        "area": "0"
+      },
+      "source_line": 71,
+      "root_line": 69,
+      "family": "interfaces",
+      "context_lines": [
+        69
+      ]
+    },
+    "53": {
+      "rule": "if_ospf_network",
+      "values": {
+        "network_type": "point-to-point"
+      },
+      "source_line": 53,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "64": {
+      "rule": "if_ospf_network",
+      "values": {
+        "network_type": "point-to-point"
+      },
+      "source_line": 64,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "51": {
+      "rule": "if_proxyarp",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 51,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "62": {
+      "rule": "if_proxyarp",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 62,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "50": {
+      "rule": "if_redirects",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 50,
+      "root_line": 47,
+      "family": "interfaces",
+      "context_lines": [
+        47
+      ]
+    },
+    "61": {
+      "rule": "if_redirects",
+      "values": {
+        "enabled": false
+      },
+      "source_line": 61,
+      "root_line": 58,
+      "family": "interfaces",
+      "context_lines": [
+        58
+      ]
+    },
+    "77": {
+      "rule": "ospf_header",
+      "values": {
+        "process": "1"
+      },
+      "source_line": 77,
+      "root_line": 77,
+      "family": "ospf",
+      "context_lines": []
+    },
+    "78": {
+      "rule": "ospf_router_id",
+      "values": {
+        "router_id": "10.255.0.2"
+      },
+      "source_line": 78,
+      "root_line": 77,
+      "family": "ospf",
+      "context_lines": [
+        77
+      ]
+    },
+    "79": {
+      "rule": "ospf_passive",
+      "values": {
+        "interface": "Loopback0"
+      },
+      "source_line": 79,
+      "root_line": 77,
+      "family": "ospf",
+      "context_lines": [
+        77
+      ]
+    }
+  },
+  "official": {
+    "interfaces": [
+      [
+        {
+          "name": "GigabitEthernet0/0",
+          "type": "other",
+          "enabled": true,
+          "parent": null,
+          "lag": null,
+          "lag_id": null,
+          "lag_type": null,
+          "lacp_mode": null,
+          "mtu": null,
+          "mac_address": null,
+          "speed": null,
+          "duplex": null,
+          "description": "LINK-R1",
+          "mode": null,
+          "untagged_vlan": null,
+          "tagged_vlans": [],
+          "ipv4_addresses": [
+            {
+              "ip": "10.0.12.2/30",
+              "ip_address_role": ""
+            }
+          ],
+          "ipv6_addresses": [],
+          "qinq_svlan": null,
+          "vrf": null
+        },
+        {
+          "name": "GigabitEthernet0/1",
+          "type": "other",
+          "enabled": true,
+          "parent": null,
+          "lag": null,
+          "lag_id": null,
+          "lag_type": null,
+          "lacp_mode": null,
+          "mtu": null,
+          "mac_address": null,
+          "speed": null,
+          "duplex": null,
+          "description": "LINK-R3",
+          "mode": null,
+          "untagged_vlan": null,
+          "tagged_vlans": [],
+          "ipv4_addresses": [
+            {
+              "ip": "10.0.23.1/30",
+              "ip_address_role": ""
+            }
+          ],
+          "ipv6_addresses": [],
+          "qinq_svlan": null,
+          "vrf": null
+        },
+        {
+          "name": "Loopback0",
+          "type": "virtual",
+          "enabled": true,
+          "parent": null,
+          "lag": null,
+          "lag_id": null,
+          "lag_type": null,
+          "lacp_mode": null,
+          "mtu": null,
+          "mac_address": null,
+          "speed": null,
+          "duplex": null,
+          "description": "",
+          "mode": null,
+          "untagged_vlan": null,
+          "tagged_vlans": [],
+          "ipv4_addresses": [
+            {
+              "ip": "10.255.0.2/32",
+              "ip_address_role": "loopback"
+            }
+          ],
+          "ipv6_addresses": [],
+          "qinq_svlan": null,
+          "vrf": null
+        },
+        {
+          "name": "GigabitEthernet1/0",
+          "type": "other",
+          "enabled": false,
+          "parent": null,
+          "lag": null,
+          "lag_id": null,
+          "lag_type": null,
+          "lacp_mode": null,
+          "mtu": null,
+          "mac_address": null,
+          "speed": null,
+          "duplex": null,
+          "description": "",
+          "mode": null,
+          "untagged_vlan": null,
+          "tagged_vlans": [],
+          "ipv4_addresses": [],
+          "ipv6_addresses": [],
+          "qinq_svlan": null,
+          "vrf": null
+        }
+      ]
+    ],
+    "vrfs": [
+      []
+    ],
+    "bgp_asns": [
+      []
+    ],
+    "nat_static": [
+      [
+        {}
+      ]
+    ]
+  },
+  "ambiguous_lines": []
+}

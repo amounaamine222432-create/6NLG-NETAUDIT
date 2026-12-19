@@ -1,0 +1,18 @@
+{
+  "status": "P6C_INCOMPLETE_OR_FINDINGS",
+  "checks": {
+    "preflight": false,
+    "unit_tests": true,
+    "joint_synthetic": false,
+    "ndts_regression": true,
+    "cis_regression": true
+  },
+  "errors": {
+    "preflight": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/p6c_gate_test/preflight.rc'"
+  },
+  "qualification": "Targeted joint synthetic execution + separate historical replays. Not universal CIS/NDTS compliance, not live IOS, not blind independent qualification.",
+  "catalog_controls": 200,
+  "automated_controls": 197,
+  "manual_controls": 3,
+  "test_provenance": "Gate fixture check using archived WSL P6-A+ and P6-B outputs, current local smoke, and deliberately absent raw preflight; not a fresh replay."
+}

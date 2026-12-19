@@ -1,0 +1,48 @@
+<group name="services_ntp_prefer*" method="table" functions="set(True, prefer)">
+{{ source_line | DIGIT | to_int }} ntp server {{ address }} prefer
+</group>
+
+<group name="services_ntp*" method="table">
+{{ source_line | DIGIT | to_int }} ntp server {{ address }}
+</group>
+
+<group name="services_ntp_vrf_prefer*" method="table" functions="set(True, prefer)">
+{{ source_line | DIGIT | to_int }} ntp server vrf {{ vrf }} {{ address }} prefer
+</group>
+
+<group name="services_ntp_vrf*" method="table">
+{{ source_line | DIGIT | to_int }} ntp server vrf {{ vrf }} {{ address }}
+</group>
+
+<group name="services_ntp_source*" method="table">
+{{ source_line | DIGIT | to_int }} ntp source {{ source }}
+</group>
+
+<group name="services_ntp_auth_on*" method="table" functions="set(True, enabled)">
+{{ source_line | DIGIT | to_int }} ntp authenticate
+</group>
+
+<group name="services_ntp_auth_off*" method="table" functions="set(False, enabled)">
+{{ source_line | DIGIT | to_int }} no ntp authenticate
+</group>
+
+<group name="services_ntp_auth_key*" method="table" functions="set(True, configured)">
+{{ source_line | DIGIT | to_int }} ntp authentication-key {{ key_id | DIGIT | to_int }} {{ algorithm }} __ADMIN_SECRET_PRESENT__
+</group>
+
+<group name="services_ntp_trusted_key*" method="table">
+{{ source_line | DIGIT | to_int }} ntp trusted-key {{ key_id | DIGIT | to_int }}
+</group>
+
+<group name="services_ntp_trusted_key_remove*" method="table" functions="set(True, removed)">
+{{ source_line | DIGIT | to_int }} no ntp trusted-key {{ key_id | DIGIT | to_int }}
+</group>
+
+<group name="services_ntp_server_key*" method="table">
+{{ source_line | DIGIT | to_int }} ntp server {{ address }} key {{ key_id | DIGIT | to_int }}
+</group>
+
+<group name="services_ntp_server_key_prefer*" method="table" functions="set(True, prefer)">
+{{ source_line | DIGIT | to_int }} ntp server {{ address }} key {{ key_id | DIGIT | to_int }} prefer
+</group>
+

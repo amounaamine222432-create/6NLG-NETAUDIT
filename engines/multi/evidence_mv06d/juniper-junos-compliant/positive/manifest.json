@@ -1,0 +1,13 @@
+{
+  "schema": "netaudit.evidence.v1",
+  "mode": "LAB_SYNTHETIC",
+  "vendor": "juniper",
+  "software_version": "23.2R1.13",
+  "device_id": "lab-juniper-junos-compliant",
+  "config_sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+  "collected_at": "2026-12-16T18:00:00Z",
+  "reviewed_at": "2026-12-16T18:01:00Z",
+  "reviewer_id": "lab-synthetic",
+  "observations_file": "observations.json",
+  "observations_sha256": "2ed573a7d1bd9c8cd2ae98cb69685446f779051dc414a6ab9ec4ae287dcbffb7"
+}

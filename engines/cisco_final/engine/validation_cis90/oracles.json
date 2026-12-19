@@ -1,0 +1,614 @@
+{
+  "description": "Vérité terrain externe à valider manuellement ; null = non évalué.",
+  "benchmark": "CIS Cisco IOS 15 v4.1.1",
+  "automated_ids": [
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.1.4",
+    "1.1.5",
+    "1.1.6",
+    "1.1.7",
+    "1.1.8",
+    "1.1.9",
+    "1.1.10",
+    "1.1.11",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3",
+    "1.2.4",
+    "1.2.5",
+    "1.2.6",
+    "1.2.7",
+    "1.2.8",
+    "1.2.9",
+    "1.2.10",
+    "1.2.11",
+    "1.3.1",
+    "1.3.2",
+    "1.3.3",
+    "1.4.1",
+    "1.4.2",
+    "1.4.3",
+    "1.5.1",
+    "1.5.2",
+    "1.5.3",
+    "1.5.4",
+    "1.5.5",
+    "1.5.6",
+    "1.5.7",
+    "1.5.8",
+    "1.5.9",
+    "1.5.10",
+    "2.1.1.1.1",
+    "2.1.1.1.2",
+    "2.1.1.1.3",
+    "2.1.1.1.4",
+    "2.1.1.1.5",
+    "2.1.1.2",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6",
+    "2.1.7",
+    "2.1.8",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3",
+    "2.2.4",
+    "2.2.5",
+    "2.2.6",
+    "2.2.7",
+    "2.3.1.1",
+    "2.3.1.2",
+    "2.3.1.3",
+    "2.3.1.4",
+    "2.3.2",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "3.1.1",
+    "3.1.3",
+    "3.1.4",
+    "3.3.1.1",
+    "3.3.1.2",
+    "3.3.1.3",
+    "3.3.1.4",
+    "3.3.1.5",
+    "3.3.1.6",
+    "3.3.1.7",
+    "3.3.1.8",
+    "3.3.1.9",
+    "3.3.2.1",
+    "3.3.2.2",
+    "3.3.3.1",
+    "3.3.3.2",
+    "3.3.3.3",
+    "3.3.3.4",
+    "3.3.3.5",
+    "3.3.4.1"
+  ],
+  "manual_ids": [
+    "3.1.2",
+    "3.2.1",
+    "3.2.2"
+  ],
+  "cases": [
+    {
+      "file": "001_BENCHMARK_ACL_01.cfg",
+      "family": "ACL",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "002_BENCHMARK_ACL_02.cfg",
+      "family": "ACL",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "003_BENCHMARK_ACL_03.cfg",
+      "family": "ACL",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "004_BENCHMARK_ACL_04.cfg",
+      "family": "ACL",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "005_BENCHMARK_ACL_05.cfg",
+      "family": "ACL",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "006_BENCHMARK_BGP_01.cfg",
+      "family": "BGP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "007_BENCHMARK_BGP_02.cfg",
+      "family": "BGP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "008_BENCHMARK_BGP_03.cfg",
+      "family": "BGP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "009_BENCHMARK_BGP_04.cfg",
+      "family": "BGP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "010_BENCHMARK_BGP_05.cfg",
+      "family": "BGP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "011_BENCHMARK_DHCP_01.cfg",
+      "family": "DHCP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "012_BENCHMARK_DHCP_02.cfg",
+      "family": "DHCP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "013_BENCHMARK_DHCP_03.cfg",
+      "family": "DHCP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "014_BENCHMARK_DHCP_04.cfg",
+      "family": "DHCP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "015_BENCHMARK_DHCP_05.cfg",
+      "family": "DHCP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "016_BENCHMARK_EIGRP_01.cfg",
+      "family": "EIGRP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "017_BENCHMARK_EIGRP_02.cfg",
+      "family": "EIGRP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "018_BENCHMARK_EIGRP_03.cfg",
+      "family": "EIGRP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "019_BENCHMARK_EIGRP_04.cfg",
+      "family": "EIGRP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "020_BENCHMARK_EIGRP_05.cfg",
+      "family": "EIGRP",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "021_BENCHMARK_MIXED_01.cfg",
+      "family": "MIXED",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "022_BENCHMARK_MIXED_02.cfg",
+      "family": "MIXED",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "023_BENCHMARK_MIXED_03.cfg",
+      "family": "MIXED",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "024_BENCHMARK_MIXED_04.cfg",
+      "family": "MIXED",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "025_BENCHMARK_MIXED_05.cfg",
+      "family": "MIXED",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "026_BENCHMARK_NAT_01.cfg",
+      "family": "NAT",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "027_BENCHMARK_NAT_02.cfg",
+      "family": "NAT",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "028_BENCHMARK_NAT_03.cfg",
+      "family": "NAT",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "029_BENCHMARK_NAT_04.cfg",
+      "family": "NAT",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "030_BENCHMARK_NAT_05.cfg",
+      "family": "NAT",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "031_BENCHMARK_OSPF_01.cfg",
+      "family": "OSPF",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "032_BENCHMARK_OSPF_02.cfg",
+      "family": "OSPF",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "033_BENCHMARK_OSPF_03.cfg",
+      "family": "OSPF",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "034_BENCHMARK_OSPF_04.cfg",
+      "family": "OSPF",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "035_BENCHMARK_OSPF_05.cfg",
+      "family": "OSPF",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "036_BENCHMARK_POLICY_01.cfg",
+      "family": "POLICY",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "037_BENCHMARK_POLICY_02.cfg",
+      "family": "POLICY",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "038_BENCHMARK_POLICY_03.cfg",
+      "family": "POLICY",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "039_BENCHMARK_POLICY_04.cfg",
+      "family": "POLICY",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "040_BENCHMARK_POLICY_05.cfg",
+      "family": "POLICY",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "041_BENCHMARK_STATIC_01.cfg",
+      "family": "STATIC",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "042_BENCHMARK_STATIC_02.cfg",
+      "family": "STATIC",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "043_BENCHMARK_STATIC_03.cfg",
+      "family": "STATIC",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "044_BENCHMARK_STATIC_04.cfg",
+      "family": "STATIC",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "045_BENCHMARK_STATIC_05.cfg",
+      "family": "STATIC",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "046_BENCHMARK_VLAN_VRF_01.cfg",
+      "family": "VLAN",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "047_BENCHMARK_VLAN_VRF_02.cfg",
+      "family": "VLAN",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "048_BENCHMARK_VLAN_VRF_03.cfg",
+      "family": "VLAN",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "049_BENCHMARK_VLAN_VRF_04.cfg",
+      "family": "VLAN",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "050_BENCHMARK_VLAN_VRF_05.cfg",
+      "family": "VLAN",
+      "scenario": "existing_benchmark",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "051_AAA_POSITIVE.cfg",
+      "family": "AAA",
+      "scenario": "positive",
+      "expected": {
+        "1.1.1": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "052_AAA_CONTRARY.cfg",
+      "family": "AAA",
+      "scenario": "contrary",
+      "expected": {
+        "1.1.1": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "053_SSH_POSITIVE.cfg",
+      "family": "SSH",
+      "scenario": "positive",
+      "expected": {
+        "2.1.1.2": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "054_SSH_CONTRARY.cfg",
+      "family": "SSH",
+      "scenario": "contrary",
+      "expected": {
+        "2.1.1.2": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "055_VTY_POSITIVE.cfg",
+      "family": "VTY",
+      "scenario": "positive",
+      "expected": {
+        "1.2.2": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "056_VTY_CONTRARY.cfg",
+      "family": "VTY",
+      "scenario": "contrary",
+      "expected": {
+        "1.2.2": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "057_SNMP_POSITIVE.cfg",
+      "family": "SNMP",
+      "scenario": "positive",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "058_SNMP_CONTRARY.cfg",
+      "family": "SNMP",
+      "scenario": "contrary",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "059_NTP_POSITIVE.cfg",
+      "family": "NTP",
+      "scenario": "positive",
+      "expected": {
+        "2.3.1.1": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "060_NTP_CONTRARY.cfg",
+      "family": "NTP",
+      "scenario": "contrary",
+      "expected": {
+        "2.3.1.1": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "061_LOGGING_POSITIVE.cfg",
+      "family": "LOGGING",
+      "scenario": "positive",
+      "expected": {
+        "2.2.1": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "062_LOGGING_CONTRARY.cfg",
+      "family": "LOGGING",
+      "scenario": "contrary",
+      "expected": {
+        "2.2.1": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "063_IP_SERVICES_POSITIVE.cfg",
+      "family": "IP_SERVICES",
+      "scenario": "positive",
+      "expected": {
+        "3.1.1": "PASS"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "064_IP_SERVICES_CONTRARY.cfg",
+      "family": "IP_SERVICES",
+      "scenario": "contrary",
+      "expected": {
+        "3.1.1": "FAIL"
+      },
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "065_EIGRP_POSITIVE.cfg",
+      "family": "EIGRP",
+      "scenario": "positive",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "066_EIGRP_CONTRARY.cfg",
+      "family": "EIGRP",
+      "scenario": "contrary",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "067_OSPF_POSITIVE.cfg",
+      "family": "OSPF",
+      "scenario": "positive",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "068_OSPF_CONTRARY.cfg",
+      "family": "OSPF",
+      "scenario": "contrary",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "069_BGP_POSITIVE.cfg",
+      "family": "BGP",
+      "scenario": "positive",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    },
+    {
+      "file": "070_BGP_CONTRARY.cfg",
+      "family": "BGP",
+      "scenario": "contrary",
+      "expected": {},
+      "notes": "Oracles historiques ciblés à vérifier humainement ; compléter les autres règles."
+    }
+  ]
+}

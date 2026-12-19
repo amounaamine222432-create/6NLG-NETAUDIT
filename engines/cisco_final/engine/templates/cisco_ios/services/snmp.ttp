@@ -1,0 +1,58 @@
+<group name="services_snmp_community*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server community {{ community_token }} {{ access }} {{ acl }}
+</group>
+
+<group name="services_snmp_community_simple*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server community {{ community_token }} {{ access }}
+</group>
+
+<group name="services_snmp_host*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server host {{ address }} version {{ version }} {{ _ignore_ }}
+</group>
+
+<group name="services_snmp_host_simple*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server host {{ address }} {{ _ignore_ }}
+</group>
+
+<group name="services_snmp_traps_on*" method="table" functions="set(True, enabled)">
+{{ source_line | DIGIT | to_int }} snmp-server enable traps snmp
+</group>
+
+<group name="services_snmp_traps_off*" method="table" functions="set(False, enabled)">
+{{ source_line | DIGIT | to_int }} no snmp-server enable traps snmp
+</group>
+
+<group name="services_snmp_group_v3*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server group {{ name }} v3 {{ security_level }}
+</group>
+
+<group name="services_snmp_location*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server location {{ value | ORPHRASE }}
+</group>
+
+<group name="services_snmp_contact*" method="table">
+{{ source_line | DIGIT | to_int }} snmp-server contact {{ value | ORPHRASE }}
+</group>
+
+<group name="catalogue_ifindex*" method="table" functions="set(True, enabled)">
+{{ source_line | DIGIT | to_int }} snmp ifmib ifindex persist
+</group>
+
+
+<!-- LOT7_CIS90_SUPPORT_V1 -->
+<group name="admin_snmp_disable*" method="table" functions="set(False, enabled)">
+{{ source_line | DIGIT | to_int }} no snmp-server
+</group>
+<group name="admin_snmp_user_aes*" method="table" functions="set(True, configured)">
+{{ source_line | DIGIT | to_int }} snmp-server user {{ username }} {{ group_reference }} v3 auth {{ auth_algorithm }} __ADMIN_SECRET_PRESENT__ priv {{ privacy_algorithm }} {{ privacy_bits | DIGIT | to_int }} __ADMIN_SECRET_PRESENT__
+</group>
+<group name="admin_snmp_user_other*" method="table" functions="set(True, configured)">
+{{ source_line | DIGIT | to_int }} snmp-server user {{ username }} {{ group_reference }} v3 auth {{ auth_algorithm }} __ADMIN_SECRET_PRESENT__ priv {{ privacy_algorithm }} __ADMIN_SECRET_PRESENT__
+</group>
+
+<group name="services_snmp_traps_on_typed*" method="table" functions="set(True, enabled)">
+{{ source_line | DIGIT | to_int }} snmp-server enable traps snmp {{ trap_types | ORPHRASE }}
+</group>
+<group name="services_snmp_traps_off_typed*" method="table" functions="set(False, enabled)">
+{{ source_line | DIGIT | to_int }} no snmp-server enable traps snmp {{ trap_types | ORPHRASE }}
+</group>

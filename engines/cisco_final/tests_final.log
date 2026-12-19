@@ -1,0 +1,43 @@
+test_acl_missing (test_snmp_lab_final.SNMP.test_acl_missing) ... ok
+test_acl_pass (test_snmp_lab_final.SNMP.test_acl_pass) ... ok
+test_acl_unsupported (test_snmp_lab_final.SNMP.test_acl_unsupported) ... ok
+test_acl_wrong_scope (test_snmp_lab_final.SNMP.test_acl_wrong_scope) ... ok
+test_active_v2 (test_snmp_lab_final.SNMP.test_active_v2) ... ok
+test_conflict (test_snmp_lab_final.SNMP.test_conflict) ... ok
+test_disabled (test_snmp_lab_final.SNMP.test_disabled) ... ok
+test_host_and_traps (test_snmp_lab_final.SNMP.test_host_and_traps) ... ok
+test_mixed (test_snmp_lab_final.SNMP.test_mixed) ... ok
+test_native (test_snmp_lab_final.SNMP.test_native) ... ok
+test_no_completeness (test_snmp_lab_final.SNMP.test_no_completeness) ... ok
+test_no_inventory (test_snmp_lab_final.SNMP.test_no_inventory) ... ok
+test_no_scope (test_snmp_lab_final.SNMP.test_no_scope) ... ok
+test_unused_active (test_snmp_lab_final.SNMP.test_unused_active) ... ok
+test_v3_conflict (test_snmp_lab_final.SNMP.test_v3_conflict) ... ok
+test_v3_hidden_users (test_snmp_lab_final.SNMP.test_v3_hidden_users) ... ok
+test_v3_only (test_snmp_lab_final.SNMP.test_v3_only) ... ok
+test_v3_unknown_aes (test_snmp_lab_final.SNMP.test_v3_unknown_aes) ... ok
+test_v3_weak (test_snmp_lab_final.SNMP.test_v3_weak) ... ok
+test_bad_digest (test_lab_native.Lab.test_bad_digest) ... ok
+test_bad_policy (test_lab_native.Lab.test_bad_policy) ... ok
+test_counts (test_lab_native.Lab.test_counts) ... ok
+test_labels (test_lab_native.Lab.test_labels) ... ok
+test_no_mixed_evidence (test_lab_native.Lab.test_no_mixed_evidence) ... ok
+test_no_partial (test_lab_native.Lab.test_no_partial) ... ok
+test_not_synthetic (test_lab_native.Lab.test_not_synthetic) ... ok
+test_strict_preserved (test_lab_native.Lab.test_strict_preserved) ... ok
+test_disabled_conflict (test_snmp_acl_conditional.SNMPACLTests.test_disabled_conflict) ... ok
+test_duplicate_definition (test_snmp_acl_conditional.SNMPACLTests.test_duplicate_definition) ... ok
+test_empty_acl (test_snmp_acl_conditional.SNMPACLTests.test_empty_acl) ... ok
+test_missing_definition (test_snmp_acl_conditional.SNMPACLTests.test_missing_definition) ... ok
+test_missing_reference (test_snmp_acl_conditional.SNMPACLTests.test_missing_reference) ... ok
+test_multiple_communities (test_snmp_acl_conditional.SNMPACLTests.test_multiple_communities) ... ok
+test_no_communities (test_snmp_acl_conditional.SNMPACLTests.test_no_communities) ... ok
+test_no_mutation (test_snmp_acl_conditional.SNMPACLTests.test_no_mutation) ... ok
+test_partial (test_snmp_acl_conditional.SNMPACLTests.test_partial) ... ok
+test_policy_not_inferred (test_snmp_acl_conditional.SNMPACLTests.test_policy_not_inferred) ... ok
+test_valid (test_snmp_acl_conditional.SNMPACLTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.840s
+
+OK

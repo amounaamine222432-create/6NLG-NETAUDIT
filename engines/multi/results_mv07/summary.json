@@ -1,0 +1,56 @@
+{
+  "status": "PARTIAL_BLOCKED_CISCO",
+  "juniper_fortinet": "PASS_SOFTWARE_FIXTURES",
+  "cisco_ios_ndts_vpn": "NOT_RUN_SOURCE_MISSING",
+  "mixed_topologies": "EXCLUDED",
+  "real_equipment": "NOT_VALIDATED",
+  "static_evaluations": 484,
+  "mv06d_artifacts_identical": 16,
+  "wsl_archive_compared": true,
+  "matrix": [
+    {
+      "sample": "fortigate-compliant",
+      "vendor": "fortinet",
+      "PASS": 46,
+      "FAIL": 0,
+      "NA": 3,
+      "UNKNOWN": 2,
+      "MANUAL": 13,
+      "total": 64,
+      "status": "PASS_SOFTWARE_FIXTURE"
+    },
+    {
+      "sample": "fortigate-noncompliant",
+      "vendor": "fortinet",
+      "PASS": 2,
+      "FAIL": 40,
+      "NA": 0,
+      "UNKNOWN": 9,
+      "MANUAL": 13,
+      "total": 64,
+      "status": "PASS_SOFTWARE_FIXTURE"
+    },
+    {
+      "sample": "juniper-junos-compliant",
+      "vendor": "juniper",
+      "PASS": 96,
+      "FAIL": 3,
+      "NA": 39,
+      "UNKNOWN": 8,
+      "MANUAL": 32,
+      "total": 178,
+      "status": "PASS_SOFTWARE_FIXTURE"
+    },
+    {
+      "sample": "juniper-junos-noncompliant",
+      "vendor": "juniper",
+      "PASS": 16,
+      "FAIL": 36,
+      "NA": 30,
+      "UNKNOWN": 64,
+      "MANUAL": 32,
+      "total": 178,
+      "status": "PASS_SOFTWARE_FIXTURE"
+    }
+  ]
+}

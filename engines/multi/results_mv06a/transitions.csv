@@ -1,0 +1,57 @@
+sample,comparison,id,title,before,after,reason,detail
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.11,Ensure CDN is enabled for improved GUI performance,UNKNOWN,PASS,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.13,Ensure Hostname is Not Displayed On Login GUI,UNKNOWN,PASS,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-compliant,same_input_engine,TMA-FORTIGATE-2.1.5,Ensure hostname is set,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Configured hostname does not match factory candidate patterns
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-2.1.5,Ensure hostname is set,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Configured hostname does not match factory candidate patterns
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.7,Disable USB Firmware and configuration installation,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.8,Disable static keys for TLS,UNKNOWN,PASS,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.9,Enable Global Strong Encryption,UNKNOWN,PASS,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-2.3.2,Allow only trusted hosts in SNMPv3,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,"Every enumerated SNMPv3 user has concrete notification hosts; source criterion only, not GET access proof"
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-2.3.3,Disable SNMPv3 Query Per User,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every enumerated SNMPv3 user explicitly disables queries
+fortigate-compliant,same_input_engine,TMA-FORTIGATE-2.4.2,Ensure all the login accounts having specific trusted hosts enabled,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,All enumerated system admin accounts have a specific IPv4 trusthost1; no runtime or IPv6 proof
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-2.4.2,Ensure all the login accounts having specific trusted hosts enabled,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,All enumerated system admin accounts have a specific IPv4 trusthost1; no runtime or IPv6 proof
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.4.6,Apply Local-in Policies,UNKNOWN,PASS,EXPLICIT_LOCAL_IN_POLICY_SOURCE_CRITERION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.5.1,Ensure High Availability configuration is enabled,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-2.5.4,Ensure High Availability Group-ID is configured,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-3.2,"Ensure that policies do not use ""ALL"" as Service",UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every active accept rule uses only enumerated built-in services; explicit action/status; no ALL or custom groups
+fortigate-compliant,same_input_engine,TMA-FORTIGATE-3.4,Ensure logging is enabled on all firewall policies,UNKNOWN,FAIL,LAB_MV06A_DOCUMENTED_DEFAULT,At least one implicit policy logging flag omitted; documented default disable
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-3.4,Ensure logging is enabled on all firewall policies,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,All enumerated policies and both implicit-deny flags log all sessions; not delivery evidence
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-4.1.1,Detect Botnet connections,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.1,Ensure Antivirus Definition Push Updates are Configured,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.4,Enable AI /heuristic based malware detection,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.5,Enable grayware detection on antivirus,UNKNOWN,PASS,EXPLICIT_CONJUNCTION,
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-4.3.1,Enable Botnet C&C Domain Blocking DNS Filter,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-4.3.3,Apply DNS Filter Security Profile to Policies,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-4.5.2,Block applications running on non-default ports,UNKNOWN,PASS,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-6.1.1,Apply a Trusted Signed Certificate for VPN Portal,UNKNOWN,NA,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,SSL VPN explicitly disabled in synthetic scope; not a claim about other VPN types
+fortigate-compliant,enriched_engine,TMA-FORTIGATE-6.1.2,Enable Limited TLS Versions for SSL VPN,UNKNOWN,NA,LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE,SSL VPN explicitly disabled in synthetic scope; not a claim about other VPN types
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-1.1,Ensure DNS server is configured,UNKNOWN,PASS,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.1,Ensure 'Pre-Login Banner' is set,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.11,Ensure CDN is enabled for improved GUI performance,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.12,Ensure single CPU core overloaded event is logged,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.13,Ensure Hostname is Not Displayed On Login GUI,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.2,Ensure 'Post-Login-Banner' is set,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.4,Ensure correct system time is configured through NTP,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.7,Disable USB Firmware and configuration installation,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.8,Disable static keys for TLS,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.1.9,Enable Global Strong Encryption,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_CRITERION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.2.2,Ensure administrator password retries and lockout time are configured,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.3.1,Ensure only SNMPv3 is enabled,UNKNOWN,FAIL,EXPLICIT_SOURCE_CANDIDATE_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.3.2,Allow only trusted hosts in SNMPv3,UNKNOWN,FAIL,EXPLICIT_FORBIDDEN_SETTING,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.3.3,Disable SNMPv3 Query Per User,UNKNOWN,FAIL,EXPLICIT_FORBIDDEN_SETTING,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.3.4,Enabling SNMP trap for memory usage,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.5.1,Ensure High Availability configuration is enabled,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-2.5.4,Ensure High Availability Group-ID is configured,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.1.1,Detect Botnet connections,UNKNOWN,FAIL,EXPLICIT_SCOPED_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.1,Ensure Antivirus Definition Push Updates are Configured,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.4,Enable AI /heuristic based malware detection,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.5,Enable grayware detection on antivirus,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.2.6,Ensure inline scanning with FortiGuard AI-Based Sandbox Service is enabled,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.3.1,Enable Botnet C&C Domain Blocking DNS Filter,UNKNOWN,FAIL,EXPLICIT_SCOPED_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-4.3.3,Apply DNS Filter Security Profile to Policies,UNKNOWN,FAIL,EXPLICIT_SCOPED_VIOLATION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-6.1.1,Apply a Trusted Signed Certificate for VPN Portal,UNKNOWN,FAIL,EXPLICIT_FORBIDDEN_SETTING,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-6.1.2,Enable Limited TLS Versions for SSL VPN,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-7.2.1,Centralized Logging and Reporting,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-7.3.1,Encrypt Log Transmission to FortiAnalyzer / FortiManager,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-7.3.2,Encrypt Log Transmission to Syslog,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,
+fortigate-noncompliant,enriched_evidence_cd,TMA-FORTIGATE-7.3.3,Encrypt Log Transmission to Syslog,UNKNOWN,FAIL,EXPLICIT_CONJUNCTION,

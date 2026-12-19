@@ -1,0 +1,102 @@
+{
+  "fortigate-compliant": {
+    "counts": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "before": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "unknown_reasons": {
+      "ABSENCE_NOT_ATTESTED": 12,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 4,
+      "INCOMPLETE_CONJUNCTION": 7,
+      "SNMP_COMMUNITY_AND_USER_INVENTORY_NOT_ATTESTED": 1,
+      "LOCAL_IN_POLICY_EFFECTIVENESS_NOT_ATTESTED": 1,
+      "PROFILE_OR_POLICY_WITNESS_REQUIRES_SCOPE": 3,
+      "ISDB_POLICY_ACTION_AND_COVERAGE_NOT_ATTESTED": 1,
+      "PROFILE_WITNESS_MISSING": 3,
+      "AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED": 1
+    },
+    "implemented": 51
+  },
+  "fortigate-noncompliant": {
+    "counts": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "before": {
+      "UNKNOWN": 42,
+      "FAIL": 9,
+      "MANUAL": 13
+    },
+    "unknown_reasons": {
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 9,
+      "INCOMPLETE_CONJUNCTION": 16,
+      "SNMP_COMMUNITY_AND_USER_INVENTORY_NOT_ATTESTED": 1,
+      "ABSENCE_NOT_ATTESTED": 5,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 2,
+      "PROFILE_WITNESS_MISSING": 6,
+      "POSITIVE_WITNESS_MISSING": 1,
+      "AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED": 1
+    },
+    "implemented": 51
+  },
+  "juniper-junos-compliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 108,
+      "PASS": 38
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 111,
+      "PASS": 35
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 51,
+      "SUBCRITERION_WITNESS_ONLY": 3,
+      "ABSENCE_NOT_ATTESTED": 26,
+      "LOOPBACK_INVENTORY_NOT_ATTESTED": 1,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 10,
+      "SNMP_INVENTORY_NOT_ATTESTED": 3,
+      "POSITIVE_WITNESS_MISSING": 9,
+      "SYSLOG_HOST_WITNESS_MISSING": 1,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 1,
+      "USER_INVENTORY_NOT_ATTESTED": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1,
+      "NTP_INVENTORY_NOT_ATTESTED": 1
+    },
+    "implemented": 95
+  },
+  "juniper-junos-noncompliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 126,
+      "PASS": 2,
+      "FAIL": 18
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 128,
+      "PASS": 2,
+      "FAIL": 16
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 51,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 16,
+      "ABSENCE_NOT_ATTESTED": 15,
+      "POSITIVE_WITNESS_MISSING": 24,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 15,
+      "SYSLOG_HOST_WITNESS_MISSING": 2,
+      "INCOMPLETE_CONJUNCTION": 1,
+      "USER_INVENTORY_NOT_ATTESTED": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1
+    },
+    "implemented": 95
+  }
+}

@@ -1,0 +1,7 @@
+# MV-04-FINAL — lot partiel, pas une clôture CIS
+Extension additive de MV04PP, sur les YAML sources archivés (CIS Juniper 2.1.0 / FortiGate 7.4.x 1.0.1 annoncés par le dépôt). 158 candidats (114 Juniper, 44 Fortinet), 10 diagnostics seuls (3 Juniper, 7 Fortinet), 29 non implémentés Juniper. 45 manuels source inchangés. Les candidats peuvent être partiels, les tests ne démontrent pas une couverture normative exhaustive. Pas de modification de Cisco, NDTS, mv03 ou du schéma IR. Les listes d'algorithmes sont des critères historiques du catalogue, notamment 3DES dans 6.10.1.6, PAS une recommandation de sécurité actuelle. Les verdicts sont candidats; aucune conformité officielle attestée. Les cas de routage par voisin, inventaires, applicabilité, politiques, secrets et matériels nécessitent des preuves supplémentaires. Les exemples sont synthétiques, même si leurs noms contiennent compliant.
+
+Attention : le YAML Juniper 2.1 indique que CIS marque le contrôle manuel, mais le catalogue externe l'automatise; cette classification n'a pas été corrigée sans le PDF officiel. Ce contrôle reste non implémenté.
+
+## Rejeu
+`bash run_mv04final.sh` (Python avec jsonschema et dépendances du paquet précédent). 74 tests locaux passés. Le script produit quatre IR, diagnostics, audits JSON/CSV, summary.json et pending.csv (39 contrôles sans évaluateur candidat). L'archive WSL est créée dans Downloads si disponible. Les anciennes campagnes restent incluses pour traçabilité. Pas de collecte en direct. Aucune donnée opérationnelle nouvelle.

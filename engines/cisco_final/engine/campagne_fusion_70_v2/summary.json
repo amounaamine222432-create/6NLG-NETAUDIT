@@ -1,0 +1,34 @@
+{
+  "structural_only": false,
+  "manifest_sha256": "d098c3ea12d967580b63ab81485d7fba8a356d052da6508273ec588085ce75d4",
+  "cases": 70,
+  "status_counts": {
+    "PASS": 59,
+    "BLOCKED": 5,
+    "UNSPLITTABLE": 6
+  },
+  "potential_comparisons": 12180,
+  "executed_comparisons": 10266,
+  "strict_matches": 5133,
+  "conditional_matches": 5133,
+  "na_reference_disagreements": 0,
+  "na_oracle_disagreements": 0,
+  "na_oracle_covered": 15,
+  "na_total": 967,
+  "unknown_total": 2911,
+  "transitions_initial_strict_to_merged_conditional": {
+    "PASS -> PASS": 172,
+    "UNKNOWN -> FAIL": 772,
+    "UNKNOWN -> PASS": 280,
+    "UNKNOWN -> UNKNOWN": 2911,
+    "UNKNOWN -> NOT_APPLICABLE": 967,
+    "FAIL -> FAIL": 31
+  },
+  "limitations": [
+    "Reference is the same engine, not independent ground truth.",
+    "Completeness/defaults only from archived scenario manifest; initial fragment always partial.",
+    "One contiguous split per configuration; blocked/unsplittable cases are not successes.",
+    "N/A disagreements with targeted oracles are flags, not proof of universal correctness.",
+    "No artificial N/A or UNKNOWN changes."
+  ]
+}

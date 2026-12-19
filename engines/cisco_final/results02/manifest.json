@@ -1,0 +1,53 @@
+{
+  "release": "1.0.0",
+  "input_kind": "ir",
+  "input_sha256": "7896d655ee62be7f79e1fb8a488e12a7da2e7faef4df54678715206cc36fd1f0",
+  "reports": {
+    "partial": {
+      "strict": {
+        "FAIL": 5,
+        "NOT_APPLICABLE": 0,
+        "PASS": 26,
+        "UNKNOWN": 56
+      },
+      "conditional": {
+        "FAIL": 5,
+        "NOT_APPLICABLE": 0,
+        "PASS": 26,
+        "UNKNOWN": 56
+      },
+      "conditional_changes": 0
+    },
+    "complete": {
+      "strict": {
+        "FAIL": 5,
+        "NOT_APPLICABLE": 0,
+        "PASS": 26,
+        "UNKNOWN": 56
+      },
+      "conditional": {
+        "FAIL": 20,
+        "NOT_APPLICABLE": 24,
+        "PASS": 43,
+        "UNKNOWN": 0
+      },
+      "conditional_changes": 56
+    }
+  },
+  "files": {
+    "complete.csv": "20798bc16a6ef879f30f6568cc4a8840f4732074bb8ea73143ea8d1c07301f17",
+    "complete.html": "08b8207c1adfc6c1e98eb131fa6e527da673e59483a15b9756f8d8b14f5032d3",
+    "complete.json": "a0cd4e697a3fc818bea1803281c64dadd6dae62919b4198f890b9619f4d18d04",
+    "partial.csv": "81a886e0f82c1d30afc3094049aad2a65e08d274b9194de57482feffa95330df",
+    "partial.html": "3fe2735297efe67de8e8962a6ce9f2fb4b30e049c6dd45bb415797f2e825550b",
+    "partial.json": "14046856302fcee8210c6b8596237a1b64aba1c6fd60e1bc4d71059b57aa9717"
+  },
+  "lab_profile_sha256": "ced82488da84507b8dbbd4dac7a760114757d5d723bac35e3b62a7debea73618",
+  "limitations": [
+    "Synthetic lab results, when enabled, are conditional only and are not independent compliance evidence.",
+    "Conditional results are not independently verified compliance.",
+    "Completeness and IOS defaults are assumptions unless separately evidenced.",
+    "13 discrepancies remain on the 337 targeted comparisons; 44 historical scenarios were unavailable.",
+    "CIS benchmark v4.1.1 is archived; vendor scope approval remains incomplete."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "release": "1.0.0",
+  "input_kind": "ir",
+  "input_sha256": "5fc0d41b3b06c61d731fd24a5933405798ad687fb687c328465682b431ea444e",
+  "reports": {
+    "partial": {
+      "strict": {
+        "FAIL": 0,
+        "NOT_APPLICABLE": 0,
+        "PASS": 1,
+        "UNKNOWN": 86
+      },
+      "conditional": {
+        "FAIL": 0,
+        "NOT_APPLICABLE": 0,
+        "PASS": 1,
+        "UNKNOWN": 86
+      },
+      "conditional_changes": 0
+    }
+  },
+  "files": {
+    "partial.csv": "985de3ff32d99776c11ba70c984193ce3e84b1fdb868989875093e6cba5e3e4f",
+    "partial.html": "02fc3545744c75a85d3a0a36f7ef804fdabeecbefb4b56d43a8241ef70824dec",
+    "partial.json": "e843b4e3c99e1233ba28f8e53df0eab15827531fb5b774569b7aa98731dbb533"
+  },
+  "limitations": [
+    "Conditional results are not independently verified compliance.",
+    "Completeness and IOS defaults are assumptions unless separately evidenced.",
+    "13 discrepancies remain on the 337 targeted comparisons; 44 historical scenarios were unavailable.",
+    "CIS benchmark v4.1.1 is archived; vendor scope approval remains incomplete."
+  ]
+}

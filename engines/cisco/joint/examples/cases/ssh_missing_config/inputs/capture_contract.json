@@ -1,0 +1,36 @@
+{
+  "schema_version": "netcapture/1",
+  "origin": "SYNTHETIC_FIXTURE",
+  "inventory_profile": "single_chassis_record_per_device",
+  "complete_device_rosters": {
+    "T00": [
+      "R-JOINT-SSH"
+    ]
+  },
+  "captures": [
+    {
+      "path": "snapshots/T00/R-JOINT-SSH/capture0.txt",
+      "device": "R-JOINT-SSH",
+      "snapshot": "T00",
+      "command": "show ip ssh",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "8b5796a6a31c233227a929d675b0980067597dd372e428e0149ed8df92c75808",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    },
+    {
+      "path": "snapshots/T00/R-JOINT-SSH/capture1.txt",
+      "device": "R-JOINT-SSH",
+      "snapshot": "T00",
+      "command": "show inventory",
+      "captured_at": "2026-12-15T10:00:00+01:00",
+      "sha256": "655bd27a6cc7274f16cb34258e29bf71a7d8f401a8de68adb7d8445c7bf4c720",
+      "identity_attested": true,
+      "complete": true,
+      "snapshot_attested": true,
+      "collection_context": {}
+    }
+  ]
+}

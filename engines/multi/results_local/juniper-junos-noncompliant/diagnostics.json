@@ -1,0 +1,159 @@
+{
+  "vendor": "juniper",
+  "source_sha256": "2c85f1a2133ed779430b229bf1b1e1bd51fa101a17818cb112809b55d52c17ee",
+  "parsed_statements": 29,
+  "mapped_field_paths": 16,
+  "mapped_line_numbers": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    17,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "field_sources": {
+    "device.software_version": [
+      2
+    ],
+    "system.identity.hostname": [
+      3
+    ],
+    "system.aaa.local_users": [
+      5,
+      6,
+      7
+    ],
+    "system.management.ssh.enabled": [
+      8,
+      9,
+      10
+    ],
+    "system.management.ssh.version": [
+      9
+    ],
+    "system.management.telnet.enabled": [
+      11
+    ],
+    "system.management.http.enabled": [
+      17
+    ],
+    "system.ntp.servers": [
+      20
+    ],
+    "system.ntp.enabled": [
+      20
+    ],
+    "system.snmp.enabled": [
+      23,
+      24
+    ],
+    "system.snmp.communities": [
+      23,
+      24
+    ],
+    "interfaces.lo0.0.ipv4.addresses": [
+      25
+    ],
+    "interfaces.lo0.1.ipv4.addresses": [
+      26
+    ],
+    "interfaces.fxp0.0.ipv4.addresses": [
+      27
+    ],
+    "routing.bgp.neighbors": [
+      28
+    ],
+    "routing.ospf": [
+      29
+    ]
+  },
+  "parse_issues": [
+    [
+      0,
+      "BGP_LOCAL_AS_UNKNOWN"
+    ]
+  ],
+  "unmapped_statements": [
+    [
+      4,
+      "NO_MAPPING"
+    ],
+    [
+      5,
+      "USER_OPTION"
+    ],
+    [
+      6,
+      "USER_OPTION"
+    ],
+    [
+      8,
+      "SSH_OPTION"
+    ],
+    [
+      10,
+      "SSH_OPTION"
+    ],
+    [
+      12,
+      "NO_MAPPING"
+    ],
+    [
+      13,
+      "NO_MAPPING"
+    ],
+    [
+      14,
+      "NO_MAPPING"
+    ],
+    [
+      15,
+      "NO_MAPPING"
+    ],
+    [
+      16,
+      "NO_MAPPING"
+    ],
+    [
+      18,
+      "NO_MAPPING"
+    ],
+    [
+      19,
+      "NO_MAPPING"
+    ],
+    [
+      21,
+      "NO_MAPPING"
+    ],
+    [
+      22,
+      "NO_MAPPING"
+    ],
+    [
+      28,
+      "BGP_OPTION"
+    ],
+    [
+      30,
+      "NO_MAPPING"
+    ]
+  ],
+  "completeness": "NOT_ATTESTED",
+  "audit_ready": false,
+  "operational_evidence": false,
+  "absence_inference": false,
+  "status": "PARTIAL_MAPPING"
+}

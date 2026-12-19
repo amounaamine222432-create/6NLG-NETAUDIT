@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/data/NETAUDIT_P6_C_JOINT_COMPLETE/qualify_joint.py", line 99, in tamper
+    try:rc=j.audit(argparse.Namespace(root=root,case='ssh_aligned_secure',as_of='2026-12-15T10:05:00+01:00',out=p,cis_python=x.cis_python,local_ir_smoke=False),runtime,P(d2))
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/NETAUDIT_P6_C_JOINT_COMPLETE/joint.py", line 186, in audit
+    run([sys.executable,str(p/'pipeline.py'),'--root',str(frozen),'--case',case,'--as-of',stamp,'--out',str(out/'ndts')],p,env,out/'ndts.log')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/NETAUDIT_P6_C_JOINT_COMPLETE/joint.py", line 55, in run
+    if r.returncode:raise RuntimeError('engine exit '+str(r.returncode)+'; local log: '+str(log))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: engine exit 1; local log: /mnt/data/NETAUDIT_P6_C_JOINT_COMPLETE/reports_local/qualification_final/tampered/ndts.log

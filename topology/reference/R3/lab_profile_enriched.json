@@ -1,0 +1,61 @@
+{
+  "synthetic": true,
+  "snapshot_sha256": "d222dd87eaf0f617f46c958c115ee141fde504da915bb20e6a9ac00d3b1c7b03",
+  "attestation": {
+    "snapshot_sha256": "d222dd87eaf0f617f46c958c115ee141fde504da915bb20e6a9ac00d3b1c7b03",
+    "reviewer": "SYNTHETIC_TRIANGLE_NOT_INDEPENDENTLY_VERIFIED",
+    "evidence_reference": "P6-I frozen synthetic SHOW + proposed scope; LAB no physical AUX per full synthetic show line; uRPF not required on internal triangle per explicit synthetic policy",
+    "verified_inventory": [],
+    "verified_scope": {
+      "tty": false,
+      "snmp_disabled": true,
+      "aaa_remote": false,
+      "tftp": false,
+      "aux": false,
+      "urpf": false
+    },
+    "approved_exceptions": [
+      "1.1.5",
+      "1.2.8",
+      "1.5.5",
+      "1.5.6",
+      "1.5.7",
+      "1.5.8",
+      "1.5.9",
+      "1.5.10",
+      "2.4.2",
+      "2.4.4",
+      "1.2.3",
+      "1.2.6",
+      "1.2.11",
+      "3.1.4"
+    ]
+  },
+  "operational": {
+    "snapshot_sha256": "d222dd87eaf0f617f46c958c115ee141fde504da915bb20e6a9ac00d3b1c7b03",
+    "collected_at": "2026-12-16T11:39:16.242601+00:00",
+    "outputs": {
+      "show version": "Cisco IOS Software, Version 15.4\nR3 uptime is 1 day\n",
+      "show ip ssh": "SSH Enabled - version 2.0\n",
+      "show crypto key mypubkey rsa": "Key name: R3.lab.example\nKey size: 2048 bits\n",
+      "show line": "Tty Typ\n0 CTY\n1 VTY\n2 VTY\n3 VTY\n4 VTY\n5 VTY\n6 VTY\n7 VTY\n8 VTY\n9 VTY\n10 VTY\n11 VTY\n12 VTY\n13 VTY\n14 VTY\n15 VTY\n16 VTY\n",
+      "show snmp user": "SNMP agent not enabled\n",
+      "show logging": "Syslog logging: enabled\nLogging to 192.0.2.100\n"
+    }
+  },
+  "policy": {
+    "synthetic": true,
+    "management_subnet": "192.0.2.0/24",
+    "urpf_interfaces": [],
+    "snmp_scope": {
+      "synthetic": true,
+      "configuration_complete": true,
+      "required": false,
+      "v3_present": false,
+      "v3_inventory_complete": true,
+      "allowed_sources": [
+        "192.0.2.0/24"
+      ]
+    }
+  }
+}

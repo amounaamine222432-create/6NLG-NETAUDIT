@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "TMA-FORTIGATE-1.1",
+    "title": "Ensure DNS server is configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 1.1 Ensure DNS server is configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      23
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-1.2",
+    "title": "Ensure intra-zone traffic is not always allowed",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 1.2 Ensure intra-zone traffic is not always allowed",
+    "verdict": "NA",
+    "reason": "LAB_CLOSED_STATIC_INVENTORY",
+    "lines": [],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "zones",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [],
+    "evidence_detail": "No zones configured"
+  },
+  {
+    "id": "TMA-FORTIGATE-1.3",
+    "title": "Disable all management related services on WAN port",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 1.3 Disable all management related services on WAN port",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.1",
+    "title": "Ensure 'Pre-Login Banner' is set",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.1 Ensure 'Pre-Login Banner' is set",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      18
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.10",
+    "title": "Ensure management GUI listens on secure TLS version",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.10 Ensure management GUI listens on secure TLS version",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      16
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.11",
+    "title": "Ensure CDN is enabled for improved GUI performance",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.11 Ensure CDN is enabled for improved GUI performance",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      5
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.12",
+    "title": "Ensure single CPU core overloaded event is logged",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.12 Ensure single CPU core overloaded event is logged",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      20
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.13",
+    "title": "Ensure Hostname is Not Displayed On Login GUI",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.13 Ensure Hostname is Not Displayed On Login GUI",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      6
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.2",
+    "title": "Ensure 'Post-Login-Banner' is set",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.2 Ensure 'Post-Login-Banner' is set",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      19
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.3",
+    "title": "Ensure timezone is properly configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.3 Ensure timezone is properly configured",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.4",
+    "title": "Ensure correct system time is configured through NTP",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.4 Ensure correct system time is configured through NTP",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      26
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.5",
+    "title": "Ensure hostname is set",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.5 Ensure hostname is set",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      9
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "hostname",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Configured hostname does not match factory candidate patterns"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.6",
+    "title": "Ensure the latest firmware is installed",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.6 Ensure the latest firmware is installed",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.7",
+    "title": "Disable USB Firmware and configuration installation",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.7 Disable USB Firmware and configuration installation",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      160,
+      161
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.8",
+    "title": "Disable static keys for TLS",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.8 Disable static keys for TLS",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      8
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.1.9",
+    "title": "Enable Global Strong Encryption",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.1.9 Enable Global Strong Encryption",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      7
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.2.1",
+    "title": "Ensure 'Password Policy' is enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.2.1 Ensure 'Password Policy' is enabled",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      29,
+      30,
+      31
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.2.2",
+    "title": "Ensure administrator password retries and lockout time are configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.2.2 Ensure administrator password retries and lockout time are configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      14,
+      15
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.3.1",
+    "title": "Ensure only SNMPv3 is enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.3.1 Ensure only SNMPv3 is enabled",
+    "verdict": "PASS",
+    "reason": "LAB_CLOSED_STATIC_INVENTORY",
+    "lines": [
+      53
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "SNMP_COMMUNITY_AND_USER_INVENTORY_NOT_ATTESTED",
+    "evidence_scope": "snmp",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [],
+    "evidence_detail": "Agent enabled, explicitly empty community block, v3 user present"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.3.2",
+    "title": "Allow only trusted hosts in SNMPv3",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.3.2 Allow only trusted hosts in SNMPv3",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      63
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "snmp",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every enumerated SNMPv3 user has concrete notification hosts; source criterion only, not GET access proof"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.3.3",
+    "title": "Disable SNMPv3 Query Per User",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.3.3 Disable SNMPv3 Query Per User",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      62
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "snmp",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every enumerated SNMPv3 user explicitly disables queries"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.3.4",
+    "title": "Enabling SNMP trap for memory usage",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.3.4 Enabling SNMP trap for memory usage",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      54,
+      55
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.1",
+    "title": "Remove default admin user and create one with other name",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.1 Remove default admin user and create one with other name",
+    "verdict": "PASS",
+    "reason": "LAB_CLOSED_STATIC_INVENTORY",
+    "lines": [
+      47
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "admins",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [],
+    "evidence_detail": "Renamed administrator present; default admin absent"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.2",
+    "title": "Ensure all the login accounts having specific trusted hosts enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.2 Ensure all the login accounts having specific trusted hosts enabled",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      48
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "admins",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "All enumerated system admin accounts have a specific IPv4 trusthost1; no runtime or IPv6 proof"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.3",
+    "title": "Ensure admin accounts with different privileges have their correct profiles assigned",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.3 Ensure admin accounts with different privileges have their correct profiles assigned",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.4",
+    "title": "Ensure Admin idle timeout time is configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.4 Ensure Admin idle timeout time is configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_SOURCE_CANDIDATE_CRITERION",
+    "lines": [
+      13
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.5",
+    "title": "Ensure only encrypted access channels are enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.5 Ensure only encrypted access channels are enabled",
+    "verdict": "PASS",
+    "reason": "LAB_CLOSED_STATIC_INVENTORY",
+    "lines": [
+      37,
+      42
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "interfaces",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [],
+    "evidence_detail": "All enumerated IPv4 allowaccess values exclude HTTP/Telnet; IPv6 and runtime not assessed"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.6",
+    "title": "Apply Local-in Policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.6 Apply Local-in Policies",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_LOCAL_IN_POLICY_SOURCE_CRITERION",
+    "lines": [
+      84,
+      85,
+      88
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04FINAL2_PARTIAL",
+    "instance_observations": [
+      {
+        "instance_index": "1",
+        "verdict": "PASS",
+        "lines": [
+          84,
+          85,
+          88
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.7",
+    "title": "Ensure default Admin ports are changed",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.7 Ensure default Admin ports are changed",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      10,
+      11
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.4.8",
+    "title": "Virtual patching on the local-in management interface",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.4.8 Virtual patching on the local-in management interface",
+    "verdict": "UNKNOWN",
+    "reason": "VIRTUAL_PATCH_LICENSE_DATABASE_AND_SCOPE_REQUIRED",
+    "lines": [],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04FINAL3_PARTIAL",
+    "instance_observations": []
+  },
+  {
+    "id": "TMA-FORTIGATE-2.5.1",
+    "title": "Ensure High Availability configuration is enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.5.1 Ensure High Availability configuration is enabled",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      69
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.5.2",
+    "title": "Ensure \"Monitor Interfaces\" for High Availability devices is enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.5.2 Ensure \"Monitor Interfaces\" for High Availability devices is enabled",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_POSITIVE_WITNESS",
+    "lines": [
+      71
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.5.3",
+    "title": "Ensure HA Reserved Management Interface is configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.5.3 Ensure HA Reserved Management Interface is configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      72,
+      75
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-2.5.4",
+    "title": "Ensure High Availability Group-ID is configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 2.5.4 Ensure High Availability Group-ID is configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      70
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-3.1",
+    "title": "Ensure that unused policies are reviewed regularly",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 3.1 Ensure that unused policies are reviewed regularly",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-3.2",
+    "title": "Ensure that policies do not use \"ALL\" as Service",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 3.2 Ensure that policies do not use \"ALL\" as Service",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      123
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "policy",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every active accept rule uses only enumerated built-in services; explicit action/status; no ALL or custom groups"
+  },
+  {
+    "id": "TMA-FORTIGATE-3.3",
+    "title": "Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 3.3 Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",
+    "verdict": "UNKNOWN",
+    "reason": "ISDB_OBJECTS_POLICY_ORDER_AND_EFFECTIVE_SCOPE_REQUIRED",
+    "lines": [
+      103,
+      111
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04FINAL3_DIAGNOSTIC_ONLY",
+    "instance_observations": []
+  },
+  {
+    "id": "TMA-FORTIGATE-3.4",
+    "title": "Ensure logging is enabled on all firewall policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 3.4 Ensure logging is enabled on all firewall policies",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      106,
+      114,
+      129,
+      176,
+      177
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "log-settings",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "All enumerated policies and both implicit-deny flags log all sessions; not delivery evidence"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.1.1",
+    "title": "Detect Botnet connections",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.1.1 Detect Botnet connections",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      40,
+      118,
+      124,
+      125,
+      166
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "instance_observations": [
+      {
+        "instance_index": "1",
+        "verdict": "PASS",
+        "lines": [
+          40,
+          118,
+          119,
+          122,
+          123,
+          124,
+          125,
+          166
+        ]
+      }
+    ],
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "SCOPE_NOT_ATTESTED",
+    "evidence_scope": "profiles",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.1.2",
+    "title": "Apply IPS Security Profile to Policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.1.2 Apply IPS Security Profile to Policies",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.1",
+    "title": "Ensure Antivirus Definition Push Updates are Configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.1 Ensure Antivirus Definition Push Updates are Configured",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      185,
+      186
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.2",
+    "title": "Apply Antivirus Security Profile to Policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.2 Apply Antivirus Security Profile to Policies",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.3",
+    "title": "Enable Outbreak Prevention Database",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.3 Enable Outbreak Prevention Database",
+    "verdict": "UNKNOWN",
+    "reason": "ABSENCE_NOT_ATTESTED",
+    "lines": [],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.4",
+    "title": "Enable AI /heuristic based malware detection",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.4 Enable AI /heuristic based malware detection",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      190
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.5",
+    "title": "Enable grayware detection on antivirus",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.5 Enable grayware detection on antivirus",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      191
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.6",
+    "title": "Ensure inline scanning with FortiGuard AI-Based Sandbox Service is enabled",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.6 Ensure inline scanning with FortiGuard AI-Based Sandbox Service is enabled",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      80
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.2.7",
+    "title": "Enable CDR for proxy mode on XLSB, OpenOffice, and RTF files",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.2.7 Enable CDR for proxy mode on XLSB, OpenOffice, and RTF files",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.3.1",
+    "title": "Enable Botnet C&C Domain Blocking DNS Filter",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.3.1 Enable Botnet C&C Domain Blocking DNS Filter",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      40,
+      94,
+      118,
+      124,
+      128
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "instance_observations": [
+      {
+        "instance_index": "1",
+        "verdict": "PASS",
+        "lines": [
+          40,
+          94,
+          118,
+          119,
+          122,
+          123,
+          124,
+          128
+        ]
+      }
+    ],
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "SCOPE_NOT_ATTESTED",
+    "evidence_scope": "profiles",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.3.2",
+    "title": "Ensure DNS Filter logs all DNS queries and responses",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.3.2 Ensure DNS Filter logs all DNS queries and responses",
+    "verdict": "PASS",
+    "reason": "LAB_CLOSED_STATIC_INVENTORY",
+    "lines": [
+      95
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "PROFILE_INVENTORY_NOT_ATTESTED",
+    "evidence_scope": "dnsfilter",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [],
+    "evidence_detail": "All enumerated DNS filter profiles configure log-all-domain; application to policy not assessed"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.3.3",
+    "title": "Apply DNS Filter Security Profile to Policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.3.3 Apply DNS Filter Security Profile to Policies",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      40,
+      118,
+      124,
+      128
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "instance_observations": [
+      {
+        "instance_index": "1",
+        "verdict": "PASS",
+        "lines": [
+          40,
+          118,
+          119,
+          122,
+          123,
+          124,
+          128
+        ]
+      }
+    ],
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "SCOPE_NOT_ATTESTED",
+    "evidence_scope": "profiles",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.4.1",
+    "title": "Create a Web Filtering Profile",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.4.1 Create a Web Filtering Profile",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.5.1",
+    "title": "Block high risk categories on Application Control",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.5.1 Block high risk categories on Application Control",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.5.2",
+    "title": "Block applications running on non-default ports",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.5.2 Block applications running on non-default ports",
+    "verdict": "PASS",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      40,
+      118,
+      124,
+      127,
+      171
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "instance_observations": [
+      {
+        "instance_index": "1",
+        "verdict": "PASS",
+        "lines": [
+          40,
+          118,
+          119,
+          122,
+          123,
+          124,
+          127,
+          171
+        ]
+      }
+    ],
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "SCOPE_NOT_ATTESTED",
+    "evidence_scope": "profiles",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "Every applicable enumerated active accept policy explicitly enables UTM and references matching profile; static only"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.5.3",
+    "title": "Ensure all Application Control related traffic is logged",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.5.3 Ensure all Application Control related traffic is logged",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-4.5.4",
+    "title": "Apply Application Control Security Profile to Policies",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 4.5.4 Apply Application Control Security Profile to Policies",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-5.1.1",
+    "title": "Enable Compromised Host Quarantine",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 5.1.1 Enable Compromised Host Quarantine",
+    "verdict": "UNKNOWN",
+    "reason": "AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED",
+    "lines": [
+      146
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04PP_PARTIAL"
+  },
+  {
+    "id": "TMA-FORTIGATE-5.2.1.1",
+    "title": "Ensure Security Fabric is Configured",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 5.2.1.1 Ensure Security Fabric is Configured",
+    "verdict": "MANUAL",
+    "reason": "SOURCE_MANUAL",
+    "lines": [],
+    "implemented": false,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV04_BASE"
+  },
+  {
+    "id": "TMA-FORTIGATE-6.1.1",
+    "title": "Apply a Trusted Signed Certificate for VPN Portal",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 6.1.1 Apply a Trusted Signed Certificate for VPN Portal",
+    "verdict": "NA",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      181
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "vpn",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "SSL VPN explicitly disabled in synthetic scope; not a claim about other VPN types"
+  },
+  {
+    "id": "TMA-FORTIGATE-6.1.2",
+    "title": "Enable Limited TLS Versions for SSL VPN",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 6.1.2 Enable Limited TLS Versions for SSL VPN",
+    "verdict": "NA",
+    "reason": "LAB_MV06A_EXPLICIT_SCOPED_EVIDENCE",
+    "lines": [
+      181
+    ],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV06A",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "INCOMPLETE_CONJUNCTION",
+    "evidence_scope": "vpn",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_detail": "SSL VPN explicitly disabled in synthetic scope; not a claim about other VPN types"
+  },
+  {
+    "id": "TMA-FORTIGATE-7.1.1",
+    "title": "Enable Event Logging",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 7.1.1 Enable Event Logging",
+    "verdict": "PASS",
+    "reason": "LAB_DOCUMENTED_DEFAULT",
+    "lines": [],
+    "implemented": true,
+    "qualification": "LAB_SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "MV05CD",
+    "previous_verdict": "UNKNOWN",
+    "previous_reason": "ABSENCE_NOT_ATTESTED",
+    "evidence_scope": "eventfilter",
+    "evidence_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+    "evidence_defaults": [
+      {
+        "vendor": "fortinet",
+        "version": "7.4.3",
+        "path": "log eventfilter/*",
+        "value": "enable",
+        "rule": "7.1.1",
+        "source": "https://docs.fortinet.com/document/fortigate/7.4.3/cli-reference/320373792/config-log-eventfilter",
+        "source_scope": "Exact release CLI reference; FGT60F single VDOM LAB hypothesis",
+        "fields": [
+          "cifs",
+          "connector",
+          "endpoint",
+          "event",
+          "fortiextender",
+          "ha",
+          "rest-api",
+          "router",
+          "sdwan",
+          "security-rating",
+          "switch-controller",
+          "system",
+          "user",
+          "vpn",
+          "wan-opt",
+          "webproxy",
+          "wireless-activity"
+        ]
+      }
+    ],
+    "evidence_detail": "All documented eventfilter flags enabled; not evidence of delivery or retention"
+  },
+  {
+    "id": "TMA-FORTIGATE-7.2.1",
+    "title": "Centralized Logging and Reporting",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 7.2.1 Centralized Logging and Reporting",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      133
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-7.3.1",
+    "title": "Encrypt Log Transmission to FortiAnalyzer / FortiManager",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 7.3.1 Encrypt Log Transmission to FortiAnalyzer / FortiManager",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      141,
+      142
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-7.3.2",
+    "title": "Encrypt Log Transmission to Syslog",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 7.3.2 Encrypt Log Transmission to Syslog",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      135,
+      136
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  },
+  {
+    "id": "TMA-FORTIGATE-7.3.3",
+    "title": "Encrypt Log Transmission to Syslog",
+    "reference": "CIS FortiGate 7.4.x Benchmark v1.0.1 - 7.3.3 Encrypt Log Transmission to Syslog",
+    "verdict": "PASS",
+    "reason": "EXPLICIT_CONJUNCTION",
+    "lines": [
+      135,
+      136
+    ],
+    "implemented": true,
+    "qualification": "SOURCE_CANDIDATE_ONLY",
+    "evaluation_layer": "STRUCTURED_EXPLICIT_OR_ONE_SIDED"
+  }
+]

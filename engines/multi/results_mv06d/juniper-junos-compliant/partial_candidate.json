@@ -1,0 +1,118 @@
+{
+  "schema": "netaudit.evidence.v1",
+  "mode": "LAB_SYNTHETIC",
+  "vendor": "juniper",
+  "device_id": "lab-juniper-junos-compliant",
+  "config_sha256": "0218d913c2d98594a6d4e3e3faf05e68f96bb28089d0ed803bc7703d4a7e8402",
+  "observations_sha256": "72db8ff81b1a94dfecae3a2f1193b0ebebcb46cb99966fca7421323058dae2e5",
+  "reviewed_at": "2026-12-16T18:01:00Z",
+  "reviewer_id": "lab-synthetic",
+  "actual_verdicts_unchanged": true,
+  "evidence_truth_independently_verified": false,
+  "results": [
+    {
+      "id": "TMA-JUNIPER-JUNOS-2.1",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "filter_inventory_complete"
+      ],
+      "evidence_id": "lab-2.1",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-4.9.1",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "ipv6_inventory_complete"
+      ],
+      "evidence_id": "lab-4.9.1",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.14",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "platform_inventory_complete"
+      ],
+      "evidence_id": "lab-6.14",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.23",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "hardware_inventory_complete"
+      ],
+      "evidence_id": "lab-6.23",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.3.2",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "aaa_inventory_complete"
+      ],
+      "evidence_id": "lab-6.3.2",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.4.1",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "hardware_inventory_complete"
+      ],
+      "evidence_id": "lab-6.4.1",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.8.2",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "all_aaa_servers_enumerated"
+      ],
+      "evidence_id": "lab-6.8.2",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-JUNIPER-JUNOS-6.9.1",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "root_policy_review_complete"
+      ],
+      "evidence_id": "lab-6.9.1",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+test_bad_digest (test_lab_native.Lab.test_bad_digest) ... ok
+test_bad_policy (test_lab_native.Lab.test_bad_policy) ... ok
+test_counts (test_lab_native.Lab.test_counts) ... ok
+test_labels (test_lab_native.Lab.test_labels) ... ok
+test_no_mixed_evidence (test_lab_native.Lab.test_no_mixed_evidence) ... ok
+test_no_partial (test_lab_native.Lab.test_no_partial) ... ok
+test_not_synthetic (test_lab_native.Lab.test_not_synthetic) ... ok
+test_strict_preserved (test_lab_native.Lab.test_strict_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.505s
+
+OK

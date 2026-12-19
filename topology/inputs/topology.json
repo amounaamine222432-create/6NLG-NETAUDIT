@@ -1,0 +1,115 @@
+{
+  "devices": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "links": [
+    [
+      [
+        "R1",
+        "GigabitEthernet0/0"
+      ],
+      [
+        "R2",
+        "GigabitEthernet0/0"
+      ]
+    ],
+    [
+      [
+        "R2",
+        "GigabitEthernet0/1"
+      ],
+      [
+        "R3",
+        "GigabitEthernet0/0"
+      ]
+    ],
+    [
+      [
+        "R1",
+        "GigabitEthernet0/1"
+      ],
+      [
+        "R3",
+        "GigabitEthernet0/1"
+      ]
+    ]
+  ],
+  "ports": {
+    "R1": [
+      {
+        "port": "GigabitEthernet0/0",
+        "ip": "10.0.12.1",
+        "peer": "R2",
+        "peer_ip": "10.0.12.2",
+        "net": "10.0.12.0/30",
+        "edge": 12,
+        "peer_port": "GigabitEthernet0/0"
+      },
+      {
+        "port": "GigabitEthernet0/1",
+        "ip": "10.0.13.1",
+        "peer": "R3",
+        "peer_ip": "10.0.13.2",
+        "net": "10.0.13.0/30",
+        "edge": 13,
+        "peer_port": "GigabitEthernet0/1"
+      }
+    ],
+    "R2": [
+      {
+        "port": "GigabitEthernet0/0",
+        "ip": "10.0.12.2",
+        "peer": "R1",
+        "peer_ip": "10.0.12.1",
+        "net": "10.0.12.0/30",
+        "edge": 12,
+        "peer_port": "GigabitEthernet0/0"
+      },
+      {
+        "port": "GigabitEthernet0/1",
+        "ip": "10.0.23.1",
+        "peer": "R3",
+        "peer_ip": "10.0.23.2",
+        "net": "10.0.23.0/30",
+        "edge": 23,
+        "peer_port": "GigabitEthernet0/0"
+      }
+    ],
+    "R3": [
+      {
+        "port": "GigabitEthernet0/0",
+        "ip": "10.0.23.2",
+        "peer": "R2",
+        "peer_ip": "10.0.23.1",
+        "net": "10.0.23.0/30",
+        "edge": 23,
+        "peer_port": "GigabitEthernet0/1"
+      },
+      {
+        "port": "GigabitEthernet0/1",
+        "ip": "10.0.13.2",
+        "peer": "R1",
+        "peer_ip": "10.0.13.1",
+        "net": "10.0.13.0/30",
+        "edge": 13,
+        "peer_port": "GigabitEthernet0/1"
+      }
+    ]
+  },
+  "loopbacks": {
+    "R1": "10.255.0.1",
+    "R2": "10.255.0.2",
+    "R3": "10.255.0.3"
+  },
+  "snapshots": [
+    "T00"
+  ],
+  "origin": "SYNTHETIC_FIXTURE",
+  "anomalies": {
+    "T00": [
+      "R1-R3 redundant physical link, OSPF area mismatch (R1 area 0, R3 area 1), R3 NTP unauthorized, R1 operational SSHv1 drift; R2 SSHv2 nominal"
+    ]
+  }
+}

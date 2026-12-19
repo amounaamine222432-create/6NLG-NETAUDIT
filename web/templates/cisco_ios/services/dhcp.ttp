@@ -1,0 +1,31 @@
+<group name="services_dhcp_excluded_range*" method="table">
+{{ source_line | DIGIT | to_int }} ip dhcp excluded-address {{ start }} {{ end }}
+</group>
+
+<group name="services_dhcp_excluded_single*" method="table">
+{{ source_line | DIGIT | to_int }} ip dhcp excluded-address {{ start }}
+</group>
+
+<group name="services_dhcp_pool*" method="table">
+{{ source_line | DIGIT | to_int }} ip dhcp pool {{ name }}
+</group>
+
+<group name="services_dhcp_network*" method="table">
+{{ source_line | DIGIT | to_int }} network {{ address }} {{ mask }}
+</group>
+
+<group name="services_dhcp_router*" method="table">
+{{ source_line | DIGIT | to_int }} default-router {{ addresses | ORPHRASE }}
+</group>
+
+<group name="services_dhcp_dns*" method="table">
+{{ source_line | DIGIT | to_int }} dns-server {{ addresses | ORPHRASE }}
+</group>
+
+<group name="services_dhcp_domain*" method="table">
+{{ source_line | DIGIT | to_int }} domain-name {{ domain }}
+</group>
+
+<group name="services_dhcp_lease*" method="table">
+{{ source_line | DIGIT | to_int }} lease {{ days | DIGIT | to_int }}
+</group>

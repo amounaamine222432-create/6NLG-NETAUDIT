@@ -1,0 +1,80 @@
+{
+  "R01_SECURE": {
+    "device": "R01-SECURE",
+    "cfg_sha256": "77e924620847d08a6e74949bc728953dec625cacb256618d07d6ff9cb442586d",
+    "cis": "PASS",
+    "ndts": "PASS",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-8.7": "PASS"
+    }
+  },
+  "R02_INSECURE": {
+    "device": "R02-INSECURE",
+    "cfg_sha256": "4ebba45d2ad84f86c3ed6820f8ab433171dd530a7e656cbfa151297b80a2627f",
+    "cis": "FAIL",
+    "ndts": "FAIL",
+    "additional": {
+      "NDTS-2.5": "PASS"
+    }
+  },
+  "R03_MIXED": {
+    "device": "R03-MIXED",
+    "cfg_sha256": "93892547787b266ca9821c185a9c568d2c53665a3e452cfbabd547ab454820d7",
+    "cis": "PASS",
+    "ndts": "PASS",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-2.7": "PASS"
+    }
+  },
+  "R01_DRIFT": {
+    "device": "R01-SECURE",
+    "cfg_sha256": "77e924620847d08a6e74949bc728953dec625cacb256618d07d6ff9cb442586d",
+    "cis": "PASS",
+    "ndts": "FAIL",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-8.7": "PASS"
+    }
+  },
+  "R03_MISSING_SHOW": {
+    "device": "R03-MIXED",
+    "cfg_sha256": "93892547787b266ca9821c185a9c568d2c53665a3e452cfbabd547ab454820d7",
+    "cis": "PASS",
+    "ndts": "UNKNOWN",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-2.7": "PASS"
+    }
+  },
+  "R01_SECURE_NO_HEADER": {
+    "device": "R01-SECURE",
+    "cfg_sha256": "77e924620847d08a6e74949bc728953dec625cacb256618d07d6ff9cb442586d",
+    "cis": "PASS",
+    "ndts": "PASS",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-8.7": "PASS"
+    }
+  },
+  "R02_INSECURE_NO_HEADER": {
+    "device": "R02-INSECURE",
+    "cfg_sha256": "4ebba45d2ad84f86c3ed6820f8ab433171dd530a7e656cbfa151297b80a2627f",
+    "cis": "FAIL",
+    "ndts": "FAIL",
+    "additional": {
+      "NDTS-2.5": "PASS"
+    }
+  },
+  "R03_MIXED_NO_HEADER": {
+    "device": "R03-MIXED",
+    "cfg_sha256": "93892547787b266ca9821c185a9c568d2c53665a3e452cfbabd547ab454820d7",
+    "cis": "PASS",
+    "ndts": "PASS",
+    "additional": {
+      "NDTS-2.5": "PASS",
+      "NDTS-2.7": "PASS"
+    }
+  }
+}

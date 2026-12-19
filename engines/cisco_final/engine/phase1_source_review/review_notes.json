@@ -1,0 +1,722 @@
+[
+  {
+    "cis_id": "1.1.1",
+    "printed_pages": [
+      12,
+      13
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.1.2",
+    "printed_pages": [
+      14,
+      15
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.1.3",
+    "printed_pages": [
+      16,
+      17
+    ],
+    "note": "Le défaut décrit le fallback local, pas une méthode enable effective. Ne pas activer le candidat enable."
+  },
+  {
+    "cis_id": "1.1.4",
+    "printed_pages": [
+      18,
+      19
+    ],
+    "note": "Le texte demande une configuration par ligne et décrit également un héritage. Séparer exigence explicite et état effectif."
+  },
+  {
+    "cis_id": "1.1.5",
+    "printed_pages": [
+      20,
+      21
+    ],
+    "note": "Même ambiguïté héritage/commande explicite ; inventaire TTY nécessaire."
+  },
+  {
+    "cis_id": "1.1.6",
+    "printed_pages": [
+      22,
+      23
+    ],
+    "note": "Même ambiguïté héritage/commande explicite ; résoudre toutes les plages VTY."
+  },
+  {
+    "cis_id": "1.1.7",
+    "printed_pages": [
+      24,
+      25
+    ],
+    "note": "Vérifier niveau 15 et accounting effectif ; le mode none cité en syntaxe ne démontre pas une journalisation."
+  },
+  {
+    "cis_id": "1.1.8",
+    "printed_pages": [
+      26,
+      27
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.1.9",
+    "printed_pages": [
+      28,
+      29
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.1.10",
+    "printed_pages": [
+      30,
+      31
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.1.11",
+    "printed_pages": [
+      32,
+      33
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.2.1",
+    "printed_pages": [
+      34,
+      35
+    ],
+    "note": "Le défaut privilege 1 ne figure pas dans la rubrique Default Value ; vérifier Cisco et distinction explicite/effective."
+  },
+  {
+    "cis_id": "1.2.2",
+    "printed_pages": [
+      36,
+      37
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.2.3",
+    "printed_pages": [
+      38,
+      39
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.2.4",
+    "printed_pages": [
+      40,
+      41
+    ],
+    "note": "La seule présence ou référence ACL ne démontre pas que ses définitions sont appropriées ; vérifier contenu et politique de gestion."
+  },
+  {
+    "cis_id": "1.2.5",
+    "printed_pages": [
+      42,
+      43
+    ],
+    "note": "Vérifier direction entrante, références et couverture de toutes les VTY."
+  },
+  {
+    "cis_id": "1.2.6",
+    "printed_pages": [
+      44,
+      45
+    ],
+    "note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé."
+  },
+  {
+    "cis_id": "1.2.7",
+    "printed_pages": [
+      46,
+      47
+    ],
+    "note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé."
+  },
+  {
+    "cis_id": "1.2.8",
+    "printed_pages": [
+      48,
+      49
+    ],
+    "note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé."
+  },
+  {
+    "cis_id": "1.2.9",
+    "printed_pages": [
+      50,
+      51
+    ],
+    "note": " Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé."
+  },
+  {
+    "cis_id": "1.2.10",
+    "printed_pages": [
+      52,
+      53
+    ],
+    "note": "Même procédure, seuil et remédiation que 1.2.9. Ne pas inventer de différence normative ; conserver les deux IDs. Le benchmark indique que 10 minutes peut être omis du running-config ; vérifier portée et couverture, exclure timeout désactivé."
+  },
+  {
+    "cis_id": "1.2.11",
+    "printed_pages": [
+      54,
+      55
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.3.1",
+    "printed_pages": [
+      56,
+      58
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.3.2",
+    "printed_pages": [
+      59,
+      60
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.3.3",
+    "printed_pages": [
+      61,
+      62
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.4.1",
+    "printed_pages": [
+      63,
+      64
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.4.2",
+    "printed_pages": [
+      65,
+      66
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.4.3",
+    "printed_pages": [
+      67,
+      68
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "1.5.1",
+    "printed_pages": [
+      69,
+      70
+    ],
+    "note": "Usage métier et état agent distincts ; audit show snmp community."
+  },
+  {
+    "cis_id": "1.5.2",
+    "printed_pages": [
+      71,
+      72
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.3",
+    "printed_pages": [
+      73,
+      74
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.4",
+    "printed_pages": [
+      75,
+      76
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.5",
+    "printed_pages": [
+      77,
+      78
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.6",
+    "printed_pages": [
+      79,
+      80
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.7",
+    "printed_pages": [
+      81,
+      82
+    ],
+    "note": "Le texte de justification conditionne les notifications au besoin d’alertes ; ne pas supposer ce besoin."
+  },
+  {
+    "cis_id": "1.5.8",
+    "printed_pages": [
+      83,
+      84
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.9",
+    "printed_pages": [
+      85,
+      86
+    ],
+    "note": " Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "1.5.10",
+    "printed_pages": [
+      87,
+      89
+    ],
+    "note": "L’inventaire show snmp user est nécessaire si les utilisateurs ne figurent pas dans le fichier. Section SNMP conditionnelle à son usage ; vérifier inventaire des objets concernés."
+  },
+  {
+    "cis_id": "2.1.1.1.1",
+    "printed_pages": [
+      90,
+      91
+    ],
+    "note": "Le texte Audit parle à tort de fuseau horaire ; commande et titre concernent hostname."
+  },
+  {
+    "cis_id": "2.1.1.1.2",
+    "printed_pages": [
+      92,
+      93
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.1.1.1.3",
+    "printed_pages": [
+      94,
+      95
+    ],
+    "note": "Le benchmark avertit que la procédure ne montre pas le modulus ; ne pas inventer la taille RSA."
+  },
+  {
+    "cis_id": "2.1.1.1.4",
+    "printed_pages": [
+      96,
+      97
+    ],
+    "note": "60 s est la valeur proposée en remédiation ; 120 s est la limite citée en information additionnelle, pas le défaut numérique dans CIS. Seuil <=60 est une formalisation projet à valider."
+  },
+  {
+    "cis_id": "2.1.1.1.5",
+    "printed_pages": [
+      98,
+      99
+    ],
+    "note": "Le défaut 3 est explicitement indiqué lorsque SSH est activé. Maximum <=3 est une formalisation de la remédiation."
+  },
+  {
+    "cis_id": "2.1.1.2",
+    "printed_pages": [
+      100,
+      101
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.1.2",
+    "printed_pages": [
+      102,
+      103
+    ],
+    "note": "Exception Cisco 10000 Series Edge Services Router explicitement documentée."
+  },
+  {
+    "cis_id": "2.1.3",
+    "printed_pages": [
+      104,
+      105
+    ],
+    "note": "Titre/audit et remédiation emploient des commandes différentes ; confirmer équivalence par version."
+  },
+  {
+    "cis_id": "2.1.4",
+    "printed_pages": [
+      106,
+      107
+    ],
+    "note": "Audit absence de résultat en tension avec défaut activé ; distinguer service global et pool actif."
+  },
+  {
+    "cis_id": "2.1.5",
+    "printed_pages": [
+      108,
+      109
+    ],
+    "note": "Défaut désactivé selon CIS ; distinguer absence et preuve de couverture."
+  },
+  {
+    "cis_id": "2.1.6",
+    "printed_pages": [
+      110,
+      111
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.1.7",
+    "printed_pages": [
+      112,
+      113
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.1.8",
+    "printed_pages": [
+      114,
+      115
+    ],
+    "note": "Audit absence de résultat en tension avec défaut activé ; vérifier état effectif."
+  },
+  {
+    "cis_id": "2.2.1",
+    "printed_pages": [
+      116,
+      117
+    ],
+    "note": "CIS indique logging non activé alors que registre candidat propose true ; arbitrage Cisco nécessaire."
+  },
+  {
+    "cis_id": "2.2.2",
+    "printed_pages": [
+      118,
+      119
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.2.3",
+    "printed_pages": [
+      120,
+      121
+    ],
+    "note": "CIS demande critical ; le choix critical ou plus restrictif est une interprétation projet, pas un seuil explicite CIS."
+  },
+  {
+    "cis_id": "2.2.4",
+    "printed_pages": [
+      122,
+      123
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.2.5",
+    "printed_pages": [
+      124,
+      125
+    ],
+    "note": "CIS indique Disabled, registre informational ; distinguer destination absente et seuil configuré. Audit demande informational, pas toute sévérité plus verbeuse."
+  },
+  {
+    "cis_id": "2.2.6",
+    "printed_pages": [
+      126,
+      127
+    ],
+    "note": "Défaut timestamps ne démontre pas format debug datetime."
+  },
+  {
+    "cis_id": "2.2.7",
+    "printed_pages": [
+      128,
+      130
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.3.1.1",
+    "printed_pages": [
+      131,
+      132
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.3.1.2",
+    "printed_pages": [
+      133,
+      134
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.3.1.3",
+    "printed_pages": [
+      135,
+      136
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.3.1.4",
+    "printed_pages": [
+      137,
+      138
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.3.2",
+    "printed_pages": [
+      139,
+      140
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.4.1",
+    "printed_pages": [
+      141,
+      142
+    ],
+    "note": "Titre demande une seule loopback ; audit demande une adresse sur une loopback. Arbitrer cardinalité au lieu de supposer au moins une."
+  },
+  {
+    "cis_id": "2.4.2",
+    "printed_pages": [
+      143,
+      144
+    ],
+    "note": "Audit porte sur sources TACACS/RADIUS ; vérifier chaque protocole utilisé et politique loopback."
+  },
+  {
+    "cis_id": "2.4.3",
+    "printed_pages": [
+      145,
+      146
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "2.4.4",
+    "printed_pages": [
+      147,
+      149
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.1.1",
+    "printed_pages": [
+      150,
+      151
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.1.2",
+    "printed_pages": [
+      152,
+      153
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.1.3",
+    "printed_pages": [
+      154,
+      155
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.1.4",
+    "printed_pages": [
+      156,
+      157
+    ],
+    "note": "Le périmètre des interfaces appropriées exige une politique réseau."
+  },
+  {
+    "cis_id": "3.2.1",
+    "printed_pages": [
+      158,
+      159
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.2.2",
+    "printed_pages": [
+      160,
+      162
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite."
+  },
+  {
+    "cis_id": "3.3.1.1",
+    "printed_pages": [
+      163,
+      164
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.2",
+    "printed_pages": [
+      165,
+      166
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.3",
+    "printed_pages": [
+      167,
+      168
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.4",
+    "printed_pages": [
+      169,
+      170
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.5",
+    "printed_pages": [
+      171,
+      172
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.6",
+    "printed_pages": [
+      173,
+      174
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.7",
+    "printed_pages": [
+      175,
+      176
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.8",
+    "printed_pages": [
+      177,
+      178
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.1.9",
+    "printed_pages": [
+      179,
+      180
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.2.1",
+    "printed_pages": [
+      181,
+      182
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.2.2",
+    "printed_pages": [
+      183,
+      184
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.3.1",
+    "printed_pages": [
+      185,
+      186
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.3.2",
+    "printed_pages": [
+      187,
+      188
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.3.3",
+    "printed_pages": [
+      189,
+      190
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.3.4",
+    "printed_pages": [
+      191,
+      192
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.3.5",
+    "printed_pages": [
+      193,
+      194
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  },
+  {
+    "cis_id": "3.3.4.1",
+    "printed_pages": [
+      195,
+      196
+    ],
+    "note": "Comparer le prédicat IR à la procédure et au périmètre exact ; aucune approbation implicite. La section est conditionnelle à l’usage du protocole ; vérifier variante et objets concernés."
+  }
+]

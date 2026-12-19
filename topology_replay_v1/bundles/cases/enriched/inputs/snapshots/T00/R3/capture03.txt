@@ -1,0 +1,4 @@
+Device ID: R2
+Interface: GigabitEthernet0/0, Port ID (outgoing port): GigabitEthernet0/1
+Device ID: R1
+Interface: GigabitEthernet0/1, Port ID (outgoing port): GigabitEthernet0/1

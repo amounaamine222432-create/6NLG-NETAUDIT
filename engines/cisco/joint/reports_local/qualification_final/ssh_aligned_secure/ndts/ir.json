@@ -1,0 +1,207 @@
+{
+  "schema_version": "network-ir/0.2",
+  "status": "DEVELOPMENT_SCOPE_ONLY",
+  "networks": [
+    {
+      "scope": "102603c4cb92d1c8987c7df86a0aefc1",
+      "snapshot": "T00",
+      "snapshot_attested": true,
+      "sources": {
+        "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a": {
+          "schema_version": "p2.1",
+          "command": "show running-config",
+          "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+          "device": "R-JOINT-SSH",
+          "snapshot": "T00",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "0da29d2dce706f28735a7e725a845eadad35824172caf47dcc350c25452b74d7",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [
+            4,
+            5
+          ],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "102603c4cb92d1c8987c7df86a0aefc1",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "73be96e94a2a773d2221cf247d8913469f06eb9172b41a7aa528f64ab0e1292a": {
+          "schema_version": "p2.1",
+          "command": "show ip ssh",
+          "source_id": "73be96e94a2a773d2221cf247d8913469f06eb9172b41a7aa528f64ab0e1292a",
+          "device": "R-JOINT-SSH",
+          "snapshot": "T00",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "8b5796a6a31c233227a929d675b0980067597dd372e428e0149ed8df92c75808",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "102603c4cb92d1c8987c7df86a0aefc1",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        },
+        "b024d32f8a56f0b42a93d99f2652d8d2fa9403df94c70d917f659ca76ea86525": {
+          "schema_version": "p2.1",
+          "command": "show inventory",
+          "source_id": "b024d32f8a56f0b42a93d99f2652d8d2fa9403df94c70d917f659ca76ea86525",
+          "device": "R-JOINT-SSH",
+          "snapshot": "T00",
+          "captured_at": "2026-12-15T10:00:00+01:00",
+          "origin": "SYNTHETIC_FIXTURE",
+          "sha256": "655bd27a6cc7274f16cb34258e29bf71a7d8f401a8de68adb7d8445c7bf4c720",
+          "completeness": "ATTESTED",
+          "identity_attested": true,
+          "unparsed_line_numbers": [],
+          "command_parameters": {},
+          "status": "PARTIAL",
+          "case_scope": "102603c4cb92d1c8987c7df86a0aefc1",
+          "collection_context": {},
+          "scope_provenance": "SOURCE_PATH_SHA256_VERIFIED"
+        }
+      },
+      "devices": {
+        "R-JOINT-SSH": {
+          "identity_attested": false,
+          "interfaces": {},
+          "families": {
+            "identity": [
+              {
+                "kind": "version",
+                "value": {
+                  "version": "15.4"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R-JOINT-SSH"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-JOINT-SSH"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "b024d32f8a56f0b42a93d99f2652d8d2fa9403df94c70d917f659ca76ea86525",
+                  "line": 1
+                }
+              }
+            ],
+            "services": [
+              {
+                "kind": "ssh_version",
+                "value": {
+                  "version": "2"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+                  "line": 3
+                }
+              },
+              {
+                "kind": "ssh",
+                "value": {
+                  "version": "2.0"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "73be96e94a2a773d2221cf247d8913469f06eb9172b41a7aa528f64ab0e1292a",
+                  "line": 1
+                }
+              }
+            ]
+          },
+          "acl_sources": {},
+          "routes": [],
+          "source_ids": [
+            "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+            "73be96e94a2a773d2221cf247d8913469f06eb9172b41a7aa528f64ab0e1292a",
+            "b024d32f8a56f0b42a93d99f2652d8d2fa9403df94c70d917f659ca76ea86525"
+          ],
+          "semantic": {
+            "acl_bindings": [],
+            "nat_roles": [],
+            "nat_static": [],
+            "routing_peers": [],
+            "vpn_observations": [],
+            "fhrp_observations": [],
+            "identity_claims": [
+              {
+                "kind": "version",
+                "value": {
+                  "version": "15.4"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+                  "line": 1
+                }
+              },
+              {
+                "kind": "hostname",
+                "value": {
+                  "hostname": "R-JOINT-SSH"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "148f81776096fd5d05ab344c325f6a7c84615f52a539ebb7f01c9be7efeec23a",
+                  "line": 2
+                }
+              },
+              {
+                "kind": "inventory",
+                "value": {
+                  "pid": "CISCO2911",
+                  "vid": "V01",
+                  "serial": "SYNTH-JOINT-SSH"
+                },
+                "context": {},
+                "parameters": {},
+                "ref": {
+                  "source_id": "b024d32f8a56f0b42a93d99f2652d8d2fa9403df94c70d917f659ca76ea86525",
+                  "line": 1
+                }
+              }
+            ],
+            "segmentation_observations": []
+          }
+        }
+      },
+      "links": [],
+      "segments": [],
+      "conflicts": [],
+      "forwarding_status": "NO_ATTESTED_FORWARDING_MODEL_FROM_PARTIAL_SOURCES",
+      "inventory_scope_attested": true,
+      "inventory_profile": "single_chassis_record_per_device",
+      "cdp_scope_attested": false
+    }
+  ]
+}

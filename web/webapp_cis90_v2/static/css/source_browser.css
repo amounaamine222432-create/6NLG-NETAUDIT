@@ -1,0 +1,15 @@
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#e5edf6;background:#0b1220}
+*{box-sizing:border-box}body{margin:0}.source-shell{display:grid;grid-template-columns:minmax(285px,330px) minmax(0,1fr);min-height:100vh}
+.source-side{background:#101d30;padding:26px 22px;border-right:1px solid #294058;max-height:100vh;overflow:auto}
+.back{color:#9dd0df;text-decoration:none;font-size:.87rem}.brand{font-size:1.55rem;font-weight:800;margin-top:23px;letter-spacing:-.05em}.brand span{color:#31b8bf}.subtitle{margin:0;color:#a1adbf;font-size:.78rem}
+.source-side h1{font-size:1.4rem;margin:32px 0 5px}.intro{color:#aebed0;font-size:.89rem;line-height:1.5}
+#sourceSearch{width:100%;padding:11px 13px;border:1px solid #334c68;border-radius:9px;background:#17283f;color:#fff;margin:13px 0}
+.source-side nav h2{font-size:.71rem;letter-spacing:.12em;text-transform:uppercase;color:#49b9bf;margin:24px 0 9px}
+.source-link{display:block;color:#e9f1fc;text-decoration:none;padding:10px 12px;border-radius:9px;overflow-wrap:anywhere;font-size:.9rem}
+.source-link:hover,.source-link.selected{background:#1f4258}.source-link.selected{box-shadow:inset 3px 0 #3bd1c9}.source-link small{display:block;color:#a7bdce;font-size:.69rem;margin-top:4px}
+.source-main{min-width:0;padding:26px 34px;display:flex;flex-direction:column}.source-top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #273b50;padding-bottom:21px}
+.eyebrow{font-size:.72rem;color:#4ed4cd;letter-spacing:.1em}.source-top h2{font-size:1.2rem;overflow-wrap:anywhere;margin:7px 0 0}
+button{border:1px solid #47bfc0;color:#07212b;background:#51d1ca;border-radius:8px;padding:10px 15px;cursor:pointer;font-weight:700;white-space:nowrap}button:disabled{opacity:.5;cursor:not-allowed}
+.source-info{display:flex;gap:20px;color:#8ea8bd;font-size:.77rem;margin:18px 0}.code-frame{border:1px solid #304d64;border-radius:12px;overflow:auto;flex:1;background:#07111d;max-height:calc(100vh - 205px)}
+pre{margin:0;padding:22px;tab-size:4;line-height:1.55;font-size:.83rem;color:#d1e8f7}code{font-family:Consolas,"Liberation Mono",monospace;white-space:pre}.status{min-height:20px;color:#78ded3}.notice{color:#f4ca87;padding:12px;background:#3d3021;border-radius:9px}.empty{color:#e2b7a7}
+@media(max-width:850px){.source-shell{display:block}.source-side{max-height:none}.source-main{padding:20px}.source-top{align-items:flex-start;flex-wrap:wrap}.code-frame{max-height:75vh}}

@@ -1,0 +1,6277 @@
+{
+  "schema_version": "netaudit-joint/1",
+  "catalog_count": 200,
+  "counts": {
+    "UNKNOWN": 194,
+    "MANUAL": 3,
+    "FAIL": 3
+  },
+  "cis_targets_expected": 1,
+  "cis_targets_executed": 1,
+  "controls": [
+    {
+      "id": "CIS-1.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "aaa new-model non prouvé",
+          "ir_paths": [
+            "system.aaa.enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.management.lines",
+            "system.aaa.authentication_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.management.lines",
+            "system.aaa.authentication_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.management.lines",
+            "system.aaa.authentication_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.accounting_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.accounting_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.9",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.accounting_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.10",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.accounting_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.1.11",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "AAA global non configuré",
+          "ir_paths": [
+            "system.aaa.accounting_method_lists"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Aucun objet concerné prouvé: niveau de privilège local = 1",
+          "ir_paths": [
+            "system.aaa.local_users"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Transport des lignes; couverture requise pour PASS",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Référence ACL non résolue; direction et politique autorisée à vérifier",
+          "ir_paths": [
+            "system.management.lines",
+            "security.acls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Référence ACL non résolue; direction et politique autorisée à vérifier",
+          "ir_paths": [
+            "system.management.lines",
+            "security.acls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Timeout explicite 1–600 s; absence non résolue",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.8",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.9",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Timeout explicite 1–600 s; absence non résolue",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.10",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Timeout explicite 1–600 s; absence non résolue",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.2.11",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.management.lines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.3.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: banner exec",
+          "ir_paths": [
+            "system.identity.banners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: banner login",
+          "ir_paths": [
+            "system.identity.banners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.3.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: banner motd",
+          "ir_paths": [
+            "system.identity.banners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.aaa.enable_secret_configured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.4.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ip_services.password_encryption_service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.4.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Type de secret de chaque utilisateur; aucun secret exposé",
+          "ir_paths": [
+            "system.aaa.local_users"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.snmp.enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Classification des communautés SNMP",
+          "ir_paths": [
+            "system.snmp.communities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Classification des communautés SNMP",
+          "ir_paths": [
+            "system.snmp.communities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Absence de communauté RW",
+          "ir_paths": [
+            "system.snmp.communities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+          "ir_paths": [
+            "system.snmp.communities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "ACL SNMP référencée; politique d’accès et inventaire à confirmer",
+          "ir_paths": [
+            "system.snmp.communities"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: snmp-server host",
+          "ir_paths": [
+            "system.snmp.hosts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.8",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.snmp.snmp_traps_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.9",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.snmp.groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-1.5.10",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.snmp.users"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: hostname",
+          "ir_paths": [
+            "system.identity.hostname"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: domain_name",
+          "ir_paths": [
+            "system.identity.domain_name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Taille des clés RSA installées à confirmer opérationnellement",
+          "ir_paths": [
+            "system.management.ssh.rsa_modulus_bits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Paramètre SSH non observé",
+          "ir_paths": [
+            "system.management.ssh.timeout_seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Paramètre SSH non observé",
+          "ir_paths": [
+            "system.management.ssh.authentication_retries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: SSHv2",
+          "ir_paths": [
+            "system.management.ssh.version"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+          "ir_paths": [
+            "system.ip_services.cdp_global_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ip_services.bootp_server_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ip_services.dhcp_service_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ip_services.identd_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+          "ir_paths": [
+            "system.ip_services.tcp_keepalives_in_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+          "ir_paths": [
+            "system.ip_services.tcp_keepalives_out_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+          "ir_paths": [
+            "system.ip_services.pad_service_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "logging on absent : état IOS effectif non prouvé",
+          "ir_paths": [
+            "system.logging.enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Tampon actif avec taille positive; dimensionnement métier non vérifié",
+          "ir_paths": [
+            "system.logging.buffer_size_bytes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+          "ir_paths": [
+            "system.logging.console_severity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: Au moins un logging host IP",
+          "ir_paths": [
+            "system.logging.destinations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+          "ir_paths": [
+            "system.logging.trap_severity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: service timestamps debug datetime",
+          "ir_paths": [
+            "system.logging.timestamps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.2.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: source-interface logging résolue",
+          "ir_paths": [
+            "system.logging.source_interface"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ntp.authentication_enabled"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.3.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: Clé NTP sans exposition du secret",
+          "ir_paths": [
+            "system.ntp.authentication_keys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Clé NTP approuvée et définie",
+          "ir_paths": [
+            "system.ntp.trusted_key_ids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Chaque serveur NTP doit référencer une clé définie et approuvée",
+          "ir_paths": [
+            "system.ntp.servers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: Serveur NTP IP déclaré",
+          "ir_paths": [
+            "system.ntp.servers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Une seule loopback adressée; cardinalité sur inventaire couvert",
+          "ir_paths": [
+            "interfaces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.4.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.aaa.servers",
+            "system.aaa.server_groups"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.4.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Preuve requise absente: Source interface Loopback",
+          "ir_paths": [
+            "system.ntp.source_interface"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-2.4.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "system.file_transfer.tftp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Valeur non observée",
+          "ir_paths": [
+            "system.ip_services.source_routing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Inventaire des interfaces Tunnel",
+          "ir_paths": [
+            "interfaces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "interfaces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.6",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.7",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.8",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.1.9",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.eigrp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.2.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.ospf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.2.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.ospf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.3.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.rip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.3.2",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.rip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.3.3",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.rip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.3.4",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.rip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.3.5",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.rip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.3.4.1",
+      "engine": "CIS90",
+      "manual": false,
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "snapshot": "SMOKE",
+          "device": "SYNTHETIC_IR",
+          "input_sha256": "8b8c0b0fab907779c6c94fe39671d553b04c8a7c314c849a8c40b61175dc5f8b",
+          "verdict": "UNKNOWN",
+          "conditional_verdict": "UNKNOWN",
+          "assumptions": [],
+          "reason": "Applicabilité non établie",
+          "ir_paths": [
+            "routing.bgp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CIS-3.1.2",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "CIS-3.2.1",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "CIS-3.2.2",
+      "engine": "CIS90",
+      "manual": true,
+      "verdict": "MANUAL",
+      "details": []
+    },
+    {
+      "id": "NDTS-1.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "identité canonique unique et non ambiguë",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_NETWORK_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 1
+                },
+                {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 1
+                },
+                {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                },
+                {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                },
+                {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                },
+                {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                }
+              ]
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_NETWORK_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de",
+                  "line": 1
+                },
+                {
+                  "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367",
+                  "line": 1
+                },
+                {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                },
+                {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                },
+                {
+                  "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa",
+                  "line": 1
+                },
+                {
+                  "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a",
+                  "line": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_NETWORK_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                },
+                {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                },
+                {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 1
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 1
+                },
+                {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                },
+                {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                }
+              ]
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_NETWORK_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                },
+                {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                },
+                {
+                  "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0",
+                  "line": 1
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 1
+                },
+                {
+                  "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8",
+                  "line": 1
+                },
+                {
+                  "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3",
+                  "line": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ensemble attendu inclus dans observé complet",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ports locaux/distants réciproques pour le lien",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "liens requis inclus dans graphe observé complet",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "chaque frontière requise associée à une interface identifiée",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "rôle observé appartient aux rôles permis pour équipement",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "équipements observés inclus dans liste autorisée",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "network"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "intersection liens confirmés et interdits vide",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "affectation observée appartient aux zones autorisées",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-1.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "écart symétrique entre graphes inclus dans changements autorisés",
+      "family": "Architecture",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune adresse dupliquée hors exceptions explicites dans même domaine",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "adresses mutuellement joignables selon type de lien et modèle IP",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "masques satisfont contrainte de liaison",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun chevauchement interdit hors exceptions",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "état admin et oper UP selon politique",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "couple observé appartient aux couples permis",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "admin down",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "encapsulation et VLAN compatibles aux extrémités",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "adresse rôle et état satisfont politique",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "GigabitEthernet0/0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "Loopback0"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-2.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "tous flux sources interdits rejetés par mécanismes effectifs",
+      "family": "Interfaces",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "route active résolue couvre préfixe selon politique",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "résolution récursive termine sur adjacency valide",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "défaut présent si requis et next-hop autorisé",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune branche accessible ne répète état de forwarding hors TTL",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune branche requise ne se termine en abandon de routage interdit",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune route installée correspondant à interdiction définie",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "198.51.100.0/24"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R1",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "10.0.0.0/30"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2",
+                "global",
+                "192.0.2.3/32"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "état dans ensemble attendu pour type réseau et rôles DR",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "identités et interfaces compatibles des deux côtés",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "area IDs et options de zone compatibles selon type lien",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "mécanismes et clés effectives compatibles et permis sans divulgation",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "session Established et famille attendue opérationnelle",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "AS effectifs compatibles avec politique et configuration des pairs",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.13",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "préfixes annoncés et acceptés inclus dans ensembles autorisés",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.14",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "relations et préfixes redistribués respectent politique",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-3.15",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "toutes branches pertinentes traversent waypoints dans ordre requis",
+      "family": "Routage",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "filtre effectif appliqué au point requis",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "objet référencé existe dans espace de noms correct",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0",
+                "EDGE",
+                "out"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "REQUIRED_EVIDENCE_NOT_QUALIFIED",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0",
+                "EDGE",
+                "out"
+              ],
+              "verdict": "PASS",
+              "reason": "SCOPED_CONFIG_PREDICATE_PASS",
+              "refs": [
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 1
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 2
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 3
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 5
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 6
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 4
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 7
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 8
+                },
+                {
+                  "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e",
+                  "line": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "binding effectif égale direction requise",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0",
+                "EDGE",
+                "out"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1",
+                "GigabitEthernet0/0",
+                "EDGE",
+                "out"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "intersection ensemble accepté et interdit vide",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ensemble effectif de ACE couvre comportement requis",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "suppression ACE modifie sémantique pertinente ou exception autorisée",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "première ACE correspondante donne action attendue",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "action des paquets hors ACE explicites égale action prescrite",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "filtre local rejette sources admin interdites",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ACL rejette sources interdites au point d'entrée",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "chaque branche requise respecte décisions ACL attendues",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune branche pertinente ne franchit tous les filtres concernés",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.13",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "décisions aller et retour permettent réponse selon état protocolaire",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.14",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ACE effective possède mécanisme logging requis",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-4.15",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "composition ordonnée des filtres satisfait politique",
+      "family": "ACL",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "rôles effectifs compatibles avec direction et modèle NAT requis",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "toutes références ACL pool interface route-map existent dans contexte",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun tuple externe simultanément applicable ne mappe vers destinations incompatibles",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "bornes valides et plage incluse dans allocation autorisée",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "ensemble sélectionné respecte sources requises et interdites",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "mapping réalisable pour flux selon ressources et profil",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun flux interdit atteint publication par modèle de forwarding",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune translation ne permet accès interdit à actif",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "décisions effectives aux stades pré/post translation conformes",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "route post translation résolue vers destination attendue",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.11",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "transformation effective satisfait politique et sélecteurs VPN",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-5.12",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "mesures sur fenêtre respectent seuils et mappings autorisés",
+      "family": "NAT",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "toutes zones requises identifiées avec membres",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun flux externe interdit atteint LAN",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "accessibilité entre zones satisfait matrice",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "accessibilité gestion conforme",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "accessibilité entre segments conforme",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "sources pouvant atteindre actif incluses dans autorisées et accès requis possibles",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "flux inter-sites conformes",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune importation ou accessibilité inter-VRF interdite",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "accessibilité effective correspond aux flux requis et interdits",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-6.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune branche pertinente ne contourne point requis",
+      "family": "Segmentation",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "état tunnel et session compatible avec mode exigé",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "identité et endpoint appartiennent aux pairs permis",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "intersection propositions permises et compatibles non vide et négociation conforme si exigée",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "suite négociée appartient aux suites permises",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "méthode et identité effectives autorisées",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "SA entrantes et sortantes nécessaires établies",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "sélecteurs négociés couvrent requis sans inclure interdits",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "flux protégé reste non traduit au stade prescrit",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune branche accessible ne transporte flux en clair dans zone protégée",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-7.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "accessibilité à travers VPN conforme à politique",
+      "family": "VPN",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "service activé et paramètres effectifs conformes au profil exigé",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "modulus clé associée au service >= minimum défini",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune source interdite atteint service gestion",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "preuve authentification effective sur serveur requis satisfait fenêtre et politique",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "chaîne de méthodes et conditions de secours conformes",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "utilisateurs requis présents et niveaux et algorithmes permis",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "synchronisé sur source autorisée",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                "R1"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            },
+            {
+              "key": [
+                "R2"
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "niveau de preuve exigé démontre disponibilité destination",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "événements requis corrélés aux accusés du collecteur dans fenêtre",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-8.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun service interdit accessible depuis sources concernées",
+      "family": "Services",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "liaisons de secours présentes et dans état requis",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "INSTANCE_SUFFICIENCY_NOT_ESTABLISHED",
+          "instances": [
+            {
+              "key": [
+                [
+                  "R1",
+                  "GigabitEthernet0/0"
+                ],
+                [
+                  "R2",
+                  "GigabitEthernet0/0"
+                ]
+              ],
+              "verdict": "UNKNOWN",
+              "reason": "EXPLICIT_RULE_INSTANCE_POLICY_MISSING_OR_AMBIGUOUS",
+              "refs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "nombre chemins conformes indépendants >= seuil politique",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune défaillance unitaire interdite ne coupe service critique",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "paramètres et rôles conformes au protocole et groupe",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "candidats de secours disponibles selon tracking et politique",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "flux critique atteint destination dans état panne selon preuve exigée",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun flux interdit atteint destination dans scénario panne",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-9.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "nombre alternatives opérationnelles indépendantes >= seuil",
+      "family": "Redondance",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T00",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        },
+        {
+          "scope": "e4540a7c8404b1becfed2f0ca242bec6",
+          "snapshot": "T01",
+          "verdict": "UNKNOWN",
+          "reason": "ENUMERATION_INCOMPLETE",
+          "instances": []
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.1",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "chaque delta config sémantique couvert par autorisation valide",
+      "family": "Temporel",
+      "verdict": "FAIL",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "config"
+          ],
+          "verdict": "FAIL",
+          "reason": "TEMPORAL_PREDICATE_FAIL",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.2",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "chaque transition observée appartient aux transitions permises",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "interfaces"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.3",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "delta sémantique ACL couvert par autorisation",
+      "family": "Temporel",
+      "verdict": "FAIL",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "EDGE"
+          ],
+          "verdict": "FAIL",
+          "reason": "TEMPORAL_PREDICATE_FAIL",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.4",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "delta mapping ou sélection couvert par autorisation",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "nat"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.5",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "delta routes et politiques couvert selon nature config ou opérationnelle",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "routes"
+          ],
+          "verdict": "UNKNOWN",
+          "reason": "TEMPORAL_UNRESOLVED:CONFIG_FEATURE_UNSUPPORTED:R1",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.6",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "delta liens confirmés couvert par autorisation",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "network",
+            "topology"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.7",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucun nouveau flux interdit accessible entre snapshots",
+      "family": "Temporel",
+      "verdict": "FAIL",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "ssh-interdit"
+          ],
+          "verdict": "FAIL",
+          "reason": "TEMPORAL_PREDICATE_FAIL",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.8",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "aucune perte non autorisée entre snapshots",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "https-critique"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.9",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "propriétés de référence requises retrouvées après restauration",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "R1",
+            "https-reference"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NDTS-10.10",
+      "engine": "NDTS110",
+      "manual": false,
+      "description": "identité date provenance et intégrité de snapshots vérifiables",
+      "family": "Temporel",
+      "verdict": "UNKNOWN",
+      "details": [
+        {
+          "key": [
+            "network",
+            "pair"
+          ],
+          "verdict": "PASS",
+          "reason": "TEMPORAL_PREDICATE_PASS",
+          "refs": [
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "22e0f8fdcd81c8ad3fc821b0a3c9e7979de3ba1c6fcb048fd2b5658e87c93376"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2491df49d62dd4c28f752ebcc1d46bec54d77481233152357b309aa09b91c651"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "2f61fa56f2b03088083ea37bd33f01447e6be047bf32f921abde99167e97d65e"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "33f346b4a3aa6a56fdddf4c824fa55863062c0889bd699008477f7beedf82b41"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "3ee1db48252d13f2de8cc461452a02a85ccc6ee3580810a06b7f4c1b6ca1bd8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "5bc96845f11949420344a539f64ac29d6390b074f1f81a975fc91d47ab6e6a8f"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "89351f913287f48248e55050651244d98e430a801bd8176916fe8b27f6d17739"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "8d6ff3332b8d97000ad7fcd08fd2f316d9757366667a816f70d2956eef697656"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "a54780acf4175900088154ea5e27f3498750ab5504e99a4433c72add126bf1de"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "a6583355fd35d0efbd0903ab9c1ab4ffc618299f99b4292b1951bb2c29307ffa"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "ac3472659f90fa9adf66fa6da05531326af4e7f728689cad4807f4d6a4f77367"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "c126689dad92fad4fb04c9c779be7d5df87c5ca75104c6d48b7bfb0219ab41f9"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "d050d47d454858f18f0cc6a0e75e347ebc32d2b70bc556e11c8d115f2d36434a"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e4da79d708093d753528eeac6d2e92b58f19c031be6479d7acaf7e15ce0dd1ad"
+            },
+            {
+              "snapshot": "T00",
+              "source_id": "e5a13caef2ad566933a63d3938bf04dd5481a7d87d72b3c89883544f3ce05bc3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "0dae6472899acfd09c6dca55faaf39d1edaff312282f4115d8dafac94684023d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "18cb18fc126fec5d58e408f777d1f38cbe5cdee7ef936cb3688db213785f64ba"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "1f4971478f49d90cacd1112f7b2bb05056c63b5f17d0026c0fc17ecf3cd65dc0"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "3a0e1e31ee2ccbac5a452345f4366df1f729293575239d163fc94c76789fc586"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "4a9cb5740d26d1d2545782c254146454ee7c7f47977a46afd99a3f8b962d47cc"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "5ea9027e41001a3137deef3ee019cc9e58ef4bf30df1f67e49135d32df9b59c8"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "609e712aa459718f6539858e44c4e9ac7f4d1219aee8ff55df40d92005fd23a1"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "70788f7836aa587d03c3d3f68cb7bc8a00133b13eb67d1e75cca7c9530ca1c28"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "82946ecea539b52def3ecb66d13d53cf00f2fa862f02a06637b1d85704b8e5d3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "a2789976a72ab75d448a287cdd12a982d1105c02d917f2bc432c001865c4718d"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ca11df4a01589e62f4d238853d7f98efce098f24262f0c51b6668154f85a728e"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "d87f3360627e9d4e87b4fa67c0bf244fdef74a3c4bf6588a0a92d3d451c0075c"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "ea17d8eff523048eed1eccdd62460bec32de11a0ee0a594f06c19973a01b6ac3"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f144685ac0b9dad3c5cde1f66dc8fa452dd54f3871acc660413b386e1362be97"
+            },
+            {
+              "snapshot": "T01",
+              "source_id": "f45f77d9484b222c79eb4235c14f02eb157995711b2d89d929ac7642e6083714"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No global compliance percentage: heterogeneous scopes and unknown enumeration.",
+    "CIS strict verdict is authoritative for the joint rollup; conditional verdict retained separately.",
+    "NDTS native scope verdicts retained; temporal instance PASS does not imply global PASS.",
+    "Manual controls not evaluated."
+  ],
+  "execution_status": "LOCAL_IR_SMOKE_ONLY",
+  "origin": "SYNTHETIC_FIXTURE",
+  "case": "temporal",
+  "as_of": "2026-12-15T10:05:00+01:00",
+  "failures": [],
+  "shared_capture_execution": false
+}

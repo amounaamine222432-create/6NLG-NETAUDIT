@@ -1,0 +1,27 @@
+main help: code 0
+usage: main.py [-h] {web,audit,bundle} ...
+
+positional arguments:
+  {web,audit,bundle}
+
+options:
+  -h, --help          show this help message and exit
+
+
+fortios: code 0
+{"PASS": 29, "UNKNOWN": 22, "MANUAL": 13}
+
+
+juniper: code 0
+{"MANUAL": 32, "UNKNOWN": 86, "PASS": 58, "FAIL": 2}
+
+
+squid: code 0
+
+
+nginx: code 0
+
+
+Cisco: essai interrompu, TTP absent.
+Web: Flask absent.
+NDTS: archives absentes.

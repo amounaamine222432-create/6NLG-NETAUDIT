@@ -1,0 +1,100 @@
+{
+  "fortigate-compliant": {
+    "mode": "LAB_CD",
+    "basis": "synthetic_fixture_inventory",
+    "sha256": "617ac0c63581783bd61c446e54e3077834f251bd67a7a69dea94523b0936e850",
+    "vendor": "fortinet",
+    "complete_scopes": [
+      "admins",
+      "dnsfilter",
+      "eventfilter",
+      "firewall-policies",
+      "interfaces",
+      "password-policy",
+      "snmp",
+      "zones"
+    ],
+    "ab": {
+      "mode": "LAB",
+      "sha256": "617ac0c63581783bd61c446e54e3077834f251bd67a7a69dea94523b0936e850",
+      "vendor": "fortinet",
+      "basis": "synthetic_fixture_inventory",
+      "complete_scopes": []
+    }
+  },
+  "fortigate-noncompliant": {
+    "mode": "LAB_CD",
+    "basis": "synthetic_fixture_inventory",
+    "sha256": "e9840a255927fc6b2cb91617753d163257f93373ecbb8a40e2ef3e5f2cb50b4f",
+    "vendor": "fortinet",
+    "complete_scopes": [
+      "admins",
+      "dnsfilter",
+      "eventfilter",
+      "firewall-policies",
+      "interfaces",
+      "password-policy",
+      "snmp",
+      "zones"
+    ],
+    "ab": {
+      "mode": "LAB",
+      "sha256": "e9840a255927fc6b2cb91617753d163257f93373ecbb8a40e2ef3e5f2cb50b4f",
+      "vendor": "fortinet",
+      "basis": "synthetic_fixture_inventory",
+      "complete_scopes": []
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "mode": "LAB_CD",
+    "basis": "synthetic_fixture_inventory",
+    "sha256": "2c85f1a2133ed779430b229bf1b1e1bd51fa101a17818cb112809b55d52c17ee",
+    "vendor": "juniper",
+    "complete_scopes": [
+      "archive",
+      "interfaces",
+      "login-inventory",
+      "ntp",
+      "root-auth",
+      "services",
+      "snmp",
+      "system-defaults"
+    ],
+    "ab": {
+      "mode": "LAB",
+      "sha256": "2c85f1a2133ed779430b229bf1b1e1bd51fa101a17818cb112809b55d52c17ee",
+      "vendor": "juniper",
+      "basis": "synthetic_fixture_inventory",
+      "complete_scopes": [
+        "routing",
+        "login"
+      ]
+    }
+  },
+  "juniper-junos-compliant": {
+    "mode": "LAB_CD",
+    "basis": "synthetic_fixture_inventory",
+    "sha256": "af6bb19d657ca678ff72ea4cad91fe1c103bea48727c8b5bf4c4ac578988382d",
+    "vendor": "juniper",
+    "complete_scopes": [
+      "archive",
+      "interfaces",
+      "login-inventory",
+      "ntp",
+      "root-auth",
+      "services",
+      "snmp",
+      "system-defaults"
+    ],
+    "ab": {
+      "mode": "LAB",
+      "sha256": "af6bb19d657ca678ff72ea4cad91fe1c103bea48727c8b5bf4c4ac578988382d",
+      "vendor": "juniper",
+      "basis": "synthetic_fixture_inventory",
+      "complete_scopes": [
+        "routing",
+        "login"
+      ]
+    }
+  }
+}

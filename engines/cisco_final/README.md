@@ -1,0 +1,3 @@
+# CIS90 — native synthetic laboratory profile
+Opt-in `audit_cli.py --lab-profile` calls the engine's conditional evaluator; strict results unchanged. The profile binds the WSL-exported enriched IR digest. This is not independently verified compliance. ACL and uRPF checks are intentionally narrow and rely on declared lab scope and IR completeness. The previous parsing and IR are reused; no fresh TTP parsing locally. No change to NDTS or P6-I. Full historical qualification not run. Do not use synthetic evidence as production evidence.
+Run `bash run_native.sh` from the extracted package. Original engine installation is not overwritten. Reports in `results/` are locally measured, using the exported IR. `fixture/` holds source and previous reports.

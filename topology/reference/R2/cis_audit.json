@@ -1,0 +1,1799 @@
+{
+  "mode": "FINAL_STATIC_VERDICT_REVIEW",
+  "snapshot_sha256": "0a8c77b50188076f693116ce3f299d27d8ff303f37184db62edd5bbecbc2ab01",
+  "partial_config": false,
+  "automatic_application": false,
+  "verdict_changes_authorized": false,
+  "attestation_authenticated": false,
+  "controls": [
+    {
+      "cis_id": "1.1.1",
+      "title": "Enable 'aaa new-model' (Automated)",
+      "status": "PASS",
+      "reason": "AAA new-model actif",
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "AAA new-model actif",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.2",
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "status": "PASS",
+      "reason": "Au moins une liste applicable correctement configurée",
+      "ir_paths": [
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Au moins une liste applicable correctement configurée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.3",
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "status": "PASS",
+      "reason": "Au moins une liste applicable correctement configurée",
+      "ir_paths": [
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Au moins une liste applicable correctement configurée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.4",
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "status": "PASS",
+      "reason": "Lignes console: AAA login résolu",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Lignes console: AAA login résolu",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.1.5",
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.6",
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Lignes vty: AAA login résolu",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Authentification AAA résolue sur les VTY observées",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 22",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire VTY exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.7",
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 24",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "listes AAA et références exhaustives"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.8",
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 26",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "listes AAA et références exhaustives"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.9",
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 28",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "listes AAA et références exhaustives"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.10",
+      "title": "Set 'aaa accounting network' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 30",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "listes AAA et références exhaustives"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.1.11",
+      "title": "Set 'aaa accounting system' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Liste AAA requise absente",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Liste AAA requise absente",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 32",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "listes AAA et références exhaustives"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.1",
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "status": "UNKNOWN",
+      "reason": "niveau de privilège local = 1",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Tous les utilisateurs observés sont de privilège 1",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 34",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.2",
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Transport des lignes; couverture requise pour PASS",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Toutes les VTY observées autorisent SSH uniquement",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 36",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire VTY exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.3",
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.4",
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "ir_paths": [
+        "system.management.lines",
+        "security.acls"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.5",
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Référence ACL résolue; direction et politique autorisée à vérifier",
+      "ir_paths": [
+        "system.management.lines",
+        "security.acls"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "ACL IPv4 entrante référencée sur toutes les VTY; politique évaluée séparément par 1.2.4",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), pp. 42–43",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire VTY et ACL exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.6",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.2.7",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Timeout explicite conforme sur toutes les lignes observées",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.2.7",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des lignes exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.8",
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.9",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Timeout explicite conforme sur toutes les lignes observées",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.2.9",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des lignes exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.10",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "status": "UNKNOWN",
+      "reason": "Timeout explicite 1–600 s; absence non résolue",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Timeout explicite conforme sur toutes les lignes observées",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.2.10",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des lignes exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.2.11",
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.3.1",
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: banner exec",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Bannière requise absente du périmètre déclaré",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 57",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.3.2",
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: banner login",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Bannière requise absente du périmètre déclaré",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 60",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.3.3",
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: banner motd",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Bannière requise absente du périmètre déclaré",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 62",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.4.1",
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Valeur non observée",
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Aucun enable secret déclaré",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 63",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.4.2",
+      "title": "Enable 'service password-encryption' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.4.3",
+      "title": "Set 'username secret' for all local users (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Type de secret de chaque utilisateur; aucun secret exposé",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Tous les utilisateurs observés utilisent secret",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 67",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.1",
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "status": "PASS",
+      "reason": "no snmp-server explicite",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "no snmp-server explicite",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "1.5.2",
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Classification des communautés SNMP",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Aucune communauté SNMP configurée dans l’inventaire déclaré exhaustif",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.5.2",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des communautés SNMP exhaustif, y compris commandes de retrait"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.3",
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Classification des communautés SNMP",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Aucune communauté SNMP configurée dans l’inventaire déclaré exhaustif",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.5.3",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des communautés SNMP exhaustif, y compris commandes de retrait"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.4",
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Absence de communauté RW",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Aucune communauté SNMP configurée dans l’inventaire déclaré exhaustif",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 1.5.4",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des communautés SNMP exhaustif, y compris commandes de retrait"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.5",
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.6",
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.7",
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.8",
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.9",
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "1.5.10",
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "title": "Set the 'hostname' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: hostname",
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: hostname",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "title": "Set the 'ip domain-name' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: domain_name",
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: domain_name",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Taille des clés RSA installées à confirmer opérationnellement",
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Fait opérationnel validé par résolveur",
+      "conditional_source": "SYNTHETIC_LAB_OPERATIONAL",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "status": "PASS",
+      "reason": "timeout_seconds=60, limite CIS de référence=60",
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "timeout_seconds=60, limite CIS de référence=60",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "status": "PASS",
+      "reason": "authentication_retries=2, limite CIS de référence=3",
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "authentication_retries=2, limite CIS de référence=3",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: SSHv2",
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: SSHv2",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.2",
+      "title": "Set 'no cdp run' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Aucun état explicite ni défaut IOS 15 vérifié",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.3",
+      "title": "Set 'no ip bootp server' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.4",
+      "title": "Set 'no service dhcp' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.5",
+      "title": "Set 'no ip identd' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.6",
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.7",
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.1.8",
+      "title": "Set 'no service pad' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.1",
+      "title": "Set 'logging on' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.2",
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "status": "PASS",
+      "reason": "Tampon actif avec taille positive; dimensionnement métier non vérifié",
+      "ir_paths": [
+        "system.logging.buffer_size_bytes"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Tampon actif avec taille positive; dimensionnement métier non vérifié",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.3",
+      "title": "Set 'logging console critical' (Automated)",
+      "status": "PASS",
+      "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.4",
+      "title": "Set IP address for 'logging host' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Au moins un logging host IP",
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Au moins un logging host IP",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.5",
+      "title": "Set 'logging trap informational' (Automated)",
+      "status": "PASS",
+      "reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Niveau exact demandé par CIS; niveaux différents à arbitrer",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.6",
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: service timestamps debug datetime",
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: service timestamps debug datetime",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.2.7",
+      "title": "Set 'logging source interface' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: source-interface logging résolue",
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: source-interface logging résolue",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "title": "Set 'ntp authenticate' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Valeur non observée",
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Commande ntp authenticate requise mais non observée avec des associations NTP configurées",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 2.3.1.1",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "exigence de configuration explicite, non état opérationnel"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Preuve requise absente: Clé NTP sans exposition du secret",
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Objet obligatoire absent de la configuration déclarée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 133",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Clé NTP approuvée et définie",
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Objet obligatoire absent de la configuration déclarée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 135",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Chaque serveur NTP doit référencer une clé définie et approuvée",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Serveur NTP sans clé liée, définie et approuvée",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 137",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.3.2",
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Serveur NTP IP déclaré",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Serveur NTP IP déclaré",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.1",
+      "title": "Create a single 'interface loopback' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Une seule loopback adressée; cardinalité sur inventaire couvert",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Une seule Loopback IPv4 adressée observée",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 141",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "interprétation cardinalité exacte"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.4.2",
+      "title": "Set AAA 'source-interface' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.aaa.servers",
+        "system.aaa.server_groups"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "2.4.3",
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "status": "PASS",
+      "reason": "Condition satisfaite: Source interface Loopback",
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Condition satisfaite: Source interface Loopback",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "2.4.4",
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "system.file_transfer.tftp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Périmètre attesté et exception revue",
+      "conditional_source": "SYNTHETIC_LAB_ATTESTED_SCOPE",
+      "assumptions": [
+        "running-config déclaré complet",
+        "Périmètre et captures simulés, non vérifiés indépendamment"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.1.1",
+      "title": "Set 'no ip source-route' (Automated)",
+      "status": "PASS",
+      "reason": "Valeur explicite observée",
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "evidence_origin": "DIRECT_REUSED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "PASS",
+      "conditional_status": "PASS",
+      "conditional_reason": "Valeur explicite observée",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.1.3",
+      "title": "Set 'no interface tunnel' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Inventaire des interfaces Tunnel",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "PASS",
+      "conditional_reason": "Aucune interface Tunnel dans inventaire déclaré exhaustif",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. 154",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.1.4",
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "UNKNOWN",
+      "conditional_reason": "Applicabilité non établie",
+      "conditional_source": null,
+      "assumptions": [],
+      "conditional_only": false
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "title": "Set 'key chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.1",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "title": "Set 'key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.2",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "title": "Set 'key-string' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.3",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.4",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "title": "Set 'af-interface default' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.5",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "title": "Set 'authentication key-chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.6",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "title": "Set 'authentication mode md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.7",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.8",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.1.9",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Authentification explicite des zones OSPF",
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Authentification OSPFv2 évaluée par processus, zone et interface active",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), pp. 181–184",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire OSPFv2 et interfaces exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Clés MD5 OSPF par interface; couverture attestée nécessaire",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "evidence_origin": "DIRECT_TARGETED_PREDICATE",
+      "applicability": "APPLICABLE",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "FAIL",
+      "conditional_reason": "Authentification OSPFv2 évaluée par processus, zone et interface active",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), pp. 181–184",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire OSPFv2 et interfaces exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "title": "Set 'key chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.3.1",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "title": "Set 'key' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.3.2",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "title": "Set 'key-string' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.3.3",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.3.4",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.rip"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.3.5",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "title": "Set 'neighbor password' (Automated)",
+      "status": "UNKNOWN",
+      "reason": "Applicabilité non établie",
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "evidence_origin": "SCOPE_UNDETERMINED",
+      "applicability": "UNDETERMINED",
+      "inventory_attested": false,
+      "historical_predicate_status": "UNKNOWN",
+      "conditional_status": "NOT_APPLICABLE",
+      "conditional_reason": "Aucune configuration du protocole observée; absence supposée exhaustive",
+      "conditional_source": "CIS Cisco IOS 15 Benchmark v4.1.1 (2022-04-11), p. voir recommandation 3.3.4.1",
+      "assumptions": [
+        "running-config déclaré complet",
+        "couverture du parsing et de l’IR supposée exhaustive",
+        "inventaire des protocoles exhaustif"
+      ],
+      "conditional_only": true
+    }
+  ],
+  "manual_controls": [
+    "3.1.2",
+    "3.2.1",
+    "3.2.2"
+  ],
+  "counts": {
+    "FAIL": 0,
+    "NOT_APPLICABLE": 0,
+    "PASS": 27,
+    "UNKNOWN": 60
+  },
+  "completeness_declared": true,
+  "completeness_verified": false,
+  "ios15_defaults_assumed": true,
+  "conditional_counts": {
+    "FAIL": 15,
+    "NOT_APPLICABLE": 25,
+    "PASS": 41,
+    "UNKNOWN": 6
+  },
+  "conditional_changes": 54,
+  "synthetic_lab": true
+}

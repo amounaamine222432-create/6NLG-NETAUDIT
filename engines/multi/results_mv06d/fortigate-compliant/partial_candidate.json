@@ -1,0 +1,40 @@
+{
+  "schema": "netaudit.evidence.v1",
+  "mode": "LAB_SYNTHETIC",
+  "vendor": "fortinet",
+  "device_id": "lab-fortigate-compliant",
+  "config_sha256": "3aa62d538d7981607593e919bd856c8fd8fa8eba44736fe278f05633f5c5ab2b",
+  "observations_sha256": "11629e9a722f6fabb66506cbda4fa07a6bf91c9ca74321073d77dfcc18f2cb65",
+  "reviewed_at": "2026-12-16T18:01:00Z",
+  "reviewer_id": "lab-synthetic",
+  "actual_verdicts_unchanged": true,
+  "evidence_truth_independently_verified": false,
+  "results": [
+    {
+      "id": "TMA-FORTIGATE-2.4.8",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "local_in_inventory_complete"
+      ],
+      "evidence_id": "lab-2.4.8",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    },
+    {
+      "id": "TMA-FORTIGATE-3.3",
+      "static_verdict": "UNKNOWN",
+      "candidate_verdict": "UNKNOWN",
+      "candidate_reason": "INCOMPLETE_SCOPE",
+      "missing_or_negative_fields": [
+        "isdb_inventory_complete"
+      ],
+      "evidence_id": "lab-3.3",
+      "artifact_sha256": null,
+      "qualification": "HYPOTHETICAL_SYNTHETIC_ONLY",
+      "actual_audit_verdict": "UNKNOWN"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "P6A_PLUS_330_SYNTHETIC_PASS",
+  "checks": {
+    "campaign_330": true,
+    "unit_p2": true,
+    "unit_p3": true,
+    "unit_p4": true,
+    "unit_p5": true,
+    "historical_440": true,
+    "p6a_997": true,
+    "metamorphic": true
+  },
+  "new_independent_blind_oracle_suite_complete": false,
+  "qualification": "Complete targeted 330-case campaign; 168 additional cases are template-derived. The independent blind oracle requirement is not closed. No live IOS or CIS90 qualification."
+}

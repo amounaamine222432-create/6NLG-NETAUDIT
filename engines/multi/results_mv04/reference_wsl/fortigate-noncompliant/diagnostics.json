@@ -1,0 +1,139 @@
+{
+  "vendor": "fortinet",
+  "source_sha256": "e9840a255927fc6b2cb91617753d163257f93373ecbb8a40e2ef3e5f2cb50b4f",
+  "parsed_statements": 27,
+  "mapped_field_paths": 9,
+  "mapped_line_numbers": [
+    1,
+    4,
+    20,
+    21,
+    26,
+    32
+  ],
+  "field_sources": {
+    "device.software_version": [
+      1
+    ],
+    "system.identity.hostname": [
+      4
+    ],
+    "interfaces.wan1.ipv4.addresses": [
+      20
+    ],
+    "system.management.ssh.enabled": [
+      21
+    ],
+    "system.management.telnet.enabled": [
+      21
+    ],
+    "system.management.http.enabled": [
+      21
+    ],
+    "system.management.https.enabled": [
+      21
+    ],
+    "system.aaa.local_users": [
+      26
+    ],
+    "system.snmp.enabled": [
+      32
+    ]
+  },
+  "parse_issues": [],
+  "unmapped_statements": [
+    [
+      5,
+      "NO_MAPPING"
+    ],
+    [
+      6,
+      "NO_MAPPING"
+    ],
+    [
+      7,
+      "NO_MAPPING"
+    ],
+    [
+      8,
+      "NO_MAPPING"
+    ],
+    [
+      9,
+      "NO_MAPPING"
+    ],
+    [
+      10,
+      "NO_MAPPING"
+    ],
+    [
+      14,
+      "NO_MAPPING"
+    ],
+    [
+      15,
+      "NO_MAPPING"
+    ],
+    [
+      26,
+      "NO_MAPPING"
+    ],
+    [
+      27,
+      "NO_MAPPING"
+    ],
+    [
+      36,
+      "NO_MAPPING"
+    ],
+    [
+      39,
+      "NO_MAPPING"
+    ],
+    [
+      46,
+      "NO_MAPPING"
+    ],
+    [
+      47,
+      "NO_MAPPING"
+    ],
+    [
+      48,
+      "NO_MAPPING"
+    ],
+    [
+      49,
+      "NO_MAPPING"
+    ],
+    [
+      50,
+      "NO_MAPPING"
+    ],
+    [
+      51,
+      "NO_MAPPING"
+    ],
+    [
+      52,
+      "NO_MAPPING"
+    ],
+    [
+      53,
+      "NO_MAPPING"
+    ],
+    [
+      54,
+      "NO_MAPPING"
+    ],
+    [
+      55,
+      "NO_MAPPING"
+    ]
+  ],
+  "completeness": "NOT_ATTESTED",
+  "audit_ready": false,
+  "operational_evidence": false,
+  "absence_inference": false,
+  "status": "PARTIAL_MAPPING"
+}

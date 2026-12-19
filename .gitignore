@@ -1,0 +1,127 @@
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Resultats generes
+/outputs/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Sauvegardes
+*.bak
+*.v2bak
+*.pre_topology
+
+# IDE et systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+EOFcat > .gitignore <<'EOF'
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Resultats generes
+/outputs/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Sauvegardes
+*.bak
+*.v2bak
+*.pre_topology
+
+# IDE et systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Journaux historiques proteges par SHA256
+!/engines/cisco/joint/reports_local/cis_preflight_local.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/campaign330.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/historical.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/launcher.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/unit_p2.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/unit_p3.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/unit_p4.log
+!/engines/cisco/joint/reports_local/ndts_reexecution/unit_p5.log
+!/engines/cisco/joint/reports_local/qualification_final.log
+!/engines/cisco/joint/reports_local/qualification_final/cis_ir_1.log
+!/engines/cisco/joint/reports_local/qualification_final/cis_ir_2.log
+!/engines/cisco/joint/reports_local/qualification_final/cis_ir_None.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/cis/smoke.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_insecure/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/cis/smoke.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_aligned_secure/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_missing_config.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_missing_config/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/cis/smoke.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_missing_runtime/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/cis/smoke.log
+!/engines/cisco/joint/reports_local/qualification_final/ssh_runtime_drift/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/tampered.log
+!/engines/cisco/joint/reports_local/qualification_final/tampered/ndts.log
+!/engines/cisco/joint/reports_local/qualification_final/temporal.log
+!/engines/cisco/joint/reports_local/qualification_final/temporal/cis/smoke.log
+!/engines/cisco/joint/reports_local/qualification_final/temporal/ndts.log
+!/engines/cisco/joint/reports_local/smoke.log
+!/engines/cisco/joint/reports_local/smoke/cis/smoke.log
+!/engines/cisco/joint/reports_local/smoke/ndts.log
+!/engines/cisco/joint/reports_local/unit_tests.log
+!/engines/cisco_final/historical.log
+!/engines/cisco_final/tests.log
+!/engines/cisco_final/tests_final.log
+!/engines/multi/results_final/tests.log
+!/engines/multi/results_final2/tests.log
+!/engines/multi/results_final3/tests.log
+!/engines/multi/results_local/tests.log
+!/engines/multi/results_mv04/tests.log
+!/engines/multi/results_mv05cd/tests_all.log
+!/engines/multi/results_mv06a/tests_all.log
+!/engines/multi/results_mv07/historical_local.log
+!/engines/multi/results_plus/tests.log
+!/engines/multi/results_pp/tests.log
+!/topology/historical_local.log
+!/topology_replay_v1/historical_local.log

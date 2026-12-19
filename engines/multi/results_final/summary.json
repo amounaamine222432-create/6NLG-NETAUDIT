@@ -1,0 +1,135 @@
+{
+  "fortigate-compliant": {
+    "counts": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "before": {
+      "PASS": 18,
+      "UNKNOWN": 33,
+      "MANUAL": 13
+    },
+    "coverage": {
+      "CANDIDATE_EVALUATOR": 44,
+      "MANUAL": 13,
+      "DIAGNOSTIC_ONLY": 7
+    },
+    "unknown_reasons": {
+      "ABSENCE_NOT_ATTESTED": 12,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 4,
+      "INCOMPLETE_CONJUNCTION": 7,
+      "SNMP_COMMUNITY_AND_USER_INVENTORY_NOT_ATTESTED": 1,
+      "LOCAL_IN_POLICY_EFFECTIVENESS_NOT_ATTESTED": 1,
+      "PROFILE_OR_POLICY_WITNESS_REQUIRES_SCOPE": 2,
+      "ISDB_POLICY_ACTION_AND_COVERAGE_NOT_ATTESTED": 1,
+      "PROFILE_WITNESS_MISSING": 3,
+      "PROFILE_INVENTORY_NOT_ATTESTED": 1,
+      "AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED": 1
+    }
+  },
+  "fortigate-noncompliant": {
+    "counts": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "before": {
+      "UNKNOWN": 41,
+      "FAIL": 10,
+      "MANUAL": 13
+    },
+    "coverage": {
+      "CANDIDATE_EVALUATOR": 44,
+      "MANUAL": 13,
+      "DIAGNOSTIC_ONLY": 7
+    },
+    "unknown_reasons": {
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 9,
+      "INCOMPLETE_CONJUNCTION": 16,
+      "SNMP_COMMUNITY_AND_USER_INVENTORY_NOT_ATTESTED": 1,
+      "ABSENCE_NOT_ATTESTED": 5,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 2,
+      "PROFILE_WITNESS_MISSING": 5,
+      "POSITIVE_WITNESS_MISSING": 1,
+      "PROFILE_INVENTORY_NOT_ATTESTED": 1,
+      "AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED": 1
+    }
+  },
+  "juniper-junos-compliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 97,
+      "PASS": 47,
+      "FAIL": 2
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 108,
+      "PASS": 38
+    },
+    "coverage": {
+      "MANUAL": 32,
+      "NOT_IMPLEMENTED": 29,
+      "CANDIDATE_EVALUATOR": 114,
+      "DIAGNOSTIC_ONLY": 3
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 29,
+      "ABSENCE_NOT_ATTESTED": 26,
+      "LOOPBACK_INVENTORY_NOT_ATTESTED": 1,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 15,
+      "SNMP_INVENTORY_NOT_ATTESTED": 3,
+      "CLIENT_LIST_INVENTORY_NOT_ATTESTED": 1,
+      "SNMP_USER_INVENTORY_NOT_ATTESTED": 2,
+      "POSITIVE_WITNESS_MISSING": 9,
+      "ALL_MANAGEMENT_LISTENERS_NOT_ATTESTED": 1,
+      "REST_CIPHER_POLICY_NOT_ATTESTED": 1,
+      "SYSLOG_HOST_WITNESS_MISSING": 1,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 1,
+      "MODEL_AND_NAMING_POLICY_NOT_ATTESTED": 1,
+      "SUBCRITERION_WITNESS_ONLY": 2,
+      "AAA_FALLBACK_BEHAVIOR_NOT_ATTESTED": 1,
+      "USER_INVENTORY_NOT_ATTESTED": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1,
+      "NTP_INVENTORY_NOT_ATTESTED": 1
+    }
+  },
+  "juniper-junos-noncompliant": {
+    "counts": {
+      "MANUAL": 32,
+      "UNKNOWN": 122,
+      "PASS": 3,
+      "FAIL": 21
+    },
+    "before": {
+      "MANUAL": 32,
+      "UNKNOWN": 126,
+      "PASS": 2,
+      "FAIL": 18
+    },
+    "coverage": {
+      "MANUAL": 32,
+      "NOT_IMPLEMENTED": 29,
+      "CANDIDATE_EVALUATOR": 114,
+      "DIAGNOSTIC_ONLY": 3
+    },
+    "unknown_reasons": {
+      "EVALUATOR_NOT_IMPLEMENTED": 29,
+      "FILTER_REFERENCE_NOT_RESOLVED": 1,
+      "ABSENCE_NOT_ATTESTED": 15,
+      "MISSING_OR_INCOMPLETE_EVIDENCE": 27,
+      "CLIENT_LIST_INVENTORY_NOT_ATTESTED": 1,
+      "SNMP_USER_INVENTORY_NOT_ATTESTED": 2,
+      "POSITIVE_WITNESS_MISSING": 24,
+      "MISSING_OR_CONFLICTING_EXPLICIT_VALUE": 15,
+      "CERTIFICATE_IDENTITY_NOT_ATTESTED": 1,
+      "ALL_MANAGEMENT_LISTENERS_NOT_ATTESTED": 1,
+      "REST_CIPHER_POLICY_NOT_ATTESTED": 1,
+      "SYSLOG_HOST_WITNESS_MISSING": 2,
+      "INCOMPLETE_CONJUNCTION": 1,
+      "USER_INVENTORY_NOT_ATTESTED": 1,
+      "NTP_SERVER_WITNESS_MISSING": 1
+    }
+  }
+}

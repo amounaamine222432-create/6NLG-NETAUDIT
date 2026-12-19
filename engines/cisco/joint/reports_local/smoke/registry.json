@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "CIS-1.1.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.8",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.9",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.10",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.1.11",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.8",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.9",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.10",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.2.11",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.3.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.3.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.3.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.4.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.4.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.4.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.8",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.9",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-1.5.10",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.1.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.1.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.1.8",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.2.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.3.1.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.3.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.3.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.3.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.3.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.4.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.4.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.4.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-2.4.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.1.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.6",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.7",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.8",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.1.9",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.2.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.2.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.3.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.3.2",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.3.3",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.3.4",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.3.5",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.3.4.1",
+    "engine": "CIS90",
+    "manual": false
+  },
+  {
+    "id": "CIS-3.1.2",
+    "engine": "CIS90",
+    "manual": true
+  },
+  {
+    "id": "CIS-3.2.1",
+    "engine": "CIS90",
+    "manual": true
+  },
+  {
+    "id": "CIS-3.2.2",
+    "engine": "CIS90",
+    "manual": true
+  },
+  {
+    "id": "NDTS-1.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "identité canonique unique et non ambiguë",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ensemble attendu inclus dans observé complet",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ports locaux/distants réciproques pour le lien",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "liens requis inclus dans graphe observé complet",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "chaque frontière requise associée à une interface identifiée",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "rôle observé appartient aux rôles permis pour équipement",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "équipements observés inclus dans liste autorisée",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "intersection liens confirmés et interdits vide",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "affectation observée appartient aux zones autorisées",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-1.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "écart symétrique entre graphes inclus dans changements autorisés",
+    "family": "Architecture"
+  },
+  {
+    "id": "NDTS-2.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune adresse dupliquée hors exceptions explicites dans même domaine",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "adresses mutuellement joignables selon type de lien et modèle IP",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "masques satisfont contrainte de liaison",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun chevauchement interdit hors exceptions",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "état admin et oper UP selon politique",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "couple observé appartient aux couples permis",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "admin down",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "encapsulation et VLAN compatibles aux extrémités",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "adresse rôle et état satisfont politique",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-2.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "tous flux sources interdits rejetés par mécanismes effectifs",
+    "family": "Interfaces"
+  },
+  {
+    "id": "NDTS-3.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "route active résolue couvre préfixe selon politique",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "résolution récursive termine sur adjacency valide",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "défaut présent si requis et next-hop autorisé",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune branche accessible ne répète état de forwarding hors TTL",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune branche requise ne se termine en abandon de routage interdit",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune route installée correspondant à interdiction définie",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "état dans ensemble attendu pour type réseau et rôles DR",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "identités et interfaces compatibles des deux côtés",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "area IDs et options de zone compatibles selon type lien",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "mécanismes et clés effectives compatibles et permis sans divulgation",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.11",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "session Established et famille attendue opérationnelle",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.12",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "AS effectifs compatibles avec politique et configuration des pairs",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.13",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "préfixes annoncés et acceptés inclus dans ensembles autorisés",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.14",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "relations et préfixes redistribués respectent politique",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-3.15",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "toutes branches pertinentes traversent waypoints dans ordre requis",
+    "family": "Routage"
+  },
+  {
+    "id": "NDTS-4.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "filtre effectif appliqué au point requis",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "objet référencé existe dans espace de noms correct",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "binding effectif égale direction requise",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "intersection ensemble accepté et interdit vide",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ensemble effectif de ACE couvre comportement requis",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "suppression ACE modifie sémantique pertinente ou exception autorisée",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "première ACE correspondante donne action attendue",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "action des paquets hors ACE explicites égale action prescrite",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "filtre local rejette sources admin interdites",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ACL rejette sources interdites au point d'entrée",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.11",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "chaque branche requise respecte décisions ACL attendues",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.12",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune branche pertinente ne franchit tous les filtres concernés",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.13",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "décisions aller et retour permettent réponse selon état protocolaire",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.14",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ACE effective possède mécanisme logging requis",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-4.15",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "composition ordonnée des filtres satisfait politique",
+    "family": "ACL"
+  },
+  {
+    "id": "NDTS-5.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "rôles effectifs compatibles avec direction et modèle NAT requis",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "toutes références ACL pool interface route-map existent dans contexte",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun tuple externe simultanément applicable ne mappe vers destinations incompatibles",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "bornes valides et plage incluse dans allocation autorisée",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "ensemble sélectionné respecte sources requises et interdites",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "mapping réalisable pour flux selon ressources et profil",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun flux interdit atteint publication par modèle de forwarding",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune translation ne permet accès interdit à actif",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "décisions effectives aux stades pré/post translation conformes",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "route post translation résolue vers destination attendue",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.11",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "transformation effective satisfait politique et sélecteurs VPN",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-5.12",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "mesures sur fenêtre respectent seuils et mappings autorisés",
+    "family": "NAT"
+  },
+  {
+    "id": "NDTS-6.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "toutes zones requises identifiées avec membres",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun flux externe interdit atteint LAN",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "accessibilité entre zones satisfait matrice",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "accessibilité gestion conforme",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "accessibilité entre segments conforme",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "sources pouvant atteindre actif incluses dans autorisées et accès requis possibles",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "flux inter-sites conformes",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune importation ou accessibilité inter-VRF interdite",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "accessibilité effective correspond aux flux requis et interdits",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-6.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune branche pertinente ne contourne point requis",
+    "family": "Segmentation"
+  },
+  {
+    "id": "NDTS-7.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "état tunnel et session compatible avec mode exigé",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "identité et endpoint appartiennent aux pairs permis",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "intersection propositions permises et compatibles non vide et négociation conforme si exigée",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "suite négociée appartient aux suites permises",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "méthode et identité effectives autorisées",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "SA entrantes et sortantes nécessaires établies",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "sélecteurs négociés couvrent requis sans inclure interdits",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "flux protégé reste non traduit au stade prescrit",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune branche accessible ne transporte flux en clair dans zone protégée",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-7.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "accessibilité à travers VPN conforme à politique",
+    "family": "VPN"
+  },
+  {
+    "id": "NDTS-8.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "service activé et paramètres effectifs conformes au profil exigé",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "modulus clé associée au service >= minimum défini",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune source interdite atteint service gestion",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "preuve authentification effective sur serveur requis satisfait fenêtre et politique",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "chaîne de méthodes et conditions de secours conformes",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "utilisateurs requis présents et niveaux et algorithmes permis",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "synchronisé sur source autorisée",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "niveau de preuve exigé démontre disponibilité destination",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "événements requis corrélés aux accusés du collecteur dans fenêtre",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-8.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun service interdit accessible depuis sources concernées",
+    "family": "Services"
+  },
+  {
+    "id": "NDTS-9.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "liaisons de secours présentes et dans état requis",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "nombre chemins conformes indépendants >= seuil politique",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune défaillance unitaire interdite ne coupe service critique",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "paramètres et rôles conformes au protocole et groupe",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "candidats de secours disponibles selon tracking et politique",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "flux critique atteint destination dans état panne selon preuve exigée",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun flux interdit atteint destination dans scénario panne",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-9.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "nombre alternatives opérationnelles indépendantes >= seuil",
+    "family": "Redondance"
+  },
+  {
+    "id": "NDTS-10.1",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "chaque delta config sémantique couvert par autorisation valide",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.2",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "chaque transition observée appartient aux transitions permises",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.3",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "delta sémantique ACL couvert par autorisation",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.4",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "delta mapping ou sélection couvert par autorisation",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.5",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "delta routes et politiques couvert selon nature config ou opérationnelle",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.6",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "delta liens confirmés couvert par autorisation",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.7",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucun nouveau flux interdit accessible entre snapshots",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.8",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "aucune perte non autorisée entre snapshots",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.9",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "propriétés de référence requises retrouvées après restauration",
+    "family": "Temporel"
+  },
+  {
+    "id": "NDTS-10.10",
+    "engine": "NDTS110",
+    "manual": false,
+    "description": "identité date provenance et intégrité de snapshots vérifiables",
+    "family": "Temporel"
+  }
+]

@@ -1,0 +1,1058 @@
+{
+  "controls": [
+    {
+      "cis_id": "1.1.1",
+      "title": "Enable 'aaa new-model' (Automated)",
+      "ir_paths": [
+        "system.aaa.enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": false,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.2",
+      "title": "Enable 'aaa authentication login' (Automated)",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.3",
+      "title": "Enable 'aaa authentication enable default' (Automated)",
+      "ir_paths": [
+        "system.aaa.enabled",
+        "system.aaa.authentication_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.4",
+      "title": "Set 'login authentication for 'line con 0' (Automated)",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.5",
+      "title": "Set 'login authentication for 'line tty' (Automated)",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "scope": "tty",
+      "operational_command": "show line",
+      "inventory_attestation_supported": false,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.6",
+      "title": "Set 'login authentication for 'line vty' (Automated)",
+      "ir_paths": [
+        "system.management.lines",
+        "system.aaa.authentication_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Fournir les lignes VTY effectives, leur ordre et les méthodes AAA associées."
+    },
+    {
+      "cis_id": "1.1.7",
+      "title": "Set 'aaa accounting' to log all privileged use commands using 'commands 15' (Automated)",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.8",
+      "title": "Set 'aaa accounting connection' (Automated)",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.9",
+      "title": "Set 'aaa accounting exec' (Automated)",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.10",
+      "title": "Set 'aaa accounting network' (Automated)",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.1.11",
+      "title": "Set 'aaa accounting system' (Automated)",
+      "ir_paths": [
+        "system.aaa.accounting_method_lists"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.1",
+      "title": "Set 'privilege 1' for local users (Automated)",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.2",
+      "title": "Set 'transport input ssh' for 'line vty' connections (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Fournir les transports effectifs des lignes VTY et les plages sans chevauchement."
+    },
+    {
+      "cis_id": "1.2.3",
+      "title": "Set 'no exec' for 'line aux 0' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": "aux",
+      "operational_command": "show line",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.4",
+      "title": "Create 'access-list' for use with 'line vty' (Automated)",
+      "ir_paths": [
+        "security.acls"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Fournir les réseaux administrateurs autorisés et la politique ACL attendue (revue manuelle)."
+    },
+    {
+      "cis_id": "1.2.5",
+      "title": "Set 'access-class' for 'line vty' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Fournir les plages VTY effectives et ACL entrantes, sans déduire leur politique métier."
+    },
+    {
+      "cis_id": "1.2.6",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes for 'line aux 0' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": "aux",
+      "operational_command": "show line",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.7",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line console 0' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.8",
+      "title": "Set 'exec-timeout' less than or equal to 10 minutes 'line tty' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": "tty",
+      "operational_command": "show line",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.9",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.10",
+      "title": "Set 'exec-timeout' to less than or equal to 10 minutes 'line vty' (Automated) ",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.2.11",
+      "title": "Set 'transport input none' for 'line aux 0' (Automated)",
+      "ir_paths": [
+        "system.management.lines"
+      ],
+      "scope": "aux",
+      "operational_command": "show line",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.3.1",
+      "title": "Set the 'banner-text' for 'banner exec' (Automated)",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.3.2",
+      "title": "Set the 'banner-text' for 'banner login' (Automated)",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.3.3",
+      "title": "Set the 'banner-text' for 'banner motd' (Automated)",
+      "ir_paths": [
+        "system.identity.banners"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.4.1",
+      "title": "Set 'password' for 'enable secret' (Automated)",
+      "ir_paths": [
+        "system.aaa.enable_secret_configured"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.4.2",
+      "title": "Enable 'service password-encryption' (Automated)",
+      "ir_paths": [
+        "system.ip_services.password_encryption_service"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.4.3",
+      "title": "Set 'username secret' for all local users (Automated)",
+      "ir_paths": [
+        "system.aaa.local_users"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.1",
+      "title": "Set 'no snmp-server' to disable SNMP when unused (Automated)",
+      "ir_paths": [
+        "system.snmp.enabled"
+      ],
+      "scope": "snmp_required",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.2",
+      "title": "Unset 'private' for 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Confirmer la classification de la communauté interdite private, sans divulguer de secret."
+    },
+    {
+      "cis_id": "1.5.3",
+      "title": "Unset 'public' for 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Confirmer la classification de la communauté interdite public, sans divulguer de secret."
+    },
+    {
+      "cis_id": "1.5.4",
+      "title": "Do not set 'RW' for any 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.5",
+      "title": "Set the ACL for each 'snmp-server community' (Automated)",
+      "ir_paths": [
+        "system.snmp.communities"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.6",
+      "title": "Create an 'access-list' for use with SNMP (Automated)",
+      "ir_paths": [
+        "security.acls"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Fournir la politique d’accès SNMP autorisée et les ACL associées."
+    },
+    {
+      "cis_id": "1.5.7",
+      "title": "Set 'snmp-server host' when using SNMP (Automated)",
+      "ir_paths": [
+        "system.snmp.hosts"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.8",
+      "title": "Set 'snmp-server enable traps snmp' (Automated)",
+      "ir_paths": [
+        "system.snmp.snmp_traps_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.9",
+      "title": "Set 'priv' for each 'snmp-server group' using SNMPv3 (Automated)",
+      "ir_paths": [
+        "system.snmp.groups"
+      ],
+      "scope": "snmp_groups",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "1.5.10",
+      "title": "Require 'aes 128' as minimum for 'snmp-server user' when using SNMPv3 (Automated)",
+      "ir_paths": [
+        "system.snmp.users"
+      ],
+      "scope": "snmp_users",
+      "operational_command": "show snmp user",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Fournir un inventaire SNMPv3 expurgé, incluant les algorithmes de chiffrement."
+    },
+    {
+      "cis_id": "2.1.1.1.1",
+      "title": "Set the 'hostname' (Automated)",
+      "ir_paths": [
+        "system.identity.hostname"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.1.1.2",
+      "title": "Set the 'ip domain-name' (Automated)",
+      "ir_paths": [
+        "system.identity.domain_name"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.1.1.3",
+      "title": "Set 'modulus' to greater than or equal to 2048 for 'crypto key generate rsa' (Automated)",
+      "ir_paths": [
+        "system.management.ssh.rsa_modulus_bits"
+      ],
+      "scope": null,
+      "operational_command": "show crypto key mypubkey rsa",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.1.1.4",
+      "title": "Set 'seconds' for 'ip ssh timeout' (Automated)",
+      "ir_paths": [
+        "system.management.ssh.timeout_seconds"
+      ],
+      "scope": null,
+      "operational_command": "show ip ssh",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.1.1.5",
+      "title": "Set maximimum value for 'ip ssh authentication-retries' (Automated) . 98",
+      "ir_paths": [
+        "system.management.ssh.authentication_retries"
+      ],
+      "scope": null,
+      "operational_command": "show ip ssh",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.1.2",
+      "title": "Set version 2 for 'ip ssh version' (Automated)",
+      "ir_paths": [
+        "system.management.ssh.version"
+      ],
+      "scope": null,
+      "operational_command": "show ip ssh",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.2",
+      "title": "Set 'no cdp run' (Automated)",
+      "ir_paths": [
+        "system.ip_services.cdp_global_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.3",
+      "title": "Set 'no ip bootp server' (Automated)",
+      "ir_paths": [
+        "system.ip_services.bootp_server_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.4",
+      "title": "Set 'no service dhcp' (Automated)",
+      "ir_paths": [
+        "system.ip_services.dhcp_service_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.5",
+      "title": "Set 'no ip identd' (Automated)",
+      "ir_paths": [
+        "system.ip_services.identd_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.6",
+      "title": "Set 'service tcp-keepalives-in' (Automated)",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_in_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.7",
+      "title": "Set 'service tcp-keepalives-out' (Automated)",
+      "ir_paths": [
+        "system.ip_services.tcp_keepalives_out_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.1.8",
+      "title": "Set 'no service pad' (Automated)",
+      "ir_paths": [
+        "system.ip_services.pad_service_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.1",
+      "title": "Set 'logging on' (Automated)",
+      "ir_paths": [
+        "system.logging.enabled"
+      ],
+      "scope": null,
+      "operational_command": "show logging",
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.2",
+      "title": "Set 'buffer size' for 'logging buffered' (Automated)",
+      "ir_paths": [
+        "system.logging.buffered_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.3",
+      "title": "Set 'logging console critical' (Automated)",
+      "ir_paths": [
+        "system.logging.console_severity"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.4",
+      "title": "Set IP address for 'logging host' (Automated)",
+      "ir_paths": [
+        "system.logging.destinations"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.5",
+      "title": "Set 'logging trap informational' (Automated)",
+      "ir_paths": [
+        "system.logging.trap_severity"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.6",
+      "title": "Set 'service timestamps debug datetime' (Automated)",
+      "ir_paths": [
+        "system.logging.timestamps"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.2.7",
+      "title": "Set 'logging source interface' (Automated)",
+      "ir_paths": [
+        "system.logging.source_interface"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.3.1.1",
+      "title": "Set 'ntp authenticate' (Automated)",
+      "ir_paths": [
+        "system.ntp.authentication_enabled"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.3.1.2",
+      "title": "Set 'ntp authentication-key' (Automated)",
+      "ir_paths": [
+        "system.ntp.authentication_keys"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.3.1.3",
+      "title": "Set the 'ntp trusted-key' (Automated)",
+      "ir_paths": [
+        "system.ntp.trusted_key_ids"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.3.1.4",
+      "title": "Set 'key' for each 'ntp server' (Automated)",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.3.2",
+      "title": "Set 'ip address' for 'ntp server' (Automated)",
+      "ir_paths": [
+        "system.ntp.servers"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.4.1",
+      "title": "Create a single 'interface loopback' (Automated)",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.4.2",
+      "title": "Set AAA 'source-interface' (Automated)",
+      "ir_paths": [
+        "system.aaa.radius_source_interface"
+      ],
+      "scope": "aaa_remote",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.4.3",
+      "title": "Set 'ntp source' to Loopback Interface (Automated)",
+      "ir_paths": [
+        "system.ntp.source_interface"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "2.4.4",
+      "title": "Set 'ip tftp source-interface' to the Loopback Interface (Automated)",
+      "ir_paths": [
+        "system.file_transfer"
+      ],
+      "scope": "tftp",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.1.1",
+      "title": "Set 'no ip source-route' (Automated)",
+      "ir_paths": [
+        "system.ip_services.source_routing"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.1.3",
+      "title": "Set 'no interface tunnel' (Automated)",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "scope": null,
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": false,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.1.4",
+      "title": "Set 'ip verify unicast source reachable-via' (Automated)",
+      "ir_paths": [
+        "interfaces"
+      ],
+      "scope": "urpf",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Préciser les interfaces soumises à uRPF et les preuves de configuration, revue de périmètre."
+    },
+    {
+      "cis_id": "3.3.1.1",
+      "title": "Set 'key chain' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "eigrp",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.2",
+      "title": "Set 'key' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "eigrp",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.3",
+      "title": "Set 'key-string' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "eigrp",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.4",
+      "title": "Set 'address-family ipv4 autonomous-system' (Automated)",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "scope": "eigrp_named",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.5",
+      "title": "Set 'af-interface default' (Automated)",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "scope": "eigrp_named",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.6",
+      "title": "Set 'authentication key-chain' (Automated)",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "scope": "eigrp_named",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.7",
+      "title": "Set 'authentication mode md5' (Automated)",
+      "ir_paths": [
+        "routing.eigrp"
+      ],
+      "scope": "eigrp_named",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.8",
+      "title": "Set 'ip authentication key-chain eigrp' (Automated)",
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "scope": "eigrp_classic",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.1.9",
+      "title": "Set 'ip authentication mode eigrp' (Automated)",
+      "ir_paths": [
+        "routing.eigrp_interfaces"
+      ],
+      "scope": "eigrp_classic",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.2.1",
+      "title": "Set 'authentication message-digest' for OSPF area (Automated)",
+      "ir_paths": [
+        "routing.ospf"
+      ],
+      "scope": "ospf",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.2.2",
+      "title": "Set 'ip ospf message-digest-key md5' (Automated)",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "scope": "ospf",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.3.1",
+      "title": "Set 'key chain' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "ripv2",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.3.2",
+      "title": "Set 'key' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "ripv2",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.3.3",
+      "title": "Set 'key-string' (Automated)",
+      "ir_paths": [
+        "routing.key_chains"
+      ],
+      "scope": "ripv2",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.3.4",
+      "title": "Set 'ip rip authentication key-chain' (Automated)",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "scope": "ripv2",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.3.5",
+      "title": "Set 'ip rip authentication mode' to 'md5' (Automated)",
+      "ir_paths": [
+        "routing.interface_authentication"
+      ],
+      "scope": "ripv2",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    },
+    {
+      "cis_id": "3.3.4.1",
+      "title": "Set 'neighbor password' (Automated)",
+      "ir_paths": [
+        "routing.bgp"
+      ],
+      "scope": "bgp",
+      "operational_command": null,
+      "inventory_attestation_supported": true,
+      "exception_review_supported": true,
+      "review_hint": "Revue des données IR et de la condition CIS; aucune décision directe à partir d’une note."
+    }
+  ],
+  "manual_controls": [
+    "3.1.2",
+    "3.2.1",
+    "3.2.2"
+  ]
+}

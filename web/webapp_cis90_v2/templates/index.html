@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6NLG NetAudit · CIS90</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='css/app.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/diagnostics.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/netaudit_legacy_theme.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/v6.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/proxy.css') }}">
+{% if vendor == "cisco" %}<script src="{{ url_for('static',filename='js/app.js') }}" defer></script>{% endif %}
+{% if vendor == "cisco" %}<script src="{{ url_for('static',filename='js/unknown_workflow.js') }}" defer></script>{% endif %}
+<script src="{{ url_for('static',filename='js/vendor_unified.js') }}" defer></script>
+<link rel="stylesheet" href="{{ url_for('static',filename='css/vendor_unified.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/unknown_workflow.css') }}"></head>
+<body data-csrf="{{ csrf }}" data-vendor="{{ vendor }}" class="{% if vendor != 'cisco' %}vendor-mode{% endif %}">
+<div class="shell">
+  <aside class="sidebar"><div class="brand"><span class="brand-logo">◈</span><div><strong>net<span class="brand-accent">audit</span></strong><small>6NLG / SUP'COM</small></div></div>
+    <div class="side-caption">ESPACE DE TRAVAIL</div>
+    <a class="side-link active" href="#analyse">◈ &nbsp; Vue d'ensemble / Import</a>
+    <a class="side-link" href="#pipeline">◧ &nbsp; Pipeline</a>
+    <a class="side-link" href="{{ '#results' if vendor == 'cisco' else '#vendorResults' }}">▣ &nbsp; Résultats d’audit</a>
+    <a class="side-link" id="rulesNavLink" href="#controles">☷ &nbsp; Contrôles du référentiel</a>
+    <a class="side-link" href="/mv09#topology">◉ &nbsp; Audit topologique</a>
+    <a class="side-link" href="{{ '#unknown-resolver' if vendor == 'cisco' else '#vendorUnknown' }}">◈ &nbsp; Résolution UNKNOWN</a>
+    <a class="side-link" href="{{ '#complement' if vendor == 'cisco' else '#vendorComplement' }}">◧ &nbsp; Enrichissement / Fusion</a><a class="side-link" href="{{ '#reports' if vendor == 'cisco' else '#vendorReports' }}">▤ &nbsp; Rapports</a>
+    <a class="side-link" href="{{ url_for('code_source') }}">⌘ &nbsp; Code source</a>
+  </aside>
+  <main class="main"><header class="topbar"><span>Workspace <span class="crumb">/</span> <b>Dashboard {{ {"cisco":"CIS90", "fortinet":"FortiOS", "juniper":"Junos"}.get(vendor,"CIS") }}</b></span><span class="online"><i></i> {{ {"cisco":"CISCO IOS 15", "fortinet":"FORTINET FORTIOS", "juniper":"JUNIPER JUNOS"}.get(vendor,"CISCO IOS 15") }} · MOTEUR MV08 <span class="avatar">6N</span></span></header>
+    <section class="hero compact-hero"><div class="eyebrow">NETAUDIT · 6NLG × SUP'COM</div><h1>Audit des configurations réseau</h1><p>Cisco IOS 15 · FortiOS · Junos · Squid · NGINX — un seul espace d’audit</p></section>
+    <section class="panel import" id="analyse"><div class="section-label">PHASE 1 · AUDIT INITIAL</div><h2>Importer une configuration {{ {"cisco":"Cisco IOS 15", "fortinet":"Fortinet FortiOS", "juniper":"Juniper Junos"}.get(vendor,"Cisco IOS 15") }}</h2>
+      <p>Un fichier .cfg, .conf ou .txt (1 Mio maximum). {% if vendor == "cisco" %}Les secrets sont masqués avant affichage et export.{% else %}Attention : les données techniques peuvent contenir des secrets. Usage local uniquement.{% endif %}</p>
+      {% include "vendor_selector.html" %}
+      <form id="analyzeForm"><label class="dropzone" for="configuration"><span class="upload-symbol">⇧</span><strong id="fileLabel">Choisir une configuration {{ {"cisco":"IOS", "fortinet":"FortiOS", "juniper":"Junos"}.get(vendor,"IOS") }}</strong><small>Cliquer pour sélectionner un fichier</small></label>
+      <input type="file" id="configuration" accept=".cfg,.conf,.txt" required hidden>
+      {% if vendor != 'cisco' %}
+      <div class="detail-card"><h3>Preuves complémentaires (facultatif)</h3>
+      <p>Import en un seul ZIP contenant les captures documentées pour cet équipement. Ces preuves seront qualifiées par le moteur MV08 ; elles ne remplacent pas l'audit STRICT.</p>
+      <label for="vendorDeviceId">Identifiant de l’équipement</label><input id="vendorDeviceId" placeholder="Ex. F1 ou J1" maxlength="32">
+      <label for="vendorEvidence">Archive des preuves (.zip)</label><input id="vendorEvidence" type="file" accept=".zip">
+      </div>
+      {% endif %}
+      <fieldset class="detail-card {% if vendor != 'cisco' %}cisco-only{% endif %}"><legend>Portée de l’audit (choix obligatoire)</legend>
+      <label class="check"><input type="radio" name="scope" id="partial" value="partial" {% if vendor == 'cisco' %}required{% endif %}> Extrait partiel — aucune absence supposée.</label>
+      <label class="check"><input type="radio" name="scope" id="complete" value="complete" {% if vendor == 'cisco' %}required{% endif %}> Je déclare le running-config exhaustif pour le périmètre audité.</label>
+      <small class="hint">Aucune valeur par défaut constructeur n’est utilisée. La complétude est déclarée, non vérifiée.</small></fieldset>
+      <button class="primary" type="submit" id="analyzeBtn">Lancer l’analyse ↗</button></form>
+      <p id="feedback" role="status" aria-live="polite">En attente d'un fichier…</p></section>
+    <details id="pipeline" class="pipeline"><summary>Progression technique</summary><div class="section-label">PROGRESSION RÉELLE</div><h2>Pipeline connecté</h2>
+      <div class="stages"><div class="stage" id="stageParsing" data-status="idle"><b>01</b><div><strong>Parsing {{ "TTP" if vendor == "cisco" else ("FortiOS" if vendor == "fortinet" else "Junos") }}</strong><small>Extraction des commandes</small></div><span>EN ATTENTE</span></div>
+      <div class="stage" id="stageNormalization" data-status="idle"><b>02</b><div><strong>Normalisation IR</strong><small>Contrat RouterContractV1</small></div><span>EN ATTENTE</span></div>
+      <div class="stage" id="stageAudit" data-status="idle"><b>03</b><div><strong>Moteur {{ {"cisco":"CIS90", "fortinet":"CIS64", "juniper":"CIS178"}.get(vendor,"CIS") }}</strong><small>Référentiel propre au constructeur</small></div><span>EN ATTENTE</span></div></div></details>
+    <section id="vendorResults" class="results hidden" aria-live="polite">
+      <div class="results-heading"><div><div class="section-label">RÉSULTATS DU MOTEUR MV08</div><h2>Résumé de l’audit individuel</h2></div></div>
+      <div class="device-card" id="vendorDeviceSummary"></div>
+      <div class="kpis" id="vendorKpis"></div>
+      <div class="detail-card" id="vendorAuditMeta"></div>
+      {% if vendor != 'cisco' %}<div class="tabs" role="tablist"><button type="button" class="tab active" data-vtab="source">Configuration source</button><button type="button" class="tab" data-vtab="diagnostics">Parsing détaillé</button><button type="button" class="tab" data-vtab="ir">Normalisation IR</button></div><div class="panel result-panel"><h3 id="vendorViewTitle"></h3><div id="vendorView"></div></div>{% endif %}
+      <p class="hint">Les résultats STRICT, les preuves et les statuts MANUAL/UNKNOWN ne doivent pas être assimilés à des conformités vérifiées sur matériel réel.</p>
+    </section>
+    <section id="results" class="results hidden"><div class="results-heading"><div><div class="section-label">RÉSULTATS EN DIRECT</div><h2 id="resultTitle">Données analysées</h2></div><button type="button" class="secondary-button" id="newAnalysis">↻ Nouvelle analyse</button></div>
+      <div class="device-card" id="deviceCard" aria-live="polite"></div>
+      <div class="detail-card"><label for="snapshotView">Configuration visualisée</label> <select id="snapshotView"><option value="initial">Initiale</option><option value="supplementary" disabled>Supplémentaire</option><option value="merged" disabled>Fusionnée</option></select><p id="snapshotNotice" role="status"></p></div><h3>Parsing du fichier sélectionné</h3><div class="kpis" id="parsingKpis"></div><h3 id="auditHeading">Verdicts CIS — configuration sélectionnée</h3><div class="kpis" id="kpis"></div>
+      <div class="audit-distribution" id="auditDistribution" aria-label="Répartition des verdicts"></div>
+      <div id="verdictLegend" hidden></div>
+      <div class="tabs" role="tablist" aria-label="Étapes du diagnostic"><button type="button" class="tab active" data-tab="source">Configuration source</button><button type="button" class="tab" data-tab="parsing">Parsing détaillé</button><button type="button" class="tab" data-tab="ir">Normalisation IR</button><button type="button" class="tab" data-tab="audit">Consulter les contrôles</button><button type="button" class="tab" data-tab="failures">Non-conformités</button></div>
+      <div class="panel result-panel" id="dataPanel"><div class="panel-toolbar"><strong id="viewTitle">Configuration initiale</strong></div><div id="content"></div></div>
+
+    </section>
+    <section id="controles" class="panel reports hidden" aria-labelledby="rulesSectionTitle">
+      <div class="section-label">ESPACE DÉDIÉ · CONTRÔLES {{ {"cisco":"CISCO IOS", "fortinet":"FORTIOS", "juniper":"JUNOS"}.get(vendor,"CIS") }}</div>
+      <h2 id="rulesSectionTitle">Référentiels et contrôles</h2>
+      <p>Les contrôles détaillés sont disponibles ici, après l'audit initial. L'accueil reste consacré à l'importation et au lancement de l'analyse.</p>
+      <div class="{% if vendor != 'cisco' %}cisco-only{% endif %}"><div class="family-nav" id="familyNav"><span>Accès rapide aux règles :</span><button type="button" data-family="1">01 · Administration</button><button type="button" data-family="2">02 · Services</button><button type="button" data-family="3">03 · Réseau</button><button type="button" data-action="failures">Voir les FAIL</button></div>
+      <div class="panel-toolbar"><div id="filters" class="filters"><label class="sr-only" for="statusFilter">Filtrer par état</label><select id="statusFilter"><option value="ALL">Tous les états</option><option>PASS</option><option>FAIL</option><option>UNKNOWN</option><option>NOT_APPLICABLE</option></select><label class="sr-only" for="familyFilter">Filtrer par famille</label><select id="familyFilter"><option value="ALL">Toutes les familles</option><option value="1">Chapitre 1 · Administration</option><option value="2">Chapitre 2 · Services</option><option value="3">Chapitre 3 · Réseau</option></select><label class="sr-only" for="searchRule">Rechercher une règle</label><input id="searchRule" placeholder="ID CIS, justification…"></div></div>
+      <div class="result-actions"><span id="resultCount"></span></div><div id="rulesContent" aria-live="polite"></div></div>
+      {% if vendor != 'cisco' %}<div class="vendor-controls"><div class="unknown-toolbar"><label for="vendorRuleSearch">Rechercher une règle</label><input id="vendorRuleSearch" type="search" placeholder="ID ou titre"><label for="vendorVerdictFilter">Verdict</label><select id="vendorVerdictFilter"><option value="ALL">Tous</option><option>PASS</option><option>FAIL</option><option>UNKNOWN</option><option>NOT_APPLICABLE</option><option>NA</option><option>MANUAL</option></select></div><p id="vendorRuleCount"></p><div id="vendorRules"></div></div>{% endif %}
+    </section>
+    <section id="unknown-resolver" class="panel reports hidden {% if vendor != 'cisco' %}cisco-only{% endif %}" aria-label="Resolution des UNKNOWN">
+      <div class="section-label">MV-09-C · CISCO IOS 15</div>
+      <h2>Résolution interactive des UNKNOWN</h2>
+      <p>Chaque règle affiche la preuve manquante et une commande de collecte à exécuter sur <strong>le même équipement</strong>. Les preuves complémentaires ne changent pas automatiquement un verdict.</p>
+      <p id="unknownSummary" class="hint">Exécuter un audit initial pour identifier les preuves manquantes.</p>
+      <div class="unknown-toolbar"><label for="unknownSearch">Rechercher une règle CIS</label><input id="unknownSearch" type="search" placeholder="Ex. 1.5.10, SSH, SNMP"></div>
+      <div id="unknownCards" class="unknown-cards" aria-live="polite"></div>
+      <div class="detail-card"><h3>Importer les preuves complémentaires en une seule fois</h3>
+        <p>Les <strong>extraits de configuration</strong> sont fusionnés puis audités de nouveau. Les sorties <strong>SHOW</strong> sont vérifiées et analysées par le moteur candidat Cisco. Les verdicts STRICT restent intacts.</p>
+        <form id="unknownBatchForm">
+          <label for="unknownCfgFiles">Extraits CFG supplémentaires (.cfg, .conf, .txt ; 10 maximum)</label>
+          <input id="unknownCfgFiles" type="file" accept=".cfg,.conf,.txt" multiple>
+          <label for="unknownShowFiles">Sorties SHOW complémentaires (.txt, .log, .show ; 20 maximum)</label>
+          <input id="unknownShowFiles" type="file" accept=".txt,.log,.show" multiple>
+          <label for="unknownShowManifest">Correspondance obligatoire fichier → commande exécutée (JSON) pour les sorties SHOW</label>
+          <textarea id="unknownShowManifest" rows="3" placeholder='{"show_ip_ssh.txt":"show ip ssh"}'></textarea>
+          <small>Inclure obligatoirement une sortie de « show version » pour vérifier le hostname. Les commandes admises sont celles du collecteur Cisco. La déclaration ne prouve pas l’authenticité matérielle.</small>
+          <label for="unknownShowCollectedAt">Date/heure de collecte SHOW (ISO 8601 avec fuseau)</label>
+          <input id="unknownShowCollectedAt" type="text" placeholder="2026-12-17T18:00:00+01:00">
+          <label class="check"><input id="unknownSameSnapshot" type="checkbox" required> Je confirme que tous les fichiers concernent le même équipement et le même instantané que la configuration initiale.</label>
+          <label class="check"><input id="unknownComplete" type="checkbox"> Je déclare la configuration fusionnée exhaustive pour le périmètre audité (cette affirmation n'est pas vérifiée automatiquement).</label>
+          <button id="unknownBatchButton" type="submit" class="primary">Importer et qualifier les preuves</button>
+        </form>
+        <p id="unknownBatchStatus" role="status" aria-live="polite"></p>
+        <div id="unknownBatchResults"></div>
+      </div>
+    </section>
+    <section id="complement" class="panel reports hidden {% if vendor != 'cisco' %}cisco-only{% endif %}"><details id="missingBlock"><summary>Informations manquantes et demandes à l’administrateur</summary><p id="adminMessage"></p><p id="baseComparison"></p><details><summary>Voir toutes les demandes par règle CIS</summary><div id="adminRequests"></div></details></details>
+    <div class="section-label">PHASE 2 · ENRICHISSEMENT ET RÉAUDIT</div><h2>Importer une configuration supplémentaire</h2><p>Le complément est parsé et normalisé séparément, puis fusionné au niveau des CFG brutes. Aucun défaut constructeur, aucun import de verdicts.</p><form id="fusionForm"><p><label for="supplementFile">Configuration complémentaire (.cfg / .txt)</label> <input id="supplementFile" type="file" accept=".cfg,.txt" required></p><fieldset class="detail-card"><legend>Conditions de fusion</legend><label class="check"><input type="checkbox" id="sameSnapshot" required> Je confirme le même équipement et le même instantané.</label><label class="check"><input type="checkbox" id="mergedComplete"> Je déclare la configuration fusionnée exhaustive pour le périmètre audité.</label><small>Sans déclaration, le réaudit est partiel. Une configuration fusionnée n’est pas nécessairement complète.</small></fieldset><button id="fusionButton" class="primary" type="submit">Analyser, fusionner et réauditer ↗</button></form><p id="fusionFeedback" role="status" aria-live="polite"></p><div id="fusionResult"></div></section><section id="reports" class="panel reports {% if vendor != 'cisco' %}cisco-only{% endif %}"><div class="section-label">RAPPORT FINAL CONSOLIDÉ · EXPORTS</div><h2>Les cinq rapports HTML</h2><p>Les fichiers apparaîtront une fois l'audit terminé.</p><div id="downloadLinks" class="download-grid"><span class="hint">Aucun rapport disponible pour le moment.</span></div></section>
+{% if vendor != 'cisco' %}
+<section id="vendorUnknown" class="panel reports hidden"><h2>Résolution des UNKNOWN</h2><p>Motifs natifs et collecte complémentaire. Les commandes proposées sont indicatives, pas une garantie de résolution.</p><div id="vendorUnknownCards"></div></section>
+<section id="vendorComplement" class="panel reports hidden"><h2>Enrichissement et réaudit</h2><p>Importer un ZIP de preuves au format natif MV08, ou remplacer la configuration par une capture complète du même équipement. Aucune concaténation automatique.</p><label>Identifiant équipement <input id="vendorExtraId"></label><label>ZIP de preuves <input id="vendorExtraZip" type="file" accept=".zip"></label><label>Configuration de remplacement (facultatif) <input id="vendorReplacement" type="file" accept=".cfg,.conf,.txt"></label><label><input type="checkbox" id="vendorConfirm"> Même équipement et instantané</label><button type="button" class="primary" id="vendorReaudit">Réanalyser</button><p id="vendorCompare"></p></section>
+<section id="vendorReports" class="panel reports hidden"><h2>Exports techniques</h2><p>Attention : les exports peuvent contenir des données sensibles.</p><div id="vendorExports"></div></section>
+{% endif %}
+    <footer>© SUP'COM × 6NLG · Analyse locale · Les résultats nécessitent une validation sémantique.</footer>
+  </main>
+</div></body></html>

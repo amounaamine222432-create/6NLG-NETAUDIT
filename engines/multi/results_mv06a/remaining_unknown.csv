@@ -1,0 +1,14 @@
+sample,id,title,reason
+fortigate-compliant,TMA-FORTIGATE-2.4.8,Virtual patching on the local-in management interface,VIRTUAL_PATCH_LICENSE_DATABASE_AND_SCOPE_REQUIRED
+fortigate-compliant,TMA-FORTIGATE-3.3,"Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",ISDB_OBJECTS_POLICY_ORDER_AND_EFFECTIVE_SCOPE_REQUIRED
+fortigate-compliant,TMA-FORTIGATE-4.2.3,Enable Outbreak Prevention Database,ABSENCE_NOT_ATTESTED
+fortigate-compliant,TMA-FORTIGATE-5.1.1,Enable Compromised Host Quarantine,AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-2.4.6,Apply Local-in Policies,MISSING_OR_INCOMPLETE_EVIDENCE
+fortigate-noncompliant,TMA-FORTIGATE-2.4.8,Virtual patching on the local-in management interface,VIRTUAL_PATCH_LICENSE_DATABASE_AND_SCOPE_REQUIRED
+fortigate-noncompliant,TMA-FORTIGATE-2.5.2,"Ensure ""Monitor Interfaces"" for High Availability devices is enabled",POSITIVE_WITNESS_MISSING
+fortigate-noncompliant,TMA-FORTIGATE-2.5.3,Ensure HA Reserved Management Interface is configured,INCOMPLETE_CONJUNCTION
+fortigate-noncompliant,TMA-FORTIGATE-3.3,"Ensure firewall policy denying all traffic to/from Tor, malicious server, or scanner IP addresses using ISDB",ISDB_OBJECTS_POLICY_ORDER_AND_EFFECTIVE_SCOPE_REQUIRED
+fortigate-noncompliant,TMA-FORTIGATE-4.2.3,Enable Outbreak Prevention Database,ABSENCE_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-4.3.2,Ensure DNS Filter logs all DNS queries and responses,PROFILE_INVENTORY_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-4.5.2,Block applications running on non-default ports,SCOPE_NOT_ATTESTED
+fortigate-noncompliant,TMA-FORTIGATE-5.1.1,Enable Compromised Host Quarantine,AUTOMATION_TRIGGER_ACTION_NOT_ATTESTED

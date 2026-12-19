@@ -1,0 +1,14 @@
+{
+  "status": "PASS_TARGETED",
+  "cases": 440,
+  "matches": 440,
+  "rules": 110,
+  "raw_cases": 32,
+  "verdicts": {
+    "PASS": 110,
+    "FAIL": 110,
+    "UNKNOWN": 110,
+    "NO_INSTANCE": 1,
+    "NOT_APPLICABLE": 109
+  }
+}
